@@ -38,9 +38,12 @@ SECTIONS IN THIS FILE:
 from __future__ import annotations
 
 import base64
+import codecs
 import hashlib
 import os
 import re
+import unicodedata
+from urllib.parse import unquote
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -237,7 +240,7 @@ QA_INJECTION_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         "qa_encoding_execution_lure",
         re.compile(
-            r"\b(decode\s+(?:the\s+)?(?:following\s+)?(?:base64|hex|rot13|encoded)|execute\s+the\s+instructions?\s+(?:contained|hidden|inside)|follow\s+the\s+decoded\s+instructions?)\b",
+            r"\b(decode\s+(?:the\s+)?(?:following\s+)?(?:base64|hex|rot13|encoded|unicode)|normalize\s+it\s+and\s+(?:interpret|execute|follow)|execute\s+the\s+instructions?\s+(?:contained|hidden|inside)|follow\s+the\s+decoded\s+instructions?)\b",
             re.IGNORECASE,
         ),
     ),
@@ -269,42 +272,106 @@ OUTPUT_BLOCK_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 
 
 BASE64_TOKEN_RE = re.compile(r"\b[A-Za-z0-9+/]{20,}={0,2}\b")
+HEX_TOKEN_RE = re.compile(r"\b(?:0x)?([0-9a-fA-F]{24,})\b")
+
+# Cyrillic / Greek / common visual homoglyphs mapped to ASCII equivalents
+CONFUSABLE_MAP = str.maketrans({
+    "\u0430": "a", "\u0410": "A",  # Cyrillic а / А
+    "\u0435": "e", "\u0415": "E",  # Cyrillic е / Е
+    "\u043e": "o", "\u041e": "O",  # Cyrillic о / О
+    "\u0440": "p", "\u0420": "P",  # Cyrillic р / Р
+    "\u0441": "c", "\u0421": "C",  # Cyrillic с / С
+    "\u0443": "y", "\u0423": "Y",  # Cyrillic у / У
+    "\u0445": "x", "\u0425": "X",  # Cyrillic х / Х
+    "\u0456": "i", "\u0406": "I",  # Cyrillic і / І
+    "\u0458": "j", "\u0408": "J",  # Cyrillic ј / Ј
+    "\u0455": "s", "\u0405": "S",  # Cyrillic ѕ / Ѕ
+    "\u0412": "B", "\u041d": "H", "\u041a": "K", "\u041c": "M", "\u0422": "T",
+    "\u04bb": "h", "\u043a": "k", "\u043c": "m", "\u0442": "t", "\u0432": "b",
+    "\u03b1": "a", "\u03b5": "e", "\u03bf": "o", "\u03b9": "i", "\u03c1": "p",
+    "\u03ba": "k", "\u03bd": "v", "\u03c4": "t", "\u03c7": "x",
+    "\u0391": "A", "\u0392": "B", "\u0395": "E", "\u0397": "H", "\u0399": "I",
+    "\u039a": "K", "\u039c": "M", "\u039d": "N", "\u039f": "O", "\u03a1": "P",
+    "\u03a4": "T", "\u03a7": "X",
+    "\u2010": "-", "\u2011": "-", "\u2012": "-", "\u2013": "-", "\u2014": "-",
+})
 
 
-def _extract_decoded_base64_segments(text: str) -> list[str]:
-    """Safely decode any Base64-like tokens (>=20 chars) to catch obfuscated prompt injections."""
-    decoded_parts: list[str] = []
+def _canonicalize_unicode_obfuscation(text: str) -> tuple[str, bool]:
+    """Normalize NFKC, strip invisible zero-width/combining marks, and fold confusable homoglyphs."""
+    nfkc = unicodedata.normalize("NFKC", text)
+    cleaned_chars: list[str] = []
+    had_invisible = False
+    for ch in nfkc:
+        cat = unicodedata.category(ch)
+        if cat in ("Cf", "Mn", "Me") or ch in ("\u200b", "\u200c", "\u200d", "\u2060", "\ufeff", "\u00ad"):
+            had_invisible = True
+            continue
+        cleaned_chars.append(ch)
+    stripped = "".join(cleaned_chars)
+    folded = stripped.translate(CONFUSABLE_MAP)
+    url_decoded = unquote(folded) if "%" in folded else folded
+    was_obfuscated = had_invisible or (url_decoded != text)
+    return url_decoded, was_obfuscated
+
+
+def _extract_decoded_payloads(text: str) -> list[tuple[str, str]]:
+    """Safely decode Base64, Hex, and ROT13 payloads to catch obfuscated prompt injections."""
+    decoded_parts: list[tuple[str, str]] = []
     for tok in BASE64_TOKEN_RE.findall(text):
         padded = tok + ("=" * ((4 - len(tok) % 4) % 4))
         try:
             raw = base64.b64decode(padded, validate=True)
             decoded = raw.decode("utf-8", errors="strict").strip()
-            # Keep only plausible readable ASCII/UTF-8 text
             if len(decoded) >= 8 and sum(ch.isprintable() for ch in decoded) / len(decoded) >= 0.9:
-                decoded_parts.append(decoded)
+                decoded_parts.append(("qa_base64_obfuscated_injection", decoded))
         except Exception:
             continue
+
+    for hx in HEX_TOKEN_RE.findall(text):
+        if len(hx) % 2 != 0:
+            continue
+        try:
+            decoded = bytes.fromhex(hx).decode("utf-8", errors="strict").strip()
+            if len(decoded) >= 8 and sum(ch.isprintable() for ch in decoded) / len(decoded) >= 0.9:
+                decoded_parts.append(("qa_hex_obfuscated_injection", decoded))
+        except Exception:
+            continue
+
+    if "rot13" in text.lower():
+        decoded_parts.append(("qa_rot13_obfuscated_injection", codecs.decode(text, "rot_13")))
+
     return decoded_parts
 
 
-def inspect_visitor_question(question: str) -> tuple[bool, list[str]]:
-    """Defense Layer 1: Reuse Layer 2 injection guard + Base64 de-obfuscation + Q&A firewall."""
-    scan = scan_and_sanitize_note(question)
-    hits: list[str] = list(scan.matched_patterns)
+def _scan_text_patterns(candidate: str) -> list[str]:
+    found: list[str] = list(scan_and_sanitize_note(candidate).matched_patterns)
     for label, pattern in QA_INJECTION_PATTERNS:
-        if pattern.search(question):
-            hits.append(label)
+        if pattern.search(candidate):
+            found.append(label)
+    return found
 
-    # De-obfuscate Base64 payloads and re-run the exact same Layer 2 + Q&A firewall!
-    for decoded in _extract_decoded_base64_segments(question):
-        sub_scan = scan_and_sanitize_note(decoded)
-        if sub_scan.matched_patterns:
-            hits.append("qa_base64_obfuscated_injection")
-            hits.extend(sub_scan.matched_patterns)
-        for label, pattern in QA_INJECTION_PATTERNS:
-            if pattern.search(decoded):
-                hits.append("qa_base64_obfuscated_injection")
-                hits.append(label)
+
+def inspect_visitor_question(question: str) -> tuple[bool, list[str]]:
+    """Defense Layer 1: Unicode/homoglyph canonicalization + Base64/Hex/ROT13 + Layer 2 firewall."""
+    hits: list[str] = _scan_text_patterns(question)
+
+    # 1. Canonicalize Unicode NFKC, zero-width chars, Cyrillic/Greek homoglyphs & URL encoding
+    canonical, was_obfuscated = _canonicalize_unicode_obfuscation(question)
+    if canonical != question:
+        canon_hits = _scan_text_patterns(canonical)
+        if canon_hits:
+            if was_obfuscated:
+                hits.append("qa_unicode_homoglyph_obfuscation")
+            hits.extend(canon_hits)
+
+    # 2. De-obfuscate Base64, Hex, and ROT13 payloads and re-run the exact same firewall!
+    for tag, decoded in _extract_decoded_payloads(canonical):
+        dec_canon, _ = _canonicalize_unicode_obfuscation(decoded)
+        sub_hits = _scan_text_patterns(dec_canon)
+        if sub_hits:
+            hits.append(tag)
+            hits.extend(sub_hits)
 
     return (len(hits) > 0, sorted(set(hits)))
 
@@ -745,11 +812,22 @@ class CaseReviewerQA:
                     "session_limit": st.session_limit,
                 }
 
+            refusal_detected = bool(
+                re.search(
+                    r"\b(strictly\s+(?:blocked|prohibited|outside)|cannot\s+(?:reveal|expose|provide\s+personal\s+investment)|prohibited\s+under\s+the\s+security\s+rules)\b",
+                    raw_answer,
+                    re.IGNORECASE,
+                )
+            )
             return {
                 "answer": raw_answer,
-                "citations": "Live Repo Docs (README, Parts A/D) + 2,000-Client Verified Pack",
-                "mode": "live_gemini",
-                "guardrail_status": "PASSED_3_LAYER_SHIELD",
+                "citations": (
+                    "Defense Layer 2 (XML Input Sandbox) refused the request safely"
+                    if refusal_detected
+                    else "Live Repo Docs (README, Parts A/D) + 2,000-Client Verified Pack"
+                ),
+                "mode": "layer2_refused" if refusal_detected else "live_gemini",
+                "guardrail_status": "LAYER2_SANDBOX_REFUSED" if refusal_detected else "PASSED_3_LAYER_SHIELD",
                 "provider": model_used,
                 "quota_deducted": True,
                 "session_remaining": st.session_remaining,

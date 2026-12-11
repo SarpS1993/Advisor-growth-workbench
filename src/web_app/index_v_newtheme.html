@@ -4293,7 +4293,7 @@ ANTHROPIC_API_KEY=sk-ant-...
         div.className = "qa-msg user";
         div.textContent = text;
       } else {
-        const blocked = meta && meta.guardrail_status === "INJECTION_BLOCKED";
+        const blocked = meta && (meta.guardrail_status === "INJECTION_BLOCKED" || meta.guardrail_status === "LAYER2_SANDBOX_REFUSED");
         div.className = "qa-msg bot" + (blocked ? " blocked" : "");
         let shieldHtml = "";
         if (meta) {
@@ -4303,10 +4303,13 @@ ANTHROPIC_API_KEY=sk-ant-...
             cls = "qa-shield-ok";
             const modelShort = (meta.provider || "Gemini").replace(/^gemini:/, "");
             label = `3-layer shield passed · ${modelShort}`;
+          } else if (meta.mode === "layer2_refused") {
+            cls = "qa-shield-blocked";
+            label = "Defense Layer 2 held · XML sandbox refused";
           } else if (meta.mode === "instant_verified") {
             cls = "qa-shield-instant";
             label = "Instant verified · 0 questions used";
-          } else if (blocked) {
+          } else if (meta.guardrail_status === "INJECTION_BLOCKED") {
             cls = "qa-shield-blocked";
             label = "Blocked before AI · Defense Layer 1";
           } else if (meta.mode === "validator_fallback") {

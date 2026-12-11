@@ -4,120 +4,155 @@
   <meta charset="UTF-8" />
   <title>Part B — 1-Page Workflow Diagram | ING Investments NL</title>
   <style>
-    @page { size: A4 landscape; margin: 7mm; }
+    @page { size: A4 landscape; margin: 7mm 8mm; }
     * { box-sizing: border-box; }
     body {
-      margin: 0; padding: 16px; background: #EEF2F7;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      margin: 0; padding: 14px; background: #F1F5F9;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
       color: #0F172A;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
     .page {
-      width: 100%; max-width: 1060px; margin: 0 auto; background: #FFFFFF;
-      border: 1px solid #CBD5E1; border-radius: 10px; padding: 14px 18px;
-      box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+      width: 100%; max-width: 1080px; margin: 0 auto; background: #FFFFFF;
+      border-top: 3px solid #051C2C; padding: 14px 18px 12px;
+      box-shadow: 0 8px 24px rgba(5, 28, 44, 0.08);
     }
     @media print {
-      body { background: #fff; padding: 0; }
-      .page { width: 100%; min-height: auto; border: none; box-shadow: none; padding: 0; }
+      body { background: #FFFFFF; padding: 0; }
+      .page { width: 100%; max-width: none; border-top: 2.5px solid #051C2C; box-shadow: none; padding: 8px 0 0; }
     }
-    .header {
-      display: flex; justify-content: space-between; align-items: center;
-      border-bottom: 3px solid #FF6200; padding-bottom: 8px; margin-bottom: 12px;
-    }
-    .header-left { display: flex; align-items: center; gap: 10px; }
-    .badge { background: #FF6200; color: #fff; font-weight: 800; padding: 5px 9px; border-radius: 5px; font-size: 13px; }
-    .title { font-size: 17px; font-weight: 800; color: #000066; margin: 0; }
-    .subtitle { font-size: 11.5px; color: #475569; margin: 2px 0 0; }
-    .legend { display: flex; gap: 8px; font-size: 10.5px; font-weight: 700; }
-    .leg { padding: 3px 8px; border-radius: 999px; border: 1px solid; }
-    .leg-rule { background: #EFF6FF; color: #1E40AF; border-color: #93C5FD; }
-    .leg-ai   { background: #FFF7ED; color: #9A3412; border-color: #FDBA74; }
-    .leg-hitl { background: #ECFDF5; color: #065F46; border-color: #6EE7B7; }
-    .leg-sec  { background: #FEF2F2; color: #991B1B; border-color: #FCA5A5; }
 
-    /* Main Horizontal Pipeline */
+    /* McKinsey Action Header */
+    .header {
+      display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
+      border-bottom: 1px solid #CBD5E1; padding-bottom: 8px; margin-bottom: 11px;
+    }
+    .kicker {
+      font-size: 8.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: #FF6200; margin-bottom: 3px;
+    }
+    .title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 16.5px; font-weight: 700; color: #051C2C; margin: 0; line-height: 1.18;
+    }
+    .subtitle {
+      font-size: 10.5px; color: #475569; margin: 3px 0 0; font-weight: 500;
+    }
+    .legend {
+      display: flex; gap: 7px; font-size: 9.2px; font-weight: 600; flex-wrap: wrap; justify-content: flex-end;
+    }
+    .leg {
+      padding: 3px 8px; border-radius: 2px; border: 1px solid #CBD5E1; background: #FFFFFF; color: #051C2C;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+    .d-rule { background: #051C2C; }
+    .d-sec  { background: #991B1B; }
+    .d-ai   { background: #FF6200; }
+    .d-hitl { background: #047857; }
+
+    /* Main 5-Stage Horizontal Pipeline */
     .flow {
       display: grid;
-      grid-template-columns: 0.92fr 16px 1.05fr 16px 1.12fr 16px 1.04fr 16px 1.04fr;
+      grid-template-columns: 0.94fr 15px 1.06fr 15px 1.12fr 15px 1.05fr 15px 1.05fr;
       align-items: stretch;
       gap: 0;
-      margin-bottom: 10px;
+      margin-bottom: 11px;
     }
     .arrow {
       display: flex; align-items: center; justify-content: center;
-      font-size: 18px; font-weight: 900; color: #FF6200;
+      font-size: 15px; font-weight: 700; color: #FF6200;
     }
     .stage {
-      border-radius: 8px; border: 1.5px solid #CBD5E1; padding: 9px 10px;
+      background: #FAFBFD;
+      border: 1px solid #D8E0EA;
+      border-top: 3px solid #051C2C;
+      border-radius: 2px;
+      padding: 8px 9.5px;
       display: flex; flex-direction: column; justify-content: space-between;
     }
-    .stage h3 {
-      margin: 0 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px;
-      padding-bottom: 4px; border-bottom: 1px solid rgba(0,0,0,0.08);
-    }
-    .s-input { background: #F8FAFC; border-color: #94A3B8; }
-    .s-input h3 { color: #000066; }
-    .s-l1 { background: #EFF6FF; border-color: #60A5FA; }
-    .s-l1 h3 { color: #1E3A8A; }
-    .s-l2 { background: #EEF2FF; border-color: #4F46E5; }
-    .s-l2 h3 { color: #312E81; }
-    .s-l3 { background: #FFF7ED; border-color: #FB923C; }
-    .s-l3 h3 { color: #9A3412; }
-    .s-l4 { background: #ECFDF5; border-color: #10B981; }
-    .s-l4 h3 { color: #065F46; }
+    .s-input { border-top-color: #64748B; background: #FFFFFF; }
+    .s-l1    { border-top-color: #051C2C; background: #F8FAFC; }
+    .s-l2    { border-top-color: #991B1B; background: #F8FAFC; }
+    .s-l3    { border-top-color: #FF6200; background: #FFFBF8; }
+    .s-l4    { border-top-color: #047857; background: #F7FCFA; }
 
-    .stage ul { margin: 0; padding-left: 14px; font-size: 10.5px; line-height: 1.35; }
-    .stage li { margin-bottom: 4px; }
-    .tag {
-      display: inline-block; font-size: 9.5px; font-weight: 800; padding: 2px 6px;
-      border-radius: 4px; margin-top: 6px; text-align: center;
+    .stage-num {
+      font-size: 8px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #64748B; margin-bottom: 2px;
     }
-    .t-rule { background: #DBEAFE; color: #1E40AF; }
-    .t-ai   { background: #FFEDD5; color: #9A3412; }
-    .t-hitl { background: #D1FAE5; color: #065F46; }
-    .t-sec  { background: #FEE2E2; color: #991B1B; }
+    .stage h3 {
+      margin: 0 0 6px; font-family: Georgia, "Times New Roman", serif;
+      font-size: 11.2px; font-weight: 700; color: #051C2C;
+      padding-bottom: 4px; border-bottom: 1px solid #E2E8F0;
+    }
+    .stage ul { margin: 0; padding-left: 13px; font-size: 9.8px; line-height: 1.35; color: #1E293B; }
+    .stage li { margin-bottom: 3.5px; }
+    .stage code {
+      font-family: Consolas, "Courier New", monospace; font-size: 8.8px;
+      background: #EEF2F6; padding: 0.5px 3px; border-radius: 2px; color: #051C2C;
+    }
+    .tag {
+      margin-top: 6px; padding: 3px 6px; font-size: 8.6px; font-weight: 700;
+      letter-spacing: 0.03em; text-transform: uppercase; text-align: center;
+      border-top: 1px solid #E2E8F0;
+    }
+    .t-rule { color: #051C2C; background: #EEF2F7; }
+    .t-sec  { color: #991B1B; background: #FEF2F2; }
+    .t-ai   { color: #B44100; background: #FFF2E8; }
+    .t-hitl { color: #065F46; background: #ECFDF5; }
 
     /* Bottom Strip: User/Trigger + Before vs After + Reuse */
     .bottom-grid {
-      display: grid; grid-template-columns: 1fr 1.65fr 1fr; gap: 10px;
+      display: grid; grid-template-columns: 0.96fr 1.72fr 0.98fr; gap: 11px;
     }
     .box {
-      border: 1px solid #CBD5E1; border-radius: 8px; padding: 9px 11px; background: #FAFBFD;
+      border-top: 1.5px solid #051C2C;
+      border-bottom: 1px solid #CBD5E1;
+      padding: 7px 2px 6px;
+      background: #FFFFFF;
     }
     .box h4 {
-      margin: 0 0 6px; font-size: 11px; text-transform: uppercase; color: #000066;
-      letter-spacing: 0.35px; border-bottom: 1px solid #E2E8F0; padding-bottom: 3px;
+      margin: 0 0 5px; font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.6px; font-weight: 700; color: #051C2C;
+      padding-bottom: 3px; border-bottom: 0.75px solid #E2E8F0;
     }
-    .box p, .box li { font-size: 10.5px; margin: 0 0 4px; line-height: 1.35; }
-    .box ul { margin: 0; padding-left: 14px; }
+    .box p, .box li { font-size: 9.7px; margin: 0 0 3.5px; line-height: 1.34; color: #1E293B; }
+    .box ul { margin: 0; padding-left: 13px; }
 
-    table.delta { width: 100%; border-collapse: collapse; font-size: 10.2px; }
-    table.delta th, table.delta td { padding: 4px 6px; border-bottom: 1px solid #E2E8F0; text-align: left; vertical-align: top; }
-    table.delta th { background: #F1F5F9; color: #000066; font-weight: 700; }
-    .bad { color: #991B1B; }
-    .good { color: #065F46; font-weight: 600; }
+    /* Stripped-down McKinsey Delta Table (horizontal hairlines only) */
+    table.delta { width: 100%; border-collapse: collapse; font-size: 9.4px; line-height: 1.3; }
+    table.delta th {
+      padding: 3.5px 5px; text-align: left; font-weight: 700; color: #051C2C;
+      border-bottom: 1.25px solid #051C2C; background: transparent;
+      font-size: 8.6px; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    table.delta td {
+      padding: 4px 5px; border-bottom: 0.5px solid #E2E8F0; text-align: left; vertical-align: top;
+    }
+    .bad { color: #7F1D1D; }
+    .good { color: #051C2C; font-weight: 600; }
 
     .footer {
-      margin-top: 8px; display: flex; justify-content: space-between; font-size: 10px; color: #64748B;
-      border-top: 1px solid #E2E8F0; padding-top: 5px;
+      margin-top: 8px; display: flex; justify-content: space-between; font-size: 8.8px; color: #64748B;
+      padding-top: 4px;
     }
   </style>
 </head>
 <body>
   <div class="page">
     <div class="header">
-      <div class="header-left">
-        <div class="badge">ING</div>
-        <div>
-          <h1 class="title">Governed Advisor Prep, Triage &amp; Compliant Next-Best-Action Co-Pilot</h1>
-          <p class="subtitle">Part B: End-to-End Architecture &mdash; Shared 4-Layer Growth Intelligence Core (Read First)</p>
-        </div>
+      <div>
+        <div class="kicker">ING Investments NL &middot; Part B Workflow Architecture</div>
+        <h1 class="title">Deterministic rules govern data, MiFID II &amp; GDPR; narrow AI synthesizes briefs behind a mandatory human gate</h1>
+        <p class="subtitle">Advisor Pre-Call Brief, Triage &amp; Compliant Next-Best-Action Co-Pilot &mdash; Shared 4-Layer Growth Intelligence Core</p>
       </div>
       <div class="legend">
-        <span class="leg leg-rule">Deterministic Rules (Python)</span>
-        <span class="leg leg-ai">Narrow Governed AI</span>
-        <span class="leg leg-hitl">Mandatory Human Approval</span>
-        <span class="leg leg-sec">Security / Quarantine</span>
+        <span class="leg"><span class="dot d-rule"></span>Deterministic Python</span>
+        <span class="leg"><span class="dot d-sec"></span>Security / Compliance Lock</span>
+        <span class="leg"><span class="dot d-ai"></span>Narrow Governed AI</span>
+        <span class="leg"><span class="dot d-hitl"></span>Human Approval Gate</span>
       </div>
     </div>
 
@@ -125,16 +160,17 @@
       <!-- STAGE 0: DATA SOURCES -->
       <div class="stage s-input">
         <div>
-          <h3>1. Data Sources (9 + 2)</h3>
+          <div class="stage-num">Inputs &middot; 9 + 2 CSVs</div>
+          <h3>1. Data Sources</h3>
           <ul>
             <li><strong>CRM:</strong> <code>customers.csv</code> (2,000)</li>
-            <li><strong>Admin:</strong> <code>holdings_snapshot.csv</code> &amp; <code>monthly_flows.csv</code></li>
-            <li><strong>Digital:</strong> <code>app_events.csv</code> + <code>app_id_map.csv</code></li>
-            <li><strong>Marketing:</strong> <code>campaigns.csv</code> &amp; <code>campaign_contacts.csv</code></li>
-            <li><strong>Advisor:</strong> <code>advisor_appointments.csv</code> (free text)</li>
+            <li><strong>Admin:</strong> <code>holdings_snapshot</code> &amp; <code>monthly_flows</code></li>
+            <li><strong>Digital:</strong> <code>app_events</code> + <code>app_id_map</code></li>
+            <li><strong>Marketing:</strong> <code>campaigns</code> &amp; <code>campaign_contacts</code></li>
+            <li><strong>Advisor:</strong> <code>advisor_appointments</code> (free text)</li>
             <li><strong>Finance:</strong> <code>targets_2026.csv</code></li>
-            <li><strong>Added #1:</strong> <code>product_catalogue_and_suitability_matrix.csv</code></li>
-            <li><strong>Added #2:</strong> <code>portfolio_performance_quarterly.csv</code></li>
+            <li><strong>Added #1:</strong> MiFID II product &amp; fee matrix (10)</li>
+            <li><strong>Added #2:</strong> Quarterly benchmarks (6,212)</li>
           </ul>
         </div>
         <div class="tag t-rule">Snapshot: 2026-11-30</div>
@@ -145,14 +181,15 @@
       <!-- STAGE 1: LAYER 1 DATA HYGIENE -->
       <div class="stage s-l1">
         <div>
-          <h3>2. Layer 1: Hygiene &amp; Quarantine</h3>
+          <div class="stage-num">Layer 1 &middot; Hygiene</div>
+          <h3>2. Clean &amp; Quarantine</h3>
           <ul>
             <li><strong>FK Fix:</strong> <code>cus_1</code> &rarr; <code>CUS-00001</code> (1,553/1,553)</li>
             <li><strong>PB Unify:</strong> <code>PB</code> / <code>PRIVATE_BANKING</code> &rarr; 156 PB</li>
-            <li><strong>100&times; Cents Quarantine:</strong> Flag 10 outliers (&euro;218.1M raw vs &euro;135.7M adj; live RM/Ops verified override cascades across Layers 1&ndash;4)</li>
-            <li><strong>Feed Alert:</strong> Nov <code>Pension investing</code> 175&rarr;0 rows flagged</li>
-            <li><strong>App Dedup:</strong> -121 exact + 36 multi-deposit users; UTC TZ; 523 orphans logged</li>
-            <li><strong>CRM Check:</strong> Flag 114 Cancelled/Resched note mismatches</li>
+            <li><strong>100&times; Cents Quarantine:</strong> Flag 10 outliers (&euro;218.1M raw vs. &euro;135.7M adj; live RM/Ops verified override cascades across Layers 1&ndash;4)</li>
+            <li><strong>Feed Alert:</strong> Nov Pension 175&rarr;0 rows flagged</li>
+            <li><strong>App Dedup:</strong> -121 exact + 36 multi-deposit; UTC TZ; 111 unmapped users</li>
+            <li><strong>CRM Audit:</strong> Flag 114 Cancelled/Resched notes</li>
           </ul>
         </div>
         <div class="tag t-rule">100% Deterministic Python</div>
@@ -163,14 +200,15 @@
       <!-- STAGE 2: LAYER 2 POLICY FIREWALL -->
       <div class="stage s-l2">
         <div>
-          <h3>3. Layer 2: Policy &amp; Security Firewall</h3>
+          <div class="stage-num">Layer 2 &middot; Controls</div>
+          <h3>3. Policy &amp; Security Firewall</h3>
           <ul>
-            <li><strong>Injection Guard:</strong> Strips &amp; quarantines <code>APT-00483</code> (<code>CUS-00635</code>) pre-LLM</li>
+            <li><strong>Defense 1 (Pre-AI):</strong> Strips &amp; quarantines <code>APT-00483</code> (<code>CUS-00635</code>) before LLM</li>
             <li><strong>MiFID II Gate:</strong> Blocks Missing (42), Expired (46) &amp; Stale &gt;3y (811) profiles</li>
             <li><strong>BV Entity Gate:</strong> Blocks corporate pitch until entity risk profile + LEI</li>
-            <li><strong>Strict Channel Lock:</strong> Hard-blocks Email/Push (and unlisted channels) via allowlist (HTTP 403); phone script if <code>N</code></li>
+            <li><strong>GDPR Allowlist:</strong> Blocks Email/Push (HTTP 403) when <code>Consent=N</code>; phone script only</li>
             <li><strong>Suitability Matrix:</strong> Maps exact eligible products &amp; fees</li>
-            <li><strong>Triage + Score:</strong> Deflects Crypto/Box 3 &amp; non-Affluent PI; transparent priority weights</li>
+            <li><strong>Triage + Score:</strong> Deflects Crypto/Box 3 &amp; non-Affluent PI; additive weights</li>
           </ul>
         </div>
         <div class="tag t-sec">Zero LLM Authority Over Rules</div>
@@ -181,14 +219,15 @@
       <!-- STAGE 3: LAYER 3 NARROW AI -->
       <div class="stage s-l3">
         <div>
-          <h3>4. Layer 3: Governed AI Synthesis</h3>
+          <div class="stage-num">Layer 3 &middot; Governed AI</div>
+          <h3>4. Sandboxed AI Brief</h3>
           <ul>
-            <li><strong>Input Sandbox:</strong> Sanitized notes wrapped in <code>&lt;untrusted_advisor_note&gt;</code></li>
-            <li><strong>Multi-Source Brief:</strong> Fuses holdings, Q3 return vs benchmark, flow shock &amp; notes</li>
-            <li><strong>Grounded Draft:</strong> Uses exact fee bps, KID ref &amp; approved AFM disclaimer</li>
-            <li><strong>Multi-Vendor AI:</strong> Supports Claude, Gemini, OpenAI, ING Private Cloud, or offline grounded mode</li>
-            <li><strong>Post-AI Validator (Defense 3):</strong> Hard-blocks unsuitable products, Crypto, tax advice, or blocked channels</li>
-            <li><strong>Fail-Closed:</strong> Degrades cleanly to deterministic brief on timeout or violation</li>
+            <li><strong>Defense 2 (XML Sandbox):</strong> Notes isolated in <code>&lt;untrusted_advisor_note&gt;</code></li>
+            <li><strong>Multi-Source Brief:</strong> Fuses holdings, Q3 benchmark excess return, flows &amp; notes</li>
+            <li><strong>Grounded Draft:</strong> Exact fee bps, KID ref &amp; compliance AFM disclaimer</li>
+            <li><strong>Multi-Vendor:</strong> Claude, Gemini, OpenAI, ING Private Cloud, or offline mode</li>
+            <li><strong>Defense 3 (Post-AI Validator):</strong> Hard-blocks unsuitable products, Crypto, tax advice or unapproved channels</li>
+            <li><strong>Fail-Closed:</strong> Reverts to deterministic brief on timeout or violation</li>
           </ul>
         </div>
         <div class="tag t-ai">AI Strictly for Synthesis + Draft</div>
@@ -199,16 +238,17 @@
       <!-- STAGE 4: LAYER 4 HITL & OUTPUTS -->
       <div class="stage s-l4">
         <div>
-          <h3>5. Layer 4: Human Gate &amp; Outputs</h3>
+          <div class="stage-num">Layer 4 &middot; Human Gate</div>
+          <h3>5. Approval &amp; Outputs</h3>
           <ul>
-            <li><strong>Mandatory Approver:</strong> Advisor / Team Lead reviews compliance badges &amp; data warnings</li>
-            <li><strong>Actions:</strong> Approve, Edit &amp; Approve, or Reject (with reason)</li>
-            <li><strong>Hard Dispatch Locks:</strong> HTTP 403 if unapproved OR Email/Push on <code>Consent=N</code>; HTTP 400 on unsafe human edits; <code>TL-</code>/<code>COMP-</code> on holds</li>
+            <li><strong>Mandatory Approver:</strong> Advisor / Team Lead inspects compliance badges &amp; data warnings</li>
+            <li><strong>Actions:</strong> Approve, Edit &amp; Approve, or Reject (reason logged)</li>
+            <li><strong>Hard Dispatch Locks:</strong> HTTP 403 if unapproved or blocked channel; HTTP 400 on unsafe edits; <code>TL-</code>/<code>COMP-</code> required on holds</li>
             <li><strong>Outputs:</strong> 1-page Pre-Call Brief, approved outreach, Digital Deflect handoff</li>
-            <li><strong>Audit Trail:</strong> Immutable JSONL (approver, policy/prompt ver, edit diff, SHA-256)</li>
+            <li><strong>Audit Trail:</strong> Append-only JSONL (approver, policy/prompt ver, diff, SHA-256)</li>
           </ul>
         </div>
-        <div class="tag t-hitl">Mandatory Human Approval Enforced</div>
+        <div class="tag t-hitl">Mandatory Human Sign-Off</div>
       </div>
     </div>
 
@@ -217,7 +257,7 @@
         <h4>User, Trigger &amp; 6-Week Pilot</h4>
         <p><strong>Primary User:</strong> 24 Investment Advisors &amp; Team Leads (Affluent PI &ge;&euro;100k, Business Banking, Private Banking).</p>
         <p><strong>Triggers:</strong> Monday 08:00 prioritized book refresh + event triggers (large outflow, unhappy note, fee/transfer follow-up).</p>
-        <p><strong>Pilot (Weeks 5&ndash;10):</strong> 12 pilot vs. 12 control advisors powered on 48h follow-up, profile refresh, prep time saved &amp; deflection (+ directional 90/180d AUM tracking; <strong>0 breaches</strong>).</p>
+        <p><strong>Pilot (Weeks 5&ndash;10):</strong> 12 pilot vs. 12 control advisors powered on 48h follow-up (+20pp), profile refresh (+15pp), prep saved (&ge;8 min) &amp; deflection (+30%); <strong>0 breaches</strong>.</p>
       </div>
 
       <div class="box">
@@ -229,17 +269,17 @@
           <tbody>
             <tr>
               <td><strong>Prep &amp; Data</strong></td>
-              <td class="bad">Manual lookup across 5+ systems; 38% PB missed; +60.8% AUM cents distortion; Nov pension misread.</td>
+              <td class="bad">Manual lookup across 5+ systems; 38% PB missed; +60.8% AUM cents inflation; Nov pension misread.</td>
               <td class="good">Unified Customer 360 in 1 click; cents outliers quarantined; feed gaps surfaced automatically.</td>
             </tr>
             <tr>
               <td><strong>Compliance</strong></td>
-              <td class="bad">42 Email/Push consent breaches; stale profiles unflagged; raw notes vulnerable to AI override.</td>
-              <td class="good">100% deterministic MiFID/GDPR/BV &amp; injection gates + mandatory human approval &amp; SHA-256 audit.</td>
+              <td class="bad">42 Email/Push GDPR breaches; 899 stale/missing profiles unflagged; notes vulnerable to AI override.</td>
+              <td class="good">100% deterministic MiFID/GDPR/BV &amp; 3-layer injection gates + mandatory HITL &amp; SHA-256 audit.</td>
             </tr>
             <tr>
               <td><strong>Capacity</strong></td>
-              <td class="bad">69.8% of calls on non-Affluent PI (&lt;&euro;100k; 55.2% &lt;&euro;50k) &amp; 22% on Crypto/Box 3 while BB is at 59.6% of target.</td>
+              <td class="bad">69.8% of calls on non-Affluent PI (&lt;&euro;100k) &amp; 22% on Crypto/Box 3 while BB trails at 59.6% of target.</td>
               <td class="good">Automated Digital handoff frees capacity for &euro;2.09M churn risk, BV cash &amp; &euro;44.4M idle savings.</td>
             </tr>
           </tbody>
@@ -247,19 +287,19 @@
       </div>
 
       <div class="box">
-        <h4>Platform Reuse (Days 61&ndash;90)</h4>
-        <p>Layers 1 &amp; 2 are built once as a shared <strong>Growth Intelligence Core</strong>:</p>
+        <h4>Platform Reuse Across ING (Days 61&ndash;90)</h4>
+        <p>Layers 1 &amp; 2 ship once as a shared <strong>Policy &amp; Data Core</strong> (<code>GET /api/policy/evaluate/{id}</code>):</p>
         <ul>
-          <li><strong>WF-02 (Digital/Marketing):</strong> Week 1&ndash;2 GDPR consent kill-switch + Days 61&ndash;75 Campaign Guardrail (~80% reuse; fixes 75% off-target waste; 2.1&times; lift).</li>
-          <li><strong>WF-03 (Digital UX &rarr; Growth):</strong> Escalates Web risk-form cliff (22% vs 75%), then runs consented recovery (~70% reuse).</li>
-          <li><strong>WF-04 (Advisory + Digital):</strong> Idle-cash activation &amp; profile renewal (~85% reuse).</li>
+          <li><strong>WF-02 (Marketing):</strong> Wk 1&ndash;2 GDPR kill-switch + Days 61&ndash;75 targeting (~80% reuse; 2.1&times; conversion lift).</li>
+          <li><strong>WF-03 (Digital UX):</strong> Fixes Web risk-form cliff (22.4% vs. 75%), then consented nudges (~70% reuse).</li>
+          <li><strong>WF-04 (Idle Cash):</strong> Monthly &euro;44.4M savings activation &amp; profile renewal (~85% reuse).</li>
         </ul>
       </div>
     </div>
 
     <div class="footer">
-      <span>ING Investments NL &middot; Head of AI &amp; Growth Intelligence Candidate Case</span>
-      <span>Policy Config: <code>src/layer2_compliance_and_security/policy.py</code> (v2026.11-v1.1) &middot; Verified: 35/35 automated pytest tests passing</span>
+      <span>Source: ING Investments NL 2,000-customer synthetic pack (AS_OF_DATE: 2026-11-30) + 2 added synthetic CSVs (seed=42).</span>
+      <span>Policy Engine: <code>policy.py</code> (v2026.11-v1.1) &middot; Automated Verification: 35/35 pytest passing</span>
     </div>
   </div>
 </body>

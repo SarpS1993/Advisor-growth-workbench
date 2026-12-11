@@ -1426,7 +1426,7 @@
     }
     .site-footer .btn-ghost { background: #FFFFFF; border-color: var(--lw-hairline-strong); color: var(--lw-ink); }
 
-    /* Cinema Opening Curtain (Thumbnail Poster -> Smooth Reveal Into Landing Page + Instant Play) */
+    /* Cinema Opening Curtain (Split Choice: Watch Walkthrough Preview vs. Continue to Live Workbench) */
     .hero-runway {
       transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1), filter 680ms cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -1441,68 +1441,65 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 18px 20px;
+      padding: 20px;
+      overflow-y: auto;
       background:
-        radial-gradient(ellipse 960px 580px at 26% 52%, rgba(255, 98, 0, 0.14), transparent 68%),
-        radial-gradient(ellipse 920px 560px at 78% 48%, rgba(10, 132, 255, 0.16), transparent 68%),
+        radial-gradient(ellipse 960px 580px at 22% 50%, rgba(10, 132, 255, 0.14), transparent 68%),
+        radial-gradient(ellipse 920px 560px at 78% 50%, rgba(255, 98, 0, 0.16), transparent 68%),
         rgba(4, 8, 19, 0.84);
       backdrop-filter: blur(18px) saturate(145%);
       -webkit-backdrop-filter: blur(18px) saturate(145%);
       opacity: 1;
-      transition: opacity 620ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .cinema-curtain.open { display: flex; }
     .cinema-curtain.closing { opacity: 0; pointer-events: none; }
-    .cinema-card {
-      width: min(920px, 94vw);
-      max-height: 95dvh;
+    .cinema-shell {
+      width: min(1020px, 94vw);
+      margin: auto;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      gap: 14px;
+      gap: 18px;
       transform: scale(1) translateY(0);
-      transition: transform 640ms cubic-bezier(0.22, 1, 0.36, 1), opacity 540ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 480ms cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .cinema-curtain.closing .cinema-card {
-      transform: scale(1.05) translateY(-20px);
+    .cinema-curtain.closing .cinema-shell {
+      transform: scale(1.04) translateY(-18px);
       opacity: 0;
     }
-    .cinema-topbar {
-      width: min(100%, calc(59dvh * 16 / 9));
+    .cinema-header {
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       justify-content: space-between;
-      gap: 12px;
-      padding: 0 2px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .cinema-top-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+    .cinema-header-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cinema-brand-line {
       font-size: 12.5px;
-      font-weight: 500;
-      color: #B4C5DC;
-      letter-spacing: -0.005em;
-    }
-    .cinema-top-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      color: #E2E8F0;
-      font-size: 12px;
       font-weight: 600;
+      color: #9BB0C9;
+      letter-spacing: 0.01em;
+    }
+    .cinema-heading {
+      font-family: var(--sc-font-display);
+      font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #F8FAFC;
+      line-height: 1.15;
     }
     .cinema-skip-btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 7px 14px;
+      padding: 8px 15px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       background: rgba(15, 23, 42, 0.72);
       color: #F8FAFC;
       font-size: 12.5px;
@@ -1527,9 +1524,333 @@
       font-size: 12px;
       line-height: 1;
     }
+
+    /* Mode 1: Two-Path Choice Grid */
+    .cinema-choice-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cinema-curtain.video-playing .cinema-choice-stage { display: none; }
+    .cinema-choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .cinema-option {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 18px;
+      border-radius: 22px;
+      background: rgba(10, 16, 31, 0.86);
+      border: 1px solid rgba(148, 163, 184, 0.20);
+      box-shadow: 0 28px 70px -22px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: border-color 220ms ease, transform 220ms var(--sc-ease-out), box-shadow 220ms ease;
+    }
+    .cinema-option--video:hover {
+      border-color: rgba(148, 163, 184, 0.40);
+      transform: translateY(-2px);
+    }
+    .cinema-option--live {
+      background:
+        radial-gradient(ellipse 360px 220px at 82% 8%, rgba(255, 98, 0, 0.16), transparent 70%),
+        rgba(12, 18, 34, 0.92);
+      border-color: rgba(255, 138, 40, 0.42);
+      box-shadow:
+        0 30px 76px -20px rgba(0, 0, 0, 0.88),
+        0 0 60px -24px rgba(255, 98, 0, 0.34),
+        inset 0 1px 0 rgba(255, 214, 165, 0.18);
+    }
+    .cinema-option--live:hover {
+      border-color: rgba(255, 162, 68, 0.68);
+      transform: translateY(-2px);
+    }
+    .cinema-preview-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #040812;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 0;
+      cursor: pointer;
+      display: block;
+      text-align: left;
+    }
+    .cinema-poster-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), filter 320ms ease;
+    }
+    .cinema-preview-box:hover .cinema-poster-img {
+      transform: scale(1.03);
+      filter: brightness(1.06);
+    }
+    .cinema-video-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(4, 8, 19, 0.08) 0%, rgba(4, 8, 19, 0.22) 55%, rgba(4, 8, 19, 0.68) 100%);
+      pointer-events: none;
+    }
+    .cinema-duration-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(6, 10, 19, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #F8FAFC;
+      font-family: var(--sc-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+    }
+    .cinema-play-pill {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: rgba(10, 14, 24, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
+      transition: transform 180ms var(--sc-ease-out), background-color 160ms ease, border-color 160ms ease;
+    }
+    .cinema-preview-box:hover .cinema-play-pill {
+      transform: translateX(-50%) scale(1.04);
+      background: rgba(59, 130, 246, 0.90);
+      border-color: rgba(191, 219, 254, 0.75);
+    }
+    .cinema-play-tri {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      display: inline-grid;
+      place-items: center;
+      font-size: 9px;
+      color: #FFFFFF;
+      padding-left: 2px;
+    }
+
+    /* Live Workbench Miniature Visual Preview inside Option B */
+    .cinema-live-preview {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #070D1B;
+      border: 1px solid rgba(255, 160, 74, 0.28);
+      padding: 12px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+    }
+    .cinema-live-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.44;
+      pointer-events: none;
+      transition: transform 420ms var(--sc-ease-out), opacity 260ms ease;
+    }
+    .cinema-live-preview:hover .cinema-live-bg {
+      transform: scale(1.03);
+      opacity: 0.56;
+    }
+    .cinema-mini-win {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      border-radius: 10px;
+      background: rgba(9, 15, 29, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.72);
+    }
+    .cinema-mini-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      background: rgba(255, 255, 255, 0.03);
+      gap: 8px;
+    }
+    .cinema-mini-dots {
+      display: inline-flex;
+      gap: 4px;
+    }
+    .cinema-mini-dots i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(148, 163, 184, 0.45);
+      display: block;
+    }
+    .cinema-mini-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: #CBD5E1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cinema-mini-online {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      color: #34D399;
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .cinema-mini-online::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #34D399;
+    }
+    .cinema-mini-rows {
+      flex: 1;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+    }
+    .cinema-mini-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      font-size: 11px;
+    }
+    .cinema-mini-id {
+      font-family: var(--sc-font-mono);
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .cinema-mini-seg {
+      color: #9BB0C9;
+      font-size: 10.5px;
+      margin-left: 5px;
+    }
+    .cinema-mini-chip {
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 10px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .cinema-mini-chip--blue { background: rgba(59, 130, 246, 0.18); color: #93C5FD; border: 1px solid rgba(59, 130, 246, 0.32); }
+    .cinema-mini-chip--green { background: rgba(16, 185, 129, 0.16); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.30); }
+    .cinema-mini-chip--amber { background: rgba(245, 158, 11, 0.16); color: #FBBF24; border: 1px solid rgba(251, 191, 36, 0.30); }
+
+    .cinema-option-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+    .cinema-option-title {
+      font-family: var(--sc-font-display);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: #F8FAFC;
+      line-height: 1.2;
+    }
+    .cinema-option-desc {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #9BB0C9;
+    }
+    .cinema-option-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 2px;
+    }
+    .cinema-watch-cta {
+      flex: 1;
+      min-width: 190px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.34);
+      background: rgba(255, 255, 255, 0.08);
+      color: #F8FAFC;
+      font-family: var(--sc-font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 180ms var(--sc-ease-out);
+    }
+    .cinema-watch-cta:hover {
+      background: rgba(59, 130, 246, 0.20);
+      border-color: rgba(147, 197, 253, 0.65);
+      transform: translateY(-1px);
+    }
+
+    /* Mode 2: Expanded Inline Video Player Stage */
+    .cinema-player-stage {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+    }
+    .cinema-curtain.video-playing .cinema-player-stage { display: flex; }
+    .cinema-player-topbar {
+      width: min(100%, calc(60dvh * 16 / 9));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
     .cinema-frame-wrap {
       position: relative;
-      width: min(100%, calc(59dvh * 16 / 9));
+      width: min(100%, calc(60dvh * 16 / 9));
       margin: 0 auto;
       aspect-ratio: 16 / 9;
       border-radius: 18px;
@@ -1541,70 +1862,6 @@
         0 0 70px -22px rgba(255, 98, 0, 0.20),
         0 0 70px -22px rgba(10, 132, 255, 0.22);
     }
-    .cinema-poster-btn {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      padding: 0;
-      border: 0;
-      background: #040812;
-      cursor: pointer;
-      display: block;
-    }
-    .cinema-poster-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), filter 320ms ease;
-    }
-    .cinema-poster-btn:hover .cinema-poster-img {
-      transform: scale(1.022);
-      filter: brightness(1.05);
-    }
-    .cinema-play-pill {
-      position: absolute;
-      left: 50%;
-      bottom: 18px;
-      transform: translateX(-50%);
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 8px 18px;
-      border-radius: 999px;
-      background: rgba(10, 14, 24, 0.84);
-      border: 1px solid rgba(255, 255, 255, 0.26);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      color: #FFFFFF;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
-      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease;
-    }
-    .cinema-poster-btn:hover .cinema-play-pill {
-      transform: translateX(-50%) scale(1.04);
-      background: rgba(255, 98, 0, 0.92);
-      border-color: rgba(255, 220, 190, 0.78);
-    }
-    .cinema-play-tri {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.18);
-      display: inline-grid;
-      place-items: center;
-      font-size: 9.5px;
-      color: #FFFFFF;
-      padding-left: 2px;
-      transition: background-color 180ms ease, color 180ms ease;
-    }
-    .cinema-poster-btn:hover .cinema-play-tri {
-      background: #FFFFFF;
-      color: #FF6200;
-    }
     .cinema-frame-wrap iframe {
       position: absolute;
       inset: 0;
@@ -1612,25 +1869,17 @@
       height: 100%;
       border: 0;
     }
-    .cinema-dock {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 11px;
-      width: 100%;
-      margin-top: 2px;
-    }
-    .cinema-secondary-actions {
+    .cinema-player-dock {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 12px;
       flex-wrap: wrap;
     }
+
     @keyframes cinemaEnterPop {
-      0% { opacity: 0; transform: translateY(10px) scale(0.94); }
-      70% { opacity: 1; transform: translateY(-2px) scale(1.02); }
+      0% { opacity: 0; transform: translateY(10px) scale(0.95); }
+      70% { opacity: 1; transform: translateY(-2px) scale(1.015); }
       100% { opacity: 1; transform: translateY(0) scale(1); }
     }
     @keyframes cinemaSonarRing {
@@ -1639,7 +1888,7 @@
         opacity: 0.85;
       }
       72%, 100% {
-        transform: scale(1.14, 1.44);
+        transform: scale(1.08, 1.38);
         opacity: 0;
       }
     }
@@ -1672,21 +1921,21 @@
     }
     @keyframes cinemaAmbientHalo {
       0%, 100% { opacity: 0.55; transform: scale(0.98); }
-      50% { opacity: 0.95; transform: scale(1.06); }
+      50% { opacity: 0.95; transform: scale(1.05); }
     }
     .cinema-enter-btn {
       position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 11px;
-      padding: 15px 36px;
+      gap: 10px;
+      padding: 14px 28px;
       border-radius: 999px;
       border: 1.5px solid rgba(255, 214, 153, 0.75);
       background: linear-gradient(135deg, #E84E00 0%, #FF6200 48%, #FF8C1A 100%);
       color: #FFFFFF;
       font-family: var(--sc-font-display);
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       letter-spacing: -0.01em;
       cursor: pointer;
@@ -1699,6 +1948,9 @@
         inset 0 1px 1px rgba(255, 245, 225, 0.52);
       animation: cinemaCtaGlow 2.2s ease-in-out infinite;
       transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), filter 180ms ease, border-color 180ms ease;
+    }
+    .cinema-option--live .cinema-enter-btn {
+      width: 100%;
     }
     .cinema-curtain.open .cinema-enter-btn {
       animation: cinemaEnterPop 540ms cubic-bezier(0.22, 1, 0.36, 1) 140ms backwards, cinemaCtaGlow 2.2s ease-in-out 680ms infinite;
@@ -1716,7 +1968,7 @@
     .cinema-enter-btn::after {
       content: "";
       position: absolute;
-      inset: -8px -12px;
+      inset: -8px -10px;
       border-radius: inherit;
       background: radial-gradient(ellipse at center, rgba(255, 118, 16, 0.55) 0%, rgba(255, 176, 32, 0.22) 48%, transparent 74%);
       filter: blur(12px);
@@ -1773,7 +2025,7 @@
     .cinema-enter-btn:hover {
       filter: brightness(1.08);
       border-color: #FFF4E0;
-      transform: translateY(-2px) scale(1.03);
+      transform: translateY(-2px) scale(1.02);
     }
     .cinema-enter-btn:hover .cinema-enter-arrow {
       animation: none;
@@ -1794,7 +2046,7 @@
       opacity: 0;
     }
     .cinema-play-btn {
-      padding: 8px 16px;
+      padding: 11px 16px;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.16);
       background: rgba(255, 255, 255, 0.05);
@@ -2354,15 +2606,19 @@
       .queue-pane { border-right: none; border-bottom: 1px solid var(--lw-hairline); }
       .queue-list { max-height: 360px; }
     }
+    @media (max-width: 820px) {
+      .cinema-choice-grid { grid-template-columns: 1fr; }
+      .cinema-option--live { order: -1; }
+      .cinema-option { padding: 14px; gap: 12px; }
+      .cinema-curtain { align-items: flex-start; padding: 14px; }
+    }
     @media (max-width: 760px) {
       .hero-copy h1 { font-size: clamp(2rem, 8.2vw, 2.7rem); }
       .insights-rail, .opp-ledger, .grid-3, .grid-2, .form-grid, .mini-metrics, .kpi-band, .reconcile-grid { grid-template-columns: 1fr; }
       .kpi-cell { border-right: 0; border-bottom: 1px solid #E2E8F0; }
       .kpi-cell:last-child { border-bottom: 0; }
       .transform-band { grid-template-columns: 1fr; }
-      .cinema-topbar { flex-wrap: wrap; justify-content: space-between; }
-      .cinema-top-label { font-size: 11.5px; }
-      .cinema-enter-btn { width: 100%; max-width: 320px; padding: 14px 24px; font-size: 15px; }
+      .cinema-enter-btn { width: 100%; padding: 13px 22px; font-size: 15px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -3118,33 +3374,106 @@
     </div>
   </footer>
 
-  <!-- CINEMA OPENING CURTAIN (THUMBNAIL POSTER -> SMOOTH TRANSITION TO LANDING PAGE) -->
-  <div class="cinema-curtain" id="cinemaCurtain" role="dialog" aria-modal="true" aria-label="Executive Walkthrough Introduction" onclick="if(event.target===this) dismissCinemaCurtain()">
-    <div class="cinema-card">
-      <div class="cinema-topbar">
-        <span class="cinema-top-label">
-          <span class="cinema-top-badge">Optional Walkthrough</span>
-          <span>Live interactive workbench ready behind</span>
-        </span>
-        <button type="button" class="cinema-skip-btn" onclick="dismissCinemaCurtain()" aria-label="Skip intro and enter live workbench">
-          <span>Skip to Live App</span>
-          <span class="cinema-skip-x" aria-hidden="true">&times;</span>
-        </button>
+  <!-- CINEMA OPENING CURTAIN (TWO-PATH CHOICE: WATCH WALKTHROUGH PREVIEW VS. CONTINUE TO LIVE WORKBENCH) -->
+  <div class="cinema-curtain" id="cinemaCurtain" role="dialog" aria-modal="true" aria-label="Choose how to explore ING Investments NL Workbench" onclick="if(event.target===this) dismissCinemaCurtain()">
+    <div class="cinema-shell">
+      <!-- MODE 1: SIDE-BY-SIDE CHOICE -->
+      <div class="cinema-choice-stage" id="cinemaChoiceStage">
+        <div class="cinema-header">
+          <div class="cinema-header-copy">
+            <span class="cinema-brand-line">ING Investments NL &middot; Head of AI Case Prototype</span>
+            <h2 class="cinema-heading">Choose how you'd like to explore</h2>
+          </div>
+          <button type="button" class="cinema-skip-btn" onclick="dismissCinemaCurtain()" aria-label="Skip intro and continue to live workbench">
+            <span>Skip to Live Workbench</span>
+            <span class="cinema-skip-x" aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="cinema-choice-grid">
+          <!-- OPTION A: WATCH THE WALKTHROUGH -->
+          <section class="cinema-option cinema-option--video" aria-label="Option A: Watch the Walkthrough">
+            <button type="button" class="cinema-preview-box" onclick="mountCinemaYouTubePlayer(true)" aria-label="Play Executive Walkthrough Video (8 minutes 37 seconds)">
+              <img class="cinema-poster-img" src="/assets/demo_thumbnail.jpg" alt="Sarp Sulun — ING Investments NL Executive Walkthrough Preview" />
+              <span class="cinema-video-scrim" aria-hidden="true"></span>
+              <span class="cinema-duration-tag">8:37</span>
+              <span class="cinema-play-pill"><span class="cinema-play-tri">&#9654;</span><span>Play Walkthrough Preview</span></span>
+            </button>
+            <div class="cinema-option-body">
+              <h3 class="cinema-option-title">Watch the Walkthrough</h3>
+              <p class="cinema-option-desc">Guided 8-minute video tour covering the 2,000-client data audit, 4-layer compliance guardrails, and 90-day rollout plan.</p>
+            </div>
+            <div class="cinema-option-actions">
+              <button type="button" class="cinema-watch-cta" id="btnCinemaPlay" onclick="mountCinemaYouTubePlayer(true)">&#9654;&nbsp; Watch Walkthrough (8:37)</button>
+              <a id="cinemaYtLink" href="https://youtu.be/wKReyc0u0kY" target="_blank" rel="noopener noreferrer" class="cinema-play-btn" style="text-decoration:none;">YouTube &nearr;</a>
+            </div>
+          </section>
+
+          <!-- OPTION B: CONTINUE TO LIVE WORKBENCH -->
+          <section class="cinema-option cinema-option--live" aria-label="Option B: Continue to Live Workbench">
+            <button type="button" class="cinema-live-preview" onclick="dismissCinemaCurtain()" aria-label="Preview and continue to Live Workbench">
+              <img class="cinema-live-bg" src="/assets/hero_backdrop.jpg" alt="" aria-hidden="true" />
+              <div class="cinema-mini-win">
+                <div class="cinema-mini-bar">
+                  <span class="cinema-mini-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="cinema-mini-title">Advisor Growth &amp; Retention Workbench</span>
+                  <span class="cinema-mini-online">Live &middot; 2,000 clients</span>
+                </div>
+                <div class="cinema-mini-rows">
+                  <div class="cinema-mini-row">
+                    <span><span class="cinema-mini-id">CUS-00553</span><span class="cinema-mini-seg">Private Banking</span></span>
+                    <span class="cinema-mini-chip cinema-mini-chip--blue">Brief Ready</span>
+                  </div>
+                  <div class="cinema-mini-row">
+                    <span><span class="cinema-mini-id">CUS-00635</span><span class="cinema-mini-seg">Prompt Injection</span></span>
+                    <span class="cinema-mini-chip cinema-mini-chip--green">Shield Blocked</span>
+                  </div>
+                  <div class="cinema-mini-row">
+                    <span><span class="cinema-mini-id">CUS-01351</span><span class="cinema-mini-seg">Consent = N</span></span>
+                    <span class="cinema-mini-chip cinema-mini-chip--amber">GDPR Lock</span>
+                  </div>
+                </div>
+              </div>
+            </button>
+            <div class="cinema-option-body">
+              <h3 class="cinema-option-title">Continue to Live Workbench</h3>
+              <p class="cinema-option-desc">Jump straight into the interactive 5-chapter web app—inspect live client briefs, compliance send locks, and the Case Assistant.</p>
+            </div>
+            <div class="cinema-option-actions">
+              <button type="button" class="cinema-enter-btn" id="btnCinemaEnter" onclick="dismissCinemaCurtain()">
+                <span class="cinema-enter-sheen" aria-hidden="true"></span>
+                <span class="cinema-live-dot" aria-hidden="true"></span>
+                <span>Continue to Live Workbench</span>
+                <span class="cinema-enter-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <div class="cinema-meta">Click outside or press <span class="mono">Esc</span> anytime to enter &middot; You can also open the walkthrough later via <strong>&#9654; Watch Demo</strong>.</div>
       </div>
-      <div class="cinema-frame-wrap" id="cinemaFrameWrap"></div>
-      <div class="cinema-dock">
-        <button type="button" class="cinema-enter-btn" id="btnCinemaEnter" onclick="dismissCinemaCurtain()">
-          <span class="cinema-enter-sheen" aria-hidden="true"></span>
-          <span class="cinema-live-dot" aria-hidden="true"></span>
-          <span>Enter Live Workbench</span>
-          <span class="cinema-enter-arrow" aria-hidden="true">&rarr;</span>
-        </button>
-        <div class="cinema-secondary-actions">
-          <button type="button" class="cinema-play-btn" id="btnCinemaPlay" onclick="mountCinemaYouTubePlayer(true)">&#9654;&nbsp; Watch Executive Demo (8:37)</button>
-          <a id="cinemaYtLink" href="https://youtu.be/wKReyc0u0kY" target="_blank" rel="noopener noreferrer" class="cinema-play-btn" style="text-decoration:none;">Open on YouTube &nearr;</a>
+
+      <!-- MODE 2: EXPANDED INLINE YOUTUBE PLAYER -->
+      <div class="cinema-player-stage" id="cinemaPlayerStage">
+        <div class="cinema-player-topbar">
+          <button type="button" class="cinema-skip-btn" onclick="renderCinemaPoster()" aria-label="Back to welcome options">
+            <span>&larr; Back to options</span>
+          </button>
+          <button type="button" class="cinema-skip-btn" onclick="dismissCinemaCurtain()" aria-label="Close video and continue to live workbench">
+            <span>Continue to Live Workbench</span>
+            <span class="cinema-skip-x" aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="cinema-frame-wrap" id="cinemaFrameWrap"></div>
+        <div class="cinema-player-dock">
+          <button type="button" class="cinema-enter-btn" onclick="dismissCinemaCurtain()">
+            <span class="cinema-live-dot" aria-hidden="true"></span>
+            <span>Continue to Live Workbench</span>
+            <span class="cinema-enter-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+          <a href="https://youtu.be/wKReyc0u0kY" target="_blank" rel="noopener noreferrer" class="cinema-play-btn" style="text-decoration:none;">Open on YouTube &nearr;</a>
         </div>
       </div>
-      <div class="cinema-meta">Click outside or press <span class="mono">Esc</span> anytime to enter &middot; Re-open this demo via <strong>&#9654; Watch Demo</strong>.</div>
     </div>
   </div>
 
@@ -4843,15 +5172,8 @@ ANTHROPIC_API_KEY=sk-ant-...
     function renderCinemaPoster() {
       const wrap = document.getElementById("cinemaFrameWrap");
       const curtain = document.getElementById("cinemaCurtain");
-      if (!wrap) return;
       if (curtain) curtain.classList.remove("video-playing");
-      wrap.innerHTML = `
-        <button type="button" class="cinema-poster-btn" onclick="mountCinemaYouTubePlayer(true)" aria-label="Play Executive Demo Video">
-          <img class="cinema-poster-img" src="/assets/demo_thumbnail.jpg" alt="Sarp Sulun — ING Investments NL Head of AI Case Submission" />
-          <span class="cinema-play-pill"><span class="cinema-play-tri">&#9654;</span><span>Click to Watch Walkthrough</span></span>
-        </button>`;
-      const playBtn = document.getElementById("btnCinemaPlay");
-      if (playBtn) playBtn.style.display = "";
+      if (wrap) wrap.innerHTML = "";
     }
 
     function mountCinemaYouTubePlayer(autoplay = true) {
@@ -4869,8 +5191,6 @@ ANTHROPIC_API_KEY=sk-ant-...
       iframe.allowFullscreen = true;
       iframe.src = buildCinemaEmbedUrl(autoplay);
       wrap.appendChild(iframe);
-      const playBtn = document.getElementById("btnCinemaPlay");
-      if (playBtn) playBtn.style.display = "none";
     }
 
     function openCinemaCurtain(autoStartVideo = false) {

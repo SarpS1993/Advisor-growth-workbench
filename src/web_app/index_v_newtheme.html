@@ -1431,8 +1431,8 @@
       transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1), filter 680ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     body.curtain-active .hero-runway {
-      transform: scale(0.965);
-      filter: blur(7px) brightness(0.75);
+      transform: scale(0.975);
+      filter: blur(3.5px) brightness(0.84);
     }
     .cinema-curtain {
       position: fixed;
@@ -1441,45 +1441,105 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 18px 20px;
       background:
-        radial-gradient(ellipse 960px 580px at 26% 52%, rgba(255, 98, 0, 0.16), transparent 68%),
-        radial-gradient(ellipse 920px 560px at 78% 48%, rgba(10, 132, 255, 0.18), transparent 68%),
-        rgba(4, 8, 19, 0.94);
-      backdrop-filter: blur(26px) saturate(160%);
-      -webkit-backdrop-filter: blur(26px) saturate(160%);
+        radial-gradient(ellipse 960px 580px at 26% 52%, rgba(255, 98, 0, 0.14), transparent 68%),
+        radial-gradient(ellipse 920px 560px at 78% 48%, rgba(10, 132, 255, 0.16), transparent 68%),
+        rgba(4, 8, 19, 0.84);
+      backdrop-filter: blur(18px) saturate(145%);
+      -webkit-backdrop-filter: blur(18px) saturate(145%);
       opacity: 1;
       transition: opacity 620ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .cinema-curtain.open { display: flex; }
     .cinema-curtain.closing { opacity: 0; pointer-events: none; }
     .cinema-card {
-      width: min(960px, 94vw);
-      max-height: 94dvh;
+      width: min(920px, 94vw);
+      max-height: 95dvh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 18px;
+      gap: 14px;
       transform: scale(1) translateY(0);
       transition: transform 640ms cubic-bezier(0.22, 1, 0.36, 1), opacity 540ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .cinema-curtain.closing .cinema-card {
-      transform: scale(1.06) translateY(-22px);
+      transform: scale(1.05) translateY(-20px);
       opacity: 0;
+    }
+    .cinema-topbar {
+      width: min(100%, calc(59dvh * 16 / 9));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 2px;
+    }
+    .cinema-top-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #B4C5DC;
+      letter-spacing: -0.005em;
+    }
+    .cinema-top-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #E2E8F0;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .cinema-skip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(15, 23, 42, 0.72);
+      color: #F8FAFC;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms var(--sc-ease-out);
+    }
+    .cinema-skip-btn:hover {
+      background: rgba(255, 98, 0, 0.24);
+      border-color: rgba(255, 176, 92, 0.72);
+      transform: translateY(-1px);
+    }
+    .cinema-skip-x {
+      display: inline-grid;
+      place-items: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      font-size: 12px;
+      line-height: 1;
     }
     .cinema-frame-wrap {
       position: relative;
-      width: min(100%, calc(72dvh * 16 / 9));
+      width: min(100%, calc(59dvh * 16 / 9));
       margin: 0 auto;
       aspect-ratio: 16 / 9;
-      border-radius: 20px;
+      border-radius: 18px;
       overflow: hidden;
       background: #040812;
       border: 1px solid rgba(255, 255, 255, 0.18);
       box-shadow:
-        0 40px 100px -18px rgba(0, 0, 0, 0.88),
-        0 0 80px -20px rgba(255, 98, 0, 0.22),
-        0 0 80px -20px rgba(10, 132, 255, 0.22);
+        0 34px 86px -18px rgba(0, 0, 0, 0.86),
+        0 0 70px -22px rgba(255, 98, 0, 0.20),
+        0 0 70px -22px rgba(10, 132, 255, 0.22);
     }
     .cinema-poster-btn {
       position: absolute;
@@ -1506,39 +1566,40 @@
     .cinema-play-pill {
       position: absolute;
       left: 50%;
-      bottom: 22px;
+      bottom: 18px;
       transform: translateX(-50%);
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 10px 20px;
+      gap: 9px;
+      padding: 8px 18px;
       border-radius: 999px;
-      background: rgba(10, 14, 24, 0.82);
+      background: rgba(10, 14, 24, 0.84);
       border: 1px solid rgba(255, 255, 255, 0.26);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       color: #FFFFFF;
-      font-size: 13.5px;
-      font-weight: 700;
+      font-size: 13px;
+      font-weight: 600;
       letter-spacing: -0.01em;
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
       transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease;
     }
     .cinema-poster-btn:hover .cinema-play-pill {
-      transform: translateX(-50%) scale(1.05);
-      background: #FF6200;
-      border-color: rgba(255, 220, 190, 0.75);
+      transform: translateX(-50%) scale(1.04);
+      background: rgba(255, 98, 0, 0.92);
+      border-color: rgba(255, 220, 190, 0.78);
     }
     .cinema-play-tri {
-      width: 24px;
-      height: 24px;
+      width: 22px;
+      height: 22px;
       border-radius: 50%;
-      background: #FF6200;
+      background: rgba(255, 255, 255, 0.18);
       display: inline-grid;
       place-items: center;
-      font-size: 10px;
+      font-size: 9.5px;
       color: #FFFFFF;
       padding-left: 2px;
+      transition: background-color 180ms ease, color 180ms ease;
     }
     .cinema-poster-btn:hover .cinema-play-tri {
       background: #FFFFFF;
@@ -1553,39 +1614,204 @@
     }
     .cinema-dock {
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 12px;
+      gap: 11px;
+      width: 100%;
+      margin-top: 2px;
+    }
+    .cinema-secondary-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
       flex-wrap: wrap;
     }
+    @keyframes cinemaEnterPop {
+      0% { opacity: 0; transform: translateY(10px) scale(0.94); }
+      70% { opacity: 1; transform: translateY(-2px) scale(1.02); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes cinemaSonarRing {
+      0% {
+        transform: scale(1);
+        opacity: 0.85;
+      }
+      72%, 100% {
+        transform: scale(1.14, 1.44);
+        opacity: 0;
+      }
+    }
+    @keyframes cinemaCtaGlow {
+      0%, 100% {
+        box-shadow:
+          0 16px 42px -6px rgba(255, 98, 0, 0.78),
+          0 0 30px 0px rgba(255, 140, 26, 0.56),
+          0 0 64px -8px rgba(255, 98, 0, 0.42),
+          inset 0 1px 1px rgba(255, 245, 225, 0.52);
+      }
+      50% {
+        box-shadow:
+          0 20px 56px -4px rgba(255, 98, 0, 0.96),
+          0 0 46px 6px rgba(255, 168, 38, 0.78),
+          0 0 88px -4px rgba(255, 98, 0, 0.58),
+          inset 0 1px 1px rgba(255, 255, 255, 0.72);
+      }
+    }
+    @keyframes cinemaSheenSweep {
+      0%, 50% { transform: translateX(-160%) skewX(-24deg); opacity: 0; }
+      58% { opacity: 0.95; }
+      88% { transform: translateX(270%) skewX(-24deg); opacity: 0; }
+      100% { transform: translateX(270%) skewX(-24deg); opacity: 0; }
+    }
+    @keyframes cinemaArrowNudge {
+      0%, 56%, 100% { transform: translateX(0); }
+      72% { transform: translateX(6px); }
+      84% { transform: translateX(1px); }
+    }
+    @keyframes cinemaAmbientHalo {
+      0%, 100% { opacity: 0.55; transform: scale(0.98); }
+      50% { opacity: 0.95; transform: scale(1.06); }
+    }
     .cinema-enter-btn {
-      padding: 12px 26px;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 15px 36px;
       border-radius: 999px;
-      border: 0;
-      background: #0A84FF;
+      border: 1.5px solid rgba(255, 214, 153, 0.75);
+      background: linear-gradient(135deg, #E84E00 0%, #FF6200 48%, #FF8C1A 100%);
       color: #FFFFFF;
-      font-size: 14.5px;
-      font-weight: 700;
+      font-family: var(--sc-font-display);
+      font-size: 16px;
+      font-weight: 800;
       letter-spacing: -0.01em;
       cursor: pointer;
-      box-shadow: 0 14px 34px -8px rgba(10, 132, 255, 0.65);
-      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms ease;
+      isolation: isolate;
+      text-shadow: 0 1px 3px rgba(72, 18, 0, 0.45);
+      box-shadow:
+        0 16px 42px -6px rgba(255, 98, 0, 0.78),
+        0 0 30px 0px rgba(255, 140, 26, 0.56),
+        0 0 64px -8px rgba(255, 98, 0, 0.42),
+        inset 0 1px 1px rgba(255, 245, 225, 0.52);
+      animation: cinemaCtaGlow 2.2s ease-in-out infinite;
+      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), filter 180ms ease, border-color 180ms ease;
     }
-    .cinema-enter-btn:hover { background: #3B9BFF; transform: translateY(-1px); }
+    .cinema-curtain.open .cinema-enter-btn {
+      animation: cinemaEnterPop 540ms cubic-bezier(0.22, 1, 0.36, 1) 140ms backwards, cinemaCtaGlow 2.2s ease-in-out 680ms infinite;
+    }
+    .cinema-enter-btn::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      border-radius: inherit;
+      border: 2px solid rgba(255, 176, 56, 0.88);
+      pointer-events: none;
+      z-index: -1;
+      animation: cinemaSonarRing 2.1s cubic-bezier(0.16, 1, 0.3, 1) 700ms infinite;
+    }
+    .cinema-enter-btn::after {
+      content: "";
+      position: absolute;
+      inset: -8px -12px;
+      border-radius: inherit;
+      background: radial-gradient(ellipse at center, rgba(255, 118, 16, 0.55) 0%, rgba(255, 176, 32, 0.22) 48%, transparent 74%);
+      filter: blur(12px);
+      pointer-events: none;
+      z-index: -2;
+      animation: cinemaAmbientHalo 2.2s ease-in-out 680ms infinite;
+    }
+    .cinema-enter-sheen {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .cinema-enter-sheen::after {
+      content: "";
+      position: absolute;
+      top: -20%;
+      bottom: -20%;
+      left: 0;
+      width: 44%;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 250, 235, 0.62) 50%, transparent 100%);
+      animation: cinemaSheenSweep 2.8s cubic-bezier(0.22, 1, 0.36, 1) 800ms infinite;
+    }
+    .cinema-enter-btn > span:not(.cinema-enter-sheen) {
+      position: relative;
+      z-index: 1;
+    }
+    .cinema-live-dot {
+      position: relative;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.95);
+      flex-shrink: 0;
+    }
+    .cinema-live-dot::after {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: 50%;
+      background: rgba(255, 245, 215, 0.78);
+      animation: qaDotPing 1.9s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .cinema-enter-arrow {
+      display: inline-block;
+      font-size: 18px;
+      line-height: 1;
+      animation: cinemaArrowNudge 2.1s ease-in-out 850ms infinite;
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cinema-enter-btn:hover {
+      filter: brightness(1.08);
+      border-color: #FFF4E0;
+      transform: translateY(-2px) scale(1.03);
+    }
+    .cinema-enter-btn:hover .cinema-enter-arrow {
+      animation: none;
+      transform: translateX(6px);
+    }
+    .cinema-enter-btn:active {
+      transform: translateY(0) scale(0.985);
+    }
+    /* Calm down the attention loop while the user is actively watching the embedded demo */
+    .cinema-curtain.video-playing .cinema-enter-btn,
+    .cinema-curtain.video-playing .cinema-enter-arrow {
+      animation: none;
+    }
+    .cinema-curtain.video-playing .cinema-enter-btn::before,
+    .cinema-curtain.video-playing .cinema-enter-btn::after,
+    .cinema-curtain.video-playing .cinema-enter-sheen::after {
+      animation: none;
+      opacity: 0;
+    }
     .cinema-play-btn {
-      padding: 11px 22px;
+      padding: 8px 16px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(255, 255, 255, 0.08);
-      color: #F8FAFC;
-      font-size: 14px;
-      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #CBD5E1;
+      font-size: 13px;
+      font-weight: 500;
       cursor: pointer;
       backdrop-filter: blur(12px);
-      transition: background-color 160ms ease, border-color 160ms ease, transform 180ms ease;
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 180ms ease;
     }
-    .cinema-play-btn:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.38); transform: translateY(-1px); }
-    .cinema-meta { font-size: 12px; color: #7D8798; text-align: center; }
+    .cinema-play-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.34);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+    .cinema-meta { font-size: 12px; color: #8A99B0; text-align: center; }
 
     /* Apple-Minimalist Glowing Mini-Window Dock & Full-Height Slide-Over Case Assistant Sidebar */
     @property --qa-angle {
@@ -2134,11 +2360,16 @@
       .kpi-cell { border-right: 0; border-bottom: 1px solid #E2E8F0; }
       .kpi-cell:last-child { border-bottom: 0; }
       .transform-band { grid-template-columns: 1fr; }
+      .cinema-topbar { flex-wrap: wrap; justify-content: space-between; }
+      .cinema-top-label { font-size: 11.5px; }
+      .cinema-enter-btn { width: 100%; max-width: 320px; padding: 14px 24px; font-size: 15px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .qa-launcher, .qa-launcher-dot::after { animation: none !important; }
+      .qa-launcher, .qa-launcher-dot::after,
+      .cinema-enter-btn, .cinema-enter-btn::before, .cinema-enter-btn::after, .cinema-enter-sheen::after,
+      .cinema-live-dot::after, .cinema-enter-arrow { animation: none !important; }
       .hero-runway { height: auto; min-height: 0; }
       .hero-sticky { position: relative; height: auto; padding-bottom: 48px; }
       .reveal, .glide-left, .glide-right, .wipe-reveal, .chart-unfold, .stagger-row, .opp-bubble-g, .lw-window-entrance { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
@@ -2890,13 +3121,30 @@
   <!-- CINEMA OPENING CURTAIN (THUMBNAIL POSTER -> SMOOTH TRANSITION TO LANDING PAGE) -->
   <div class="cinema-curtain" id="cinemaCurtain" role="dialog" aria-modal="true" aria-label="Executive Walkthrough Introduction" onclick="if(event.target===this) dismissCinemaCurtain()">
     <div class="cinema-card">
+      <div class="cinema-topbar">
+        <span class="cinema-top-label">
+          <span class="cinema-top-badge">Optional Walkthrough</span>
+          <span>Live interactive workbench ready behind</span>
+        </span>
+        <button type="button" class="cinema-skip-btn" onclick="dismissCinemaCurtain()" aria-label="Skip intro and enter live workbench">
+          <span>Skip to Live App</span>
+          <span class="cinema-skip-x" aria-hidden="true">&times;</span>
+        </button>
+      </div>
       <div class="cinema-frame-wrap" id="cinemaFrameWrap"></div>
       <div class="cinema-dock">
-        <button type="button" class="cinema-play-btn" id="btnCinemaPlay" onclick="mountCinemaYouTubePlayer(true)">&#9654;&nbsp; Watch Executive Demo (8:37)</button>
-        <button type="button" class="cinema-enter-btn" onclick="dismissCinemaCurtain()">Enter Live Workbench &rarr;</button>
-        <a id="cinemaYtLink" href="https://youtu.be/wKReyc0u0kY" target="_blank" rel="noopener noreferrer" class="cinema-play-btn" style="text-decoration:none;">Open on YouTube &nearr;</a>
+        <button type="button" class="cinema-enter-btn" id="btnCinemaEnter" onclick="dismissCinemaCurtain()">
+          <span class="cinema-enter-sheen" aria-hidden="true"></span>
+          <span class="cinema-live-dot" aria-hidden="true"></span>
+          <span>Enter Live Workbench</span>
+          <span class="cinema-enter-arrow" aria-hidden="true">&rarr;</span>
+        </button>
+        <div class="cinema-secondary-actions">
+          <button type="button" class="cinema-play-btn" id="btnCinemaPlay" onclick="mountCinemaYouTubePlayer(true)">&#9654;&nbsp; Watch Executive Demo (8:37)</button>
+          <a id="cinemaYtLink" href="https://youtu.be/wKReyc0u0kY" target="_blank" rel="noopener noreferrer" class="cinema-play-btn" style="text-decoration:none;">Open on YouTube &nearr;</a>
+        </div>
       </div>
-      <div class="cinema-meta">Click the poster to play inline, press <span class="mono">Esc</span> or click outside to reveal the live workbench &middot; Re-open anytime via <strong>&#9654; Watch Demo</strong>.</div>
+      <div class="cinema-meta">Click outside or press <span class="mono">Esc</span> anytime to enter &middot; Re-open this demo via <strong>&#9654; Watch Demo</strong>.</div>
     </div>
   </div>
 
@@ -4594,7 +4842,9 @@ ANTHROPIC_API_KEY=sk-ant-...
 
     function renderCinemaPoster() {
       const wrap = document.getElementById("cinemaFrameWrap");
+      const curtain = document.getElementById("cinemaCurtain");
       if (!wrap) return;
+      if (curtain) curtain.classList.remove("video-playing");
       wrap.innerHTML = `
         <button type="button" class="cinema-poster-btn" onclick="mountCinemaYouTubePlayer(true)" aria-label="Play Executive Demo Video">
           <img class="cinema-poster-img" src="/assets/demo_thumbnail.jpg" alt="Sarp Sulun — ING Investments NL Head of AI Case Submission" />
@@ -4606,7 +4856,9 @@ ANTHROPIC_API_KEY=sk-ant-...
 
     function mountCinemaYouTubePlayer(autoplay = true) {
       const wrap = document.getElementById("cinemaFrameWrap");
+      const curtain = document.getElementById("cinemaCurtain");
       if (!wrap) return;
+      if (curtain) curtain.classList.add("video-playing");
       wrap.innerHTML = "";
       const iframe = document.createElement("iframe");
       iframe.id = "cinemaIframe";
@@ -4643,7 +4895,7 @@ ANTHROPIC_API_KEY=sk-ant-...
       document.body.classList.remove("curtain-active");
       document.body.style.overflow = "";
       setTimeout(() => {
-        curtain.classList.remove("open", "closing");
+        curtain.classList.remove("open", "closing", "video-playing");
         if (wrap) wrap.innerHTML = "";
       }, 640);
     }

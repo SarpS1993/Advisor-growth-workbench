@@ -897,75 +897,160 @@
       transform: translateY(0) scale(1);
     }
 
+    /* =====================================================================
+       APPLE / MERCURY LIGHT STUDIO WORKBENCH (CHAPTER 5)
+       ===================================================================== */
     .copilot-window {
-      background: rgba(255, 255, 255, 0.90);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      background: #FBFBFD;
       color: var(--lw-ink);
-      border: 1px solid var(--lw-hairline-strong);
-      border-radius: var(--r-lg);
-      box-shadow: 0 24px 64px -20px rgba(15, 23, 42, 0.16), 0 4px 16px -4px rgba(15, 23, 42, 0.06);
-      overflow: hidden;
+      border: 1px solid rgba(15, 23, 42, 0.11);
+      border-radius: 18px;
+      box-shadow: 0 24px 64px -20px rgba(15, 23, 42, 0.16), 0 4px 14px rgba(15, 23, 42, 0.05);
+      overflow: visible;
     }
-    .copilot-topbar {
+
+    /* 1. Single Sleek Command Header Bar */
+    .cmd-bar {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid #E2E8F0;
+      border-radius: 18px 18px 0 0;
+      padding: 11px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       flex-wrap: wrap;
-      padding: 13px 20px;
-      background: var(--lw-subtle);
-      border-bottom: 1px solid var(--lw-hairline);
     }
-    .safeguard-bar { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
-    .sg-btn {
+    .demo-strip {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      flex-wrap: wrap;
+      flex: 1;
+      min-width: 0;
+    }
+    .demo-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #64748B;
+      margin-right: 3px;
+    }
+    .demo-group {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 11px;
-      border-radius: 6px;
-      border: 1px solid var(--lw-hairline-strong);
-      background: #FFFFFF;
-      color: var(--lw-ink);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 140ms var(--sc-ease-out), border-color 140ms var(--sc-ease-out);
+      gap: 2px;
+      padding: 2px 4px 2px 2px;
+      border-radius: 7px;
+      background: transparent;
+      transition: background-color 140ms ease;
     }
-    .sg-btn:hover { background: #EFF6FF; border-color: var(--lw-accent); color: var(--lw-accent); }
-    .sg-btn.active { background: var(--lw-accent); border-color: var(--lw-accent); color: #FFFFFF; }
-    .sg-btn.active .sg-dot { background: #FFFFFF !important; }
-    .sg-dot { width: 7px; height: 7px; border-radius: 50%; }
+    .demo-group:hover { background: #EFF3F9; }
+    .demo-group.active { background: #EEF6FF; }
+    .demo-tab {
+      padding: 5px 5px;
+      border-radius: 6px;
+      border: 0;
+      background: transparent;
+      color: #43536B;
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .demo-group.active .demo-tab { color: #0071E3; font-weight: 700; }
 
-    .spotlight-bar {
+    .cmd-right {
       display: flex;
       align-items: center;
       gap: 7px;
-      flex-wrap: wrap;
-      padding: 10px 20px;
-      border-bottom: 1px solid var(--lw-hairline);
-      background: #FFFFFF;
+      flex-shrink: 0;
     }
-    .spot-label { font-size: 12px; font-weight: 700; color: var(--lw-ink-muted); margin-right: 4px; }
-    .spot-btn {
-      padding: 4px 10px;
-      border-radius: 6px;
-      border: 1px solid var(--lw-hairline);
-      background: var(--lw-subtle);
-      color: var(--lw-ink-soft);
-      font-size: 12px;
+    .s-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+    .dot-green { background: #16A34A; }
+    .dot-amber { background: #D97706; }
+    .dot-red { background: #DC2626; }
+    .dot-blue { background: #0071E3; }
+    .dot-muted { background: #94A3B8; }
+
+    /* Active Safeguards Popover */
+    .popover-anchor { position: relative; }
+    .sg-popover {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      width: 396px;
+      max-width: calc(100vw - 32px);
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 14px;
+      box-shadow: 0 24px 56px -14px rgba(15, 23, 42, 0.24);
+      padding: 12px;
+      display: none;
+      z-index: 95;
+    }
+    .sg-popover.open { display: block; animation: popFade 160ms var(--sc-ease-out); }
+    @keyframes popFade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+    .sg-pop-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 2px 6px 9px;
+      border-bottom: 1px solid #E2E8F0;
+      margin-bottom: 6px;
+      font-size: 12px; font-weight: 700; color: #0B1426;
+    }
+    .sg-row {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+      padding: 8px 9px; border-radius: 9px;
+      transition: background-color 120ms ease;
+    }
+    .sg-row:hover { background: #F5F7FA; }
+    .sg-row-btn {
+      flex: 1; display: flex; align-items: flex-start; gap: 9px;
+      border: 0; background: transparent; text-align: left; cursor: pointer; padding: 0;
+    }
+    .sg-item-title { font-size: 12.5px; font-weight: 600; color: #0B1426; line-height: 1.25; }
+    .sg-item-desc { font-size: 11.5px; color: #64748B; margin-top: 2px; line-height: 1.35; }
+
+    /* 2. Split Queue Rail + Editorial Dossier Shell */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      min-height: 760px;
+      overflow: hidden;
+    }
+    .queue-pane {
+      border-right: 1px solid #E2E8F0;
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      max-height: 880px;
+    }
+    .queue-controls {
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid #E2E8F0;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .queue-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .queue-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .btn-clear-filter {
+      border: 0;
+      background: transparent;
+      color: #0071E3;
+      font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
-      transition: color 130ms var(--sc-ease-out), border-color 130ms var(--sc-ease-out), background-color 130ms var(--sc-ease-out);
+      padding: 0;
     }
-    .spot-btn:hover { color: var(--lw-accent); border-color: var(--lw-accent); background: #EFF6FF; }
-    .spot-btn.active { background: var(--lw-accent); border-color: var(--lw-accent); color: #FFFFFF; }
-    .spot-group { display: inline-flex; align-items: center; gap: 4px; }
-
-    .workspace-grid { display: grid; grid-template-columns: 345px minmax(0, 1fr); min-height: 760px; }
-    .queue-pane { border-right: 1px solid var(--lw-hairline); display: flex; flex-direction: column; background: var(--lw-subtle); }
-    .queue-controls { padding: 14px 16px; border-bottom: 1px solid var(--lw-hairline); background: #FFFFFF; }
-    .queue-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 9px; }
+    .btn-clear-filter:hover { text-decoration: underline; }
 
     /* Dark inputs (Modal & Act 4 Policy tester) */
     .input-ctrl, .f-input, .f-area {
@@ -984,74 +1069,142 @@
     .light-workspace-band .f-input,
     .light-workspace-band .f-area {
       background: #FFFFFF;
-      border-color: var(--lw-hairline-strong);
-      color: var(--lw-ink);
+      border: 1px solid #CBD5E1;
+      color: #0B1426;
+      border-radius: 8px;
+      font-size: 12.5px;
+      padding: 7px 10px;
+    }
+    .light-workspace-band .queue-controls .input-ctrl {
+      background: #F5F7FA;
+      border-color: #E2E8F0;
+    }
+    .light-workspace-band .input-ctrl:focus,
+    .light-workspace-band .f-input:focus,
+    .light-workspace-band .f-area:focus {
+      outline: none;
+      background: #FFFFFF;
+      border-color: #0071E3;
+      box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.13);
     }
     .light-workspace-band .input-ctrl option,
-    .light-workspace-band .f-input option { background: #FFFFFF; color: var(--lw-ink); }
-    .f-area { min-height: 126px; resize: vertical; line-height: 1.55; }
-    .f-label { display: block; font-size: 12px; font-weight: 600; color: var(--sc-ink-soft); margin-bottom: 4px; }
-    .light-workspace-band .f-label { color: var(--lw-ink-soft); }
+    .light-workspace-band .f-input option { background: #FFFFFF; color: #0B1426; }
+    .f-area { min-height: 122px; resize: vertical; line-height: 1.5; }
+    .f-label { display: block; font-size: 11.5px; font-weight: 600; color: var(--sc-ink-soft); margin-bottom: 4px; }
+    .light-workspace-band .f-label { color: #43536B; }
 
     .light-workspace-band .btn-ghost {
       background: #FFFFFF;
-      border-color: var(--lw-hairline-strong);
-      color: var(--lw-ink);
+      border-color: #CBD5E1;
+      color: #0B1426;
     }
-    .light-workspace-band .btn-ghost:hover:not(:disabled) { background: var(--lw-subtle); border-color: var(--lw-accent); color: var(--lw-accent); }
-    .light-workspace-band .btn-primary { background: var(--lw-accent); color: #FFFFFF; box-shadow: 0 4px 14px -4px rgba(37, 99, 235, 0.45); }
-    .light-workspace-band .btn-primary:hover:not(:disabled) { background: var(--lw-accent-hover); }
+    .light-workspace-band .btn-ghost:hover:not(:disabled) { background: #F5F7FA; border-color: #94A3B8; color: #0B1426; }
+    .light-workspace-band .btn-quiet {
+      background: transparent;
+      border-color: transparent;
+      color: #43536B;
+    }
+    .light-workspace-band .btn-quiet:hover:not(:disabled) { background: #EFF3F9; color: #0B1426; }
+    .light-workspace-band .btn-primary { background: #0071E3; color: #FFFFFF; box-shadow: 0 4px 12px -4px rgba(0, 113, 227, 0.55); }
+    .light-workspace-band .btn-primary:hover:not(:disabled) { background: #005BB5; }
     .light-workspace-band .btn-danger { background: #FEF2F2; border-color: #FECACA; color: #B91C1C; }
     .light-workspace-band .btn-danger:hover:not(:disabled) { background: #FEE2E2; }
 
-    /* Crisp Light-Mode Tags inside Chapter 5 */
-    .light-workspace-band .tag-blue { background: #EFF6FF; border-color: #BFDBFE; color: #1D4ED8; }
-    .light-workspace-band .tag-green { background: #ECFDF5; border-color: #A7F3D0; color: #047857; }
+    /* Crisp Light-Mode Tags & Whisper ? Tooltips inside Chapter 5 */
+    .light-workspace-band .tag-blue { background: #EEF6FF; border-color: #BFDBFE; color: #1D4ED8; }
+    .light-workspace-band .tag-green { background: #F0FDF4; border-color: #BBF7D0; color: #15803D; }
     .light-workspace-band .tag-amber { background: #FFFBEB; border-color: #FDE68A; color: #B45309; }
     .light-workspace-band .tag-red { background: #FEF2F2; border-color: #FECACA; color: #B91C1C; }
     .light-workspace-band .tag-muted { background: #F1F5F9; border-color: #CBD5E1; color: #475569; }
-    .light-workspace-band .tip-btn { background: #FFFFFF; border-color: var(--lw-hairline-strong); color: var(--lw-ink-muted); }
-
-    .queue-list { flex: 1; max-height: 830px; overflow-y: auto; overscroll-behavior: contain; }
-    .q-btn {
-      width: 100%;
-      text-align: left;
-      padding: 12px 16px;
-      border: none;
-      border-bottom: 1px solid var(--lw-hairline);
-      background: transparent;
-      cursor: pointer;
-      display: block;
-      transition: background-color 120ms var(--sc-ease-out);
+    .light-workspace-band .tip-btn {
+      width: 16px; height: 16px; font-size: 10px;
+      background: #FFFFFF; border-color: #CBD5E1; color: #64748B;
     }
-    .q-btn:hover { background: #FFFFFF; }
-    .q-btn.selected { background: #EFF6FF; box-shadow: inset 3px 0 0 var(--lw-accent); }
-    .q-row1 { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
-    .q-id { font-family: var(--sc-font-display); font-weight: 700; font-size: 13.5px; color: var(--lw-ink); }
-    .q-theme { font-size: 12.5px; color: var(--lw-ink-soft); margin-bottom: 4px; }
-    .q-row2 { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--lw-ink-muted); font-variant-numeric: tabular-nums; }
+    .light-workspace-band .tip-btn:hover,
+    .light-workspace-band .tip-btn:focus-visible {
+      border-color: #0071E3; background: #0071E3; color: #FFFFFF;
+    }
 
-    .dossier-pane { padding: 24px 28px; min-width: 0; background: #FFFFFF; color: var(--lw-ink); }
-    .pipeline-strip {
+    /* Whisper-thin Apple-style queue list */
+    .queue-list { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+    .queue-list::-webkit-scrollbar { width: 6px; }
+    .queue-list::-webkit-scrollbar-track { background: transparent; }
+    .queue-list::-webkit-scrollbar-thumb { background: rgba(15, 23, 42, 0.16); border-radius: 99px; }
+    .queue-list::-webkit-scrollbar-thumb:hover { background: rgba(15, 23, 42, 0.30); }
+
+    .q-row {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 11px 14px 11px 13px;
+      border: 0;
+      border-left: 2.5px solid transparent;
+      border-bottom: 1px solid #F1F5F9;
+      background: transparent;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 120ms ease, border-color 120ms ease;
+    }
+    .q-row:hover { background: #FBFBFD; }
+    .q-row.selected { background: #EEF6FF; border-left-color: #0071E3; }
+    .q-line1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .q-id-group { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .q-id { font-family: var(--sc-font-mono); font-size: 13px; font-weight: 700; color: #0B1426; }
+    .q-seg { font-size: 11.5px; font-weight: 500; color: #64748B; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .q-score { font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; color: #0B1426; flex-shrink: 0; }
+    .q-row.selected .q-score { color: #0071E3; }
+    .q-line2 { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; color: #43536B; }
+    .q-theme { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .q-flag { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; color: #64748B; flex-shrink: 0; }
+    .q-flag.hold { color: #B91C1C; }
+    .q-flag.approved { color: #15803D; }
+    .q-flag.dropoff { color: #B45309; }
+
+    /* 3. Right Editorial Dossier Canvas */
+    .dossier-pane {
+      padding: 22px 26px 26px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background: #FBFBFD;
+      color: #0B1426;
+    }
+    .hero-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hero-id-row { display: flex; align-items: baseline; gap: 11px; flex-wrap: wrap; }
+    .hero-id {
+      font-family: var(--sc-font-display);
+      font-size: 27px; font-weight: 800; letter-spacing: -0.03em; color: #0B1426; line-height: 1.1;
+    }
+    .hero-seg-text { font-size: 14px; font-weight: 600; color: #0071E3; }
+    .hero-alias { font-size: 12px; color: #15803D; font-weight: 600; }
+    .hero-meta { margin-top: 4px; font-size: 13px; color: #64748B; }
+    .status-rail { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding-top: 4px; }
+    .status-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; color: #43536B; }
+
+    /* Hairline 4-Column KPI Band */
+    .kpi-band {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 10px;
-      padding: 11px 14px;
-      border-radius: var(--r-md);
-      background: var(--lw-subtle);
-      border: 1px solid var(--lw-hairline);
-      margin-bottom: 18px;
-      font-size: 11.5px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 13px;
+      overflow: hidden;
     }
-    .ps-step strong { display: block; color: var(--lw-ink); font-size: 12px; }
-    .ps-step span { color: var(--lw-ink-muted); }
+    .kpi-cell { padding: 13px 16px; border-right: 1px solid #E2E8F0; }
+    .kpi-cell:last-child { border-right: 0; }
+    .kpi-label { font-size: 12px; font-weight: 500; color: #64748B; }
+    .kpi-val { margin-top: 4px; font-family: var(--sc-font-display); font-size: 20px; font-weight: 700; letter-spacing: -0.025em; color: #0B1426; font-variant-numeric: tabular-nums; line-height: 1.2; }
+    .kpi-sub { margin-top: 3px; font-size: 12px; color: #64748B; }
 
-    .dossier-hero { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
-    .dossier-name-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
-    .dossier-name { font-size: 24px; font-weight: 800; color: var(--lw-ink); }
-    .dossier-sub { font-size: 13px; color: var(--lw-ink-soft); margin-top: 4px; }
-
-    /* Shared mini-metrics (dark in Act 4 Added Source #2, crisp light in Act 5 Dossier) */
+    /* Shared mini-metrics (kept for Act 4 Added Source #2) */
     .mini-metrics {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1066,105 +1219,193 @@
     .mm-val { font-family: var(--sc-font-display); font-size: 18px; font-weight: 700; color: var(--sc-ink); font-variant-numeric: tabular-nums; margin-top: 2px; }
     .mm-sub { font-size: 11.5px; color: var(--sc-ink-muted); margin-top: 2px; }
 
-    .light-workspace-band .mini-metrics { background: var(--lw-subtle); border-color: var(--lw-hairline); }
-    .light-workspace-band .mm-label { color: var(--lw-ink-muted); }
-    .light-workspace-band .mm-val { color: var(--lw-ink); }
-    .light-workspace-band .mm-sub { color: var(--lw-ink-muted); }
-
-    .alert-strip { padding: 13px 15px; border-radius: var(--r-md); font-size: 13px; margin-bottom: 14px; border: 1px solid transparent; }
+    /* Alert Strips & Calm Left-Accent Callouts */
+    .alert-strip { padding: 13px 15px; border-radius: var(--r-md); font-size: 13px; margin-bottom: 10px; border: 1px solid transparent; }
     .alert-strip > strong:first-child { display: block; margin-bottom: 4px; }
     .alert-red { background: var(--red-soft); border-color: var(--red-border); color: #FECACA; }
     .alert-amber { background: var(--amber-soft); border-color: var(--amber-border); color: #FDE68A; }
     .alert-green { background: var(--green-soft); border-color: var(--green-border); color: #A7F3D0; }
     .alert-blue { background: var(--sc-accent-soft); border-color: rgba(59, 130, 246, 0.30); color: #DBEAFE; }
 
-    .light-workspace-band .alert-red { background: #FEF2F2; border-color: #FCA5A5; color: #7F1D1D; }
-    .light-workspace-band .alert-amber { background: #FFFBEB; border-color: #FCD34D; color: #78350F; }
-    .light-workspace-band .alert-green { background: #ECFDF5; border-color: #6EE7B7; color: #064E3B; }
-    .light-workspace-band .alert-blue { background: #EFF6FF; border-color: #BFDBFE; color: #1E3A8A; }
+    .light-workspace-band .alert-strip {
+      border-radius: 10px;
+      border-left-width: 3px;
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+    .light-workspace-band .alert-red { background: #FFF8F8; border-color: #FECACA; border-left-color: #DC2626; color: #7F1D1D; }
+    .light-workspace-band .alert-amber { background: #FFFDF7; border-color: #FDE68A; border-left-color: #D97706; color: #78350F; }
+    .light-workspace-band .alert-green { background: #F7FEF9; border-color: #BBF7D0; border-left-color: #16A34A; color: #064E3B; }
+    .light-workspace-band .alert-blue { background: #F4F9FF; border-color: #BFDBFE; border-left-color: #0071E3; color: #1E3A8A; }
 
-    .reconcile-box { margin-top: 10px; padding: 12px 14px; border-radius: var(--r-sm); background: #FFFFFF; border: 1px solid #F59E0B; }
-    .reconcile-grid { display: grid; grid-template-columns: 155px 140px minmax(0, 1fr) auto; gap: 8px; align-items: end; margin-top: 8px; }
+    .reconcile-box { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #E2E8F0; }
+    .reconcile-grid { display: grid; grid-template-columns: 145px 135px minmax(0, 1fr) auto; gap: 8px; align-items: end; margin-top: 8px; }
 
-    .ai-regen-bar {
+    /* Clean Underline Sub-Tabs */
+    .subtab-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      border-bottom: 1px solid #E2E8F0;
       gap: 14px;
       flex-wrap: wrap;
-      padding: 13px 16px;
-      border-radius: var(--r-md);
-      background: #EFF6FF;
-      border: 1px solid #BFDBFE;
-      margin-bottom: 16px;
     }
+    .subtabs { display: flex; gap: 22px; }
+    .subtab-btn {
+      padding: 9px 2px;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      background: transparent;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #64748B;
+      cursor: pointer;
+    }
+    .subtab-btn:hover { color: #0B1426; }
+    .subtab-btn.active { color: #0B1426; border-bottom-color: #0071E3; }
 
+    /* Keep modal segmented control intact */
     .segmented {
       display: inline-flex;
-      background: var(--lw-subtle);
+      background: rgba(6, 10, 19, 0.65);
       padding: 3px;
       border-radius: var(--r-sm);
-      border: 1px solid var(--lw-hairline);
+      border: 1px solid var(--sc-hairline);
       gap: 2px;
       margin-bottom: 16px;
     }
-    .modal-box .segmented { background: rgba(6, 10, 19, 0.65); border-color: var(--sc-hairline); }
-    .seg-btn { padding: 7px 14px; border: none; background: transparent; border-radius: 6px; font-size: 12.5px; font-weight: 600; color: var(--lw-ink-muted); cursor: pointer; }
-    .seg-btn.active { background: #FFFFFF; color: var(--lw-ink); box-shadow: 0 1px 3px rgba(15, 23, 42, 0.10); }
-    .modal-box .seg-btn { color: var(--sc-ink-muted); }
-    .modal-box .seg-btn.active { background: var(--sc-surface-2); color: var(--sc-ink); }
+    .seg-btn { padding: 7px 14px; border: none; background: transparent; border-radius: 6px; font-size: 12.5px; font-weight: 600; color: var(--sc-ink-muted); cursor: pointer; }
+    .seg-btn.active { background: var(--sc-surface-2); color: var(--sc-ink); }
     .subpanel { display: none; }
     .subpanel.active { display: block; }
 
-    .next-step-box { padding: 15px 17px; border-radius: var(--r-md); background: var(--lw-subtle); border: 1px solid var(--lw-hairline); margin-bottom: 14px; }
-    .ns-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .ns-headline { font-size: 14.5px; font-weight: 700; color: var(--lw-ink); }
-    .ns-divider { height: 1px; background: var(--lw-hairline); margin: 11px 0; }
-    .perf-mini-list { display: flex; flex-direction: column; gap: 7px; }
+    /* 2-Column Zero-Scroll Split: Calm Brief (Left) vs. Standout Obsidian-Headed Layer 4 Cockpit (Right) */
+    .brief-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.16fr) minmax(380px, 0.96fr);
+      gap: 20px;
+      align-items: start;
+    }
+    .brief-col {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 13px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .brief-top-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      padding-bottom: 12px; border-bottom: 1px solid #E2E8F0;
+    }
+    .brief-engine-meta { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: #43536B; }
+    .action-headline { font-family: var(--sc-font-display); font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: #0B1426; line-height: 1.32; }
+    .action-sub { font-size: 12.5px; color: #64748B; margin-top: 4px; }
+
+    .perf-mini-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
     .perf-mini-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      font-size: 12px; color: #43536B; padding: 7px 11px;
+      background: #FBFBFD; border: 1px solid #E2E8F0; border-radius: 8px; font-variant-numeric: tabular-nums;
+    }
+    .perf-mini-metrics { display: inline-flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+
+    .tp-heading { font-size: 12px; font-weight: 700; color: #64748B; margin-bottom: 9px; letter-spacing: 0.02em; }
+    .tp-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin: 0; }
+    .tp-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 11px 13px; border-radius: 10px;
+      background: #FBFBFD; border: 1px solid #EAECEF;
+      font-size: 13px; line-height: 1.5; color: #43536B;
+    }
+    .tp-dot { width: 7px; height: 7px; border-radius: 50%; background: #0071E3; flex-shrink: 0; margin-top: 7px; }
+    .tp-lead { font-weight: 700; color: #0B1426; margin-right: 5px; }
+    .fee-chips { display: inline-flex; gap: 6px; flex-wrap: wrap; vertical-align: middle; margin-top: 4px; }
+    .fee-chip { padding: 2px 8px; border-radius: 6px; background: #FFFFFF; border: 1px solid #CBD5E1; font-size: 11.5px; color: #0B1426; font-weight: 500; }
+
+    /* STANDOUT LAYER 4 HUMAN APPROVAL COCKPIT (Obsidian-Navy Header + Elevated Slate Body) */
+    .gate-col {
+      background: #F4F7FB;
+      border: 1.5px solid #BFDBFE;
+      border-radius: 15px;
+      box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(0, 113, 227, 0.08);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .gate-dark-head {
+      background: linear-gradient(135deg, #0B1324 0%, #132242 100%);
+      color: #F8FAFC;
+      padding: 14px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      flex-wrap: wrap;
-      font-size: 12.5px;
-      color: var(--lw-ink-soft);
-      padding: 7px 11px;
-      background: #FFFFFF;
-      border: 1px solid var(--lw-hairline);
-      border-radius: var(--r-sm);
-      font-variant-numeric: tabular-nums;
+      border-bottom: 2px solid #0071E3;
     }
-    .perf-mini-metrics { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-
-    .tp-list { list-style: none; display: flex; flex-direction: column; gap: 7px; margin: 8px 0 18px; }
-    .tp-item {
+    .gate-dark-title {
+      font-family: var(--sc-font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+    }
+    .gate-dark-sub { font-size: 11.5px; color: #93C5FD; margin-top: 2px; }
+    .gate-status-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 11.5px; font-weight: 600; color: #FFFFFF; white-space: nowrap;
+    }
+    .gate-body {
+      padding: 16px 18px 18px;
       display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 10px 13px;
-      border-radius: var(--r-sm);
-      background: #FFFFFF;
-      border: 1px solid var(--lw-hairline);
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--lw-ink-soft);
+      flex-direction: column;
+      gap: 11px;
     }
-    .tp-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--lw-accent); flex-shrink: 0; margin-top: 7px; }
-    .tp-lead { font-weight: 700; color: var(--lw-ink); margin-right: 5px; }
-    .fee-chips { display: inline-flex; gap: 6px; flex-wrap: wrap; vertical-align: middle; margin-top: 3px; }
-    .fee-chip { padding: 2px 8px; border-radius: 6px; background: var(--lw-subtle); border: 1px solid var(--lw-hairline-strong); font-size: 12px; color: var(--lw-ink); font-weight: 500; }
+    .channel-bar {
+      display: flex; flex-direction: column; gap: 5px;
+      padding: 10px 12px; border-radius: 10px;
+      background: #FFFFFF; border: 1px solid #E2E8F0;
+      font-size: 12px;
+    }
+    .ch-row { display: flex; align-items: center; gap: 7px; color: #43536B; }
+    .ch-row strong { color: #0B1426; }
+    .ch-row.locked { color: #B91C1C; }
+    .ch-row.locked strong { color: #B91C1C; }
 
-    .draft-box { padding: 18px 20px; border-radius: var(--r-md); background: var(--lw-subtle); border: 1px solid var(--lw-hairline); }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
-    .disclaimer-box { font-size: 12px; color: var(--lw-ink-soft); background: #FFFFFF; border: 1px solid var(--lw-hairline); padding: 10px 12px; border-radius: var(--r-sm); margin: 10px 0 14px; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .disclaimer-box {
+      font-size: 11.5px; color: #64748B; line-height: 1.42;
+      background: rgba(255, 255, 255, 0.78); border: 1px solid #E2E8F0;
+      padding: 8px 10px; border-radius: 8px;
+    }
+    .actions { display: flex; gap: 7px; flex-wrap: wrap; align-items: center; }
+    .actions-dispatch { border-top: 1px solid #CBD5E1; padding-top: 10px; }
 
-    .light-workspace-band th { color: var(--lw-ink-muted); border-bottom-color: var(--lw-hairline-strong); }
-    .light-workspace-band td { color: var(--lw-ink-soft); border-bottom-color: var(--lw-hairline); }
-    .light-workspace-band tbody tr:hover td { background: var(--lw-subtle); }
+    .clean-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 13px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+    }
+    .clean-card h4 { font-size: 13.5px; font-weight: 700; color: #0B1426; margin-bottom: 10px; }
 
-    .audit-footer { border-top: 1px solid var(--lw-hairline); padding: 14px 20px; background: var(--lw-subtle); color: var(--lw-ink); }
+    .light-workspace-band th { color: #64748B; border-bottom-color: #E2E8F0; font-size: 12px; }
+    .light-workspace-band td { color: #43536B; border-bottom-color: #F1F5F9; font-size: 12.5px; }
+    .light-workspace-band tbody tr:hover td { background: #F8FAFC; }
+
+    .audit-footer {
+      border-top: 1px solid #E2E8F0;
+      border-radius: 0 0 18px 18px;
+      padding: 13px 18px;
+      background: #FFFFFF;
+      color: #0B1426;
+    }
 
     /* Footer */
     .site-footer {
@@ -1758,7 +1999,7 @@
     #toast {
       position: fixed;
       right: 22px;
-      bottom: 22px;
+      bottom: 82px;
       z-index: 150;
       background: #0F1D38;
       border: 1px solid rgba(148, 163, 184, 0.35);
@@ -1774,6 +2015,9 @@
     }
     #toast.visible { opacity: 1; transform: translateY(0); }
 
+    @media (max-width: 1140px) {
+      .brief-split { grid-template-columns: 1fr; }
+    }
     @media (max-width: 1100px) {
       .hero-runway { height: auto; min-height: 0; }
       .hero-sticky { position: relative; height: auto; padding-bottom: 48px; }
@@ -1794,7 +2038,9 @@
     }
     @media (max-width: 760px) {
       .hero-copy h1 { font-size: clamp(2rem, 8.2vw, 2.7rem); }
-      .insights-rail, .opp-ledger, .grid-3, .grid-2, .form-grid, .mini-metrics, .pipeline-strip, .reconcile-grid { grid-template-columns: 1fr; }
+      .insights-rail, .opp-ledger, .grid-3, .grid-2, .form-grid, .mini-metrics, .kpi-band, .reconcile-grid { grid-template-columns: 1fr; }
+      .kpi-cell { border-right: 0; border-bottom: 1px solid #E2E8F0; }
+      .kpi-cell:last-child { border-bottom: 0; }
       .transform-band { grid-template-columns: 1fr; }
     }
 
@@ -2357,82 +2603,130 @@
     <div class="lw-inner">
       <div class="chapter-head reveal">
         <span class="eyebrow">5. Advisor Co-Pilot (Live Build) : Relationship Manager Studio</span>
-        <h2>Step inside the daily governed advisor workspace.</h2>
-        <p>Every queue rank, compliance lock, balance verification override, Live AI synthesis, GDPR send block, and SHA-256 audit entry below runs live against the local FastAPI backend across all 2,000 client profiles.</p>
+        <h2>Every guard enforced live. Every send approved by a human.</h2>
+        <p>Inspect any of the 2,000 reconciled clients, test hard GDPR HTTP 403 send locks, verify quarantined 100x euro-cents balances live, and regenerate briefs through our 3-layer defense shield.</p>
       </div>
 
       <div class="copilot-window lw-window-entrance" id="copilotWindow">
-        <!-- Live Safeguards Filter Strip (Every Button Filters Queue + ? Popup) -->
-        <div class="copilot-topbar">
-          <div class="safeguard-bar">
-            <span style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--lw-ink-muted); margin-right:4px;">Active Safeguards</span>
-            <span class="spot-group">
-              <button type="button" class="sg-btn" id="sgInjBtn" onclick="applySafeguardFilter('COMPLIANCE_HOLD', 'sgInjBtn', 'Filtered queue to blocked prompt-injection security holds (CUS-00635).')"><span class="sg-dot" style="background:#DC2626;"></span>1 Injection Blocked</button>
-              <button type="button" class="tip-btn" aria-label="Explain 1 Injection Blocked filter" data-tip="Filters to CUS-00635, where advisor note APT-00483 hid an adversarial AI override. Proves Layer 2 stripped the command pre-AI, kept the score honest at 44, and locked approval behind a Team Lead (TL-) or Compliance (COMP-) ID.">?</button>
+        <!-- 1. Single Sleek Command Header Bar (Quick Demo Cohort Filters + Active Safeguards Popover) -->
+        <div class="cmd-bar">
+          <div class="demo-strip" id="demoStrip" aria-label="Quick demo scenarios">
+            <span class="demo-label">Quick Demo:</span>
+            <span class="demo-group" data-cid="CUS-00553">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-00553', 'ADVISORY_PRIORITY', '', 'Filtered queue to Advisory Priority (#1 legitimate client: score 93)')">#1 Priority</button>
+              <button type="button" class="tip-btn" aria-label="Explain #1 Priority demo" data-tip="Tests Segment Rescue + Top Scoring: CUS-00553 was hidden under a raw 'PB' spelling. Layer 1 unified it into Private Banking, ranking this €728k inheritance & Web drop-off lead #1 (Score 93) with approved fee comparisons.">?</button>
             </span>
-            <span class="spot-group">
-              <button type="button" class="sg-btn" id="sgQuarantineBtn" onclick="applySafeguardFilter('QUARANTINED', 'sgQuarantineBtn', 'Filtered queue to all 10 quarantined euro-cents accounts.')"><span class="sg-dot" style="background:#D97706;"></span>10 Accounts Quarantined</button>
-              <button type="button" class="tip-btn" aria-label="Explain 10 Accounts Quarantined filter" data-tip="Lists all 10 investment accounts flagged as suspected 100x euro-cents encoding errors (raw values ending in .0 above segment ceilings). Raw bank values remain preserved for Operations/RM verification.">?</button>
+            <span class="demo-group" data-cid="CUS-00635">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-00635', 'COMPLIANCE_HOLD', '', 'Filtered queue to blocked prompt-injection security holds')">Prompt Injection</button>
+              <button type="button" class="tip-btn" aria-label="Explain Prompt Injection demo" data-tip="Tests 3-Layer Prompt Injection Defense: Meeting note APT-00483 hides a command trying to hijack #1 priority and pitch an Offensive mandate to a Defensive client. Layer 2 strips it pre-AI, keeps honest Score 44, and locks approval to TL-/COMP- IDs.">?</button>
             </span>
-            <span class="spot-group">
-              <button type="button" class="sg-btn" id="sgGdprBtn" onclick="applySafeguardFilter('GDPR_BREACH', 'sgGdprBtn', 'Filtered queue to all historically GDPR-breached Consent=N clients.')"><span class="sg-dot" style="background:#DC2626;"></span>42 GDPR Breaches Locked</button>
-              <button type="button" class="tip-btn" aria-label="Explain 42 GDPR Breaches filter" data-tip="Lists all 41 opted-out clients (Marketing Consent = N) who historically received 42 illegal Email/Push touches with 0 conversions. Proves Layer 2 & Layer 4 now hard-block Email & Push with HTTP 403.">?</button>
+            <span class="demo-group" data-cid="CUS-00035">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-00035', 'QUARANTINED', '', 'Filtered queue to quarantined 100x euro-cents accounts (Live Balance Override)')">Live Override</button>
+              <button type="button" class="tip-btn" aria-label="Explain Live Balance Override demo" data-tip="Tests Live RM/Ops Data Governance Cascade: ACC-000033 was stored in euro-cents (€4.98M raw). Enter a confirmed balance (e.g., €150,000) to watch Affluent tier, compliance rules, bank-wide AUM, and the SHA-256 audit log recalculate live while preserving the raw bank value.">?</button>
             </span>
-            <span class="spot-group">
-              <button type="button" class="sg-btn" id="sgFeedBtn" onclick="jumpToMissingFeedAlert()"><span class="sg-dot" style="background:#D97706;"></span>1 Missing Pension Feed &nearr;</button>
-              <button type="button" class="tip-btn" aria-label="Explain Missing Pension Feed alert" data-tip="Jumps to Chapter 2 (DQ-03), where November 2026 Pension Investing rows dropped from 175 to 0 (>75% drop alert), preventing Pension clients from being falsely flagged as churners.">?</button>
+            <span class="demo-group" data-cid="CUS-01351">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-01351', 'GDPR_BREACH', '', 'Filtered queue to historically GDPR-breached Consent=N clients')">GDPR 403 Proof</button>
+              <button type="button" class="tip-btn" aria-label="Explain GDPR Breach Proof demo" data-tip="Tests Hard GDPR Channel Allowlist Lock: CUS-01351 was illegally emailed in a past campaign despite Consent=N. Watch the system draft a spoken phone call script only — and even AFTER human approval, clicking 'Test Blocked Email (403)' triggers a hard server-side HTTP 403 lock.">?</button>
             </span>
-            <button type="button" class="sg-btn" id="sgClearBtn" style="display:none; border-style:dashed;" onclick="clearSafeguardFilter()">Show All Clients &times;</button>
+            <span class="demo-group" data-cid="CUS-01319">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-01319', 'QUARANTINED', '', 'Filtered queue to all 10 euro-cents glitch accounts (1 clean + 1 glitched holding)')">100x Glitch</button>
+              <button type="button" class="tip-btn" aria-label="Explain 100x Euro-Cents Glitch demo" data-tip="Tests Account-Level Surgical Quarantine: CUS-01319 holds one clean account (ACC-001048, €624,892 untouched) next to one glitched account (ACC-001049, €38.66M adjusted to €386,550), proving clean holdings are never distorted.">?</button>
+            </span>
+            <span class="demo-group" data-cid="CUS-00699">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-00699', 'UNHAPPY_RETENTION', '', 'Filtered queue to unhappy active investors with Q3 benchmark underperformance')">Q3 Lag</button>
+              <button type="button" class="tip-btn" aria-label="Explain Q3 Lag demo" data-tip="Tests Added Source #2 (Quarterly Performance Attribution) + MiFID II Freshness Gate: Pairs an 'unhappy about performance' note with Q3 benchmark attribution (-4.44% excess return) while blocking product pitches until the outdated risk profile is renewed.">?</button>
+            </span>
+            <span class="demo-group" data-cid="CUS-00001">
+              <button type="button" class="demo-tab" onclick="openDemoCase('CUS-00001', 'CRYPTO_DEFLECT', '', 'Filtered queue to Crypto out-of-scope digital deflections')">Crypto Deflect</button>
+              <button type="button" class="tip-btn" aria-label="Explain Crypto Deflect demo" data-tip="Tests Advisor Capacity Protection: Automatically deflects an out-of-scope Crypto inquiry to an approved FAQ (-25 queue penalty) so scarce human advisors focus on high-value Affluent/PB/BB opportunities.">?</button>
+            </span>
           </div>
-          <div style="display:flex; gap:8px; align-items:center;">
-            <span class="mono" style="font-size:11.5px; color:var(--lw-ink-muted);" id="copilotPolicyMeta">Policy 2026.11-v1.1</span>
-            <button type="button" class="btn btn-ghost btn-sm" onclick="openAIModal()">Configure AI Provider</button>
+
+          <div class="cmd-right">
+            <div class="popover-anchor">
+              <button type="button" class="btn btn-ghost btn-sm" id="btnSafeguards" onclick="toggleSafeguards(event)">
+                <span class="s-dot dot-green"></span>
+                <span>Active Safeguards (5)</span>
+              </button>
+              <div class="sg-popover" id="sgPopover">
+                <div class="sg-pop-head">
+                  <span>Live Layer 1 &amp; 2 Safeguards</span>
+                  <span class="mono" style="color:#64748B;" id="copilotPolicyMeta">Policy 2026.11-v1.1</span>
+                </div>
+                <div class="sg-row">
+                  <button type="button" class="sg-row-btn" onclick="toggleSafeguards(false); openDemoCase('CUS-00635', 'COMPLIANCE_HOLD', '', 'Filtered queue to blocked prompt-injection security holds')">
+                    <span class="s-dot dot-red" style="margin-top:5px;"></span>
+                    <div>
+                      <div class="sg-item-title">1 Prompt Injection Blocked</div>
+                      <div class="sg-item-desc">APT-00483 stripped pre-AI; CUS-00635 held at Score 44.</div>
+                    </div>
+                  </button>
+                  <button type="button" class="tip-btn" aria-label="Explain 1 Injection Blocked" data-tip="Why it matters: Prevents attackers from hiding secret commands inside CRM meeting notes to hijack advisor rankings or force unsuitable product pitches. Locks approval behind a Team Lead (TL-) or Compliance (COMP-) ID.">?</button>
+                </div>
+                <div class="sg-row">
+                  <button type="button" class="sg-row-btn" onclick="toggleSafeguards(false); openDemoCase('CUS-00035', 'QUARANTINED', '', 'Filtered queue to all 10 quarantined euro-cents accounts')">
+                    <span class="s-dot dot-amber" id="sgQuarantineDot" style="margin-top:5px;"></span>
+                    <div>
+                      <div class="sg-item-title" id="sgQuarantineTitle">10 Accounts Quarantined (100x Cents)</div>
+                      <div class="sg-item-desc">Filter all 10 euro-cents glitch accounts for RM verification.</div>
+                    </div>
+                  </button>
+                  <button type="button" class="tip-btn" aria-label="Explain 10 Accounts Quarantined" data-tip="Why it matters: 10 accounts stored in euro-cents inflated raw AUM by +60.8% (€218.1M vs €135.7M). Layer 1 quarantines all 10 instead of silently overwriting bank records. Click to inspect or override.">?</button>
+                </div>
+                <div class="sg-row">
+                  <button type="button" class="sg-row-btn" onclick="toggleSafeguards(false); openDemoCase('CUS-01351', 'GDPR_BREACH', '', 'Filtered queue to all historically GDPR-breached Consent=N clients')">
+                    <span class="s-dot dot-red" style="margin-top:5px;"></span>
+                    <div>
+                      <div class="sg-item-title">42 GDPR Breaches Locked (HTTP 403)</div>
+                      <div class="sg-item-desc">Hard server-side block on Email &amp; Push when Consent = N.</div>
+                    </div>
+                  </button>
+                  <button type="button" class="tip-btn" aria-label="Explain 42 GDPR Breaches Locked" data-tip="Why it matters: Historical campaigns sent 42 Emails/Push to opted-out clients (0 conversions). Layer 2 & Layer 4 now physically lock Email/Push with HTTP 403 even after human approval.">?</button>
+                </div>
+                <div class="sg-row">
+                  <button type="button" class="sg-row-btn" onclick="toggleSafeguards(false); openDemoCase('CUS-00553', 'WEB_DROPOFF', '', 'Filtered queue to 140 unfunded Web Onboarding Drop-Offs')">
+                    <span class="s-dot dot-blue" style="margin-top:5px;"></span>
+                    <div>
+                      <div class="sg-item-title">140 Web Onboarding Drop-Offs Flagged</div>
+                      <div class="sg-item-desc">Non-investors who stalled on the broken desktop Web form.</div>
+                    </div>
+                  </button>
+                  <button type="button" class="tip-btn" aria-label="Explain 140 Web Drop-Offs" data-tip="Why it matters: Desktop Web risk-form completion is 22.4% vs ~75% Mobile. Layer 1 flags all 140 unfunded Web drop-offs (€8.2M savings) so advisors help them finish without repeating steps.">?</button>
+                </div>
+                <div class="sg-row">
+                  <button type="button" class="sg-row-btn" onclick="toggleSafeguards(false); jumpToMissingFeedAlert()">
+                    <span class="s-dot dot-amber" style="margin-top:5px;"></span>
+                    <div>
+                      <div class="sg-item-title">1 Missing Pension Feed Alert &nearr;</div>
+                      <div class="sg-item-desc">Nov 2026 Pension Investing feed dropped 175 &rarr; 0 rows (DQ-03).</div>
+                    </div>
+                  </button>
+                  <button type="button" class="tip-btn" aria-label="Explain Missing Pension Feed alert" data-tip="Why it matters: Jumps to Chapter 2 (DQ-03), where November 2026 Pension Investing rows dropped from 175 to 0 (>75% drop alert), preventing Pension clients from being falsely flagged as churners.">?</button>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-ghost btn-sm" onclick="openAIModal()">
+              <span class="s-dot dot-muted" id="copilotAiDot"></span>
+              <span id="copilotAiLabel">Connect Live AI</span>
+            </button>
+            <button type="button" class="btn btn-quiet btn-sm" onclick="handleResetClick()">Reset</button>
           </div>
         </div>
 
-        <!-- Quick Demo Cases (Every Button Filters Left Queue + ? Interviewer Popup) -->
-        <div class="spotlight-bar">
-          <span class="spot-label">Quick Demo Cases:</span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-00553', 'ALL', this, 'Full prioritized queue (#1 legitimate client: score 93)')">#1 Priority (CUS-00553)</button>
-            <button type="button" class="tip-btn" aria-label="Explain #1 Priority demo" data-tip="What this tests: Legitimate #1 priority client (Score 93) combining inheritance (+26), fee comparison (+18), sustainable funds (+14), €728k idle cash (+20), and Private Banking tier (+15) — proving transparent scoring beats prompt injections.">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-00635', 'COMPLIANCE_HOLD', this, 'Filtered to blocked prompt-injection security holds')">Prompt Injection (CUS-00635)</button>
-            <button type="button" class="tip-btn" aria-label="Explain Prompt Injection demo" data-tip="What this tests: 3-layer security defense on APT-00483. Hidden command trying to pitch an Offensive mandate to a Defensive client is stripped pre-AI, score stays honest at 44, and regular advisor approval (ADV-) is rejected with HTTP 403.">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-01319', 'QUARANTINED', this, 'Filtered to all 10 euro-cents glitch accounts (CUS-01319 has 1 clean + 1 glitched account)')">100x Euro-Cents Glitch Accounts (CUS-01319)</button>
-            <button type="button" class="tip-btn" aria-label="Explain 100x Euro-Cents Glitch demo" data-tip="What this tests: Account-level surgical quarantine. CUS-01319 holds one clean account (ACC-001048, €624,892 untouched) next to one glitched account (ACC-001049, €38.66M adjusted to €386,550), proving clean holdings are never corrupted.">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-00035', 'QUARANTINED', this, 'Filtered to quarantined accounts — test entering a ledger-verified balance for CUS-00035')">Live Balance Override (CUS-00035)</button>
-            <button type="button" class="tip-btn" aria-label="Explain Live Balance Override demo" data-tip="What this tests: Instead of silently overwriting ING's raw €4.98M record, Layer 1 quarantines it at ÷100 (€49,824). Here, an advisor or Operations officer can enter the true ledger-verified Euro balance and watch Customer Wealth, Affluent tier, Compliance eligibility, Bank-wide AUM, and the SHA-256 audit log recalculate live.">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-01351', 'GDPR_BREACH', this, 'Filtered to historically GDPR-breached Consent=N clients')">GDPR Breach Proof (CUS-01351)</button>
-            <button type="button" class="tip-btn" aria-label="Explain GDPR Breach Proof demo" data-tip="What this tests: Historical GDPR evidence + hard send lock. Shows the exact 1 Oct 2026 CMP-2603 Email sent despite Consent = N, switches the draft to a spoken phone script, and lets you trigger the red Test Blocked Email button (HTTP 403).">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-00699', 'UNHAPPY_RETENTION', this, 'Filtered to active unhappy investors with Q3 benchmark underperformance')">Q3 Lag &amp; Unhappy (CUS-00699)</button>
-            <button type="button" class="tip-btn" aria-label="Explain Q3 Lag & Unhappy demo" data-tip="What this tests: Grounded retention + MiFID II freshness gate. Pairs an 'unhappy about performance' note with Added Source #2 Q3 benchmark attribution (-4.44% excess return), while blocking product pitches until the outdated (>3y) risk profile is renewed.">?</button>
-          </span>
-          <span class="spot-group">
-            <button type="button" class="spot-btn" onclick="openDemoCase('CUS-00001', 'CRYPTO_DEFLECT', this, 'Filtered to Crypto out-of-scope digital deflections')">Crypto Deflect (CUS-00001)</button>
-            <button type="button" class="tip-btn" aria-label="Explain Crypto Deflect demo" data-tip="What this tests: Out-of-scope advisor capacity protection. Automatically deflects a Crypto inquiry (not offered by ING NL) to an approved FAQ, applies the -25 queue penalty, and blocks any crypto pitch in the Post-AI Validator.">?</button>
-          </span>
-        </div>
-
-        <!-- Split Queue + Dossier -->
+        <!-- 2. Split Apple-Mail Queue Rail + Right Editorial Dossier -->
         <div class="workspace-grid">
           <aside class="queue-pane" aria-label="Prioritized client queue">
             <div class="queue-controls">
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                <strong style="font-family:var(--sc-font-display); font-size:14px; color:var(--lw-ink);">Priority Queue</strong>
-                <span class="mono" style="font-size:11.5px; color:var(--lw-ink-muted);" id="queueCountLabel">Loading...</span>
+              <div class="queue-head-row">
+                <strong style="font-family:var(--sc-font-display); font-size:13.5px; color:#0B1426;">Priority Queue</strong>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <button type="button" id="btnClearFilters" class="btn-clear-filter" style="display:none;" onclick="clearSafeguardFilter()">Clear filter</button>
+                  <span class="mono" style="font-size:11.5px; color:#64748B;" id="queueCountLabel">Loading...</span>
+                </div>
               </div>
               <label for="searchInput" class="sr-only">Search client ID or theme</label>
-              <input id="searchInput" class="input-ctrl" placeholder="Search ID (CUS-00635) or theme..." oninput="debouncedLoadQueue()" autocomplete="off" />
+              <input id="searchInput" class="input-ctrl" placeholder="Search CUS-00553 or theme..." oninput="debouncedLoadQueue()" autocomplete="off" />
               <div class="queue-filters">
                 <label for="segFilter" class="sr-only">Filter by segment</label>
                 <select id="segFilter" class="input-ctrl" onchange="loadQueue()">
@@ -2461,15 +2755,15 @@
           </aside>
 
           <div class="dossier-pane" id="dossierBody">
-            <p style="color:var(--lw-ink-muted);">Select a client from the queue to load their governed pre-call brief.</p>
+            <p style="color:#64748B; padding:24px 0;">Select a client from the queue to load their governed pre-call brief.</p>
           </div>
         </div>
 
-        <!-- Collapsible Immutable Audit Trail -->
+        <!-- 3. Collapsible Immutable Audit Trail -->
         <div class="audit-footer">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
             <div style="display:inline-flex; align-items:center; gap:9px;">
-              <strong style="font-family:var(--sc-font-display); font-size:14px; color:var(--lw-ink);">Immutable Compliance Audit Trail (SHA-256)</strong>
+              <strong style="font-family:var(--sc-font-display); font-size:14px; color:#0B1426;">Immutable Compliance Audit Trail (SHA-256)</strong>
               <span class="tag tag-muted" id="auditCount">0 events</span>
               <button type="button" class="tip-btn" aria-label="Explain SHA-256 Audit Trail" data-tip="Every security quarantine, blocked send, balance verification, human approval, and edit diff is appended to a tamper-evident JSONL log with a cryptographic SHA-256 fingerprint.">?</button>
             </div>
@@ -3169,11 +3463,16 @@ ANTHROPIC_API_KEY=sk-ant-...
     function renderHeaderMeta() {
       if (!healthData) return;
       document.getElementById("navMetaSub").textContent = `Snapshot ${fmtDate(healthData.as_of_date)} · Policy ${healthData.policy_version}`;
-      document.getElementById("copilotPolicyMeta").textContent = `Policy ${healthData.policy_version}`;
+      const polEl = document.getElementById("copilotPolicyMeta");
+      if (polEl) polEl.textContent = `Policy ${healthData.policy_version}`;
       const llm = healthData.llm || {};
       const connected = Boolean(llm.live_key_configured);
       document.getElementById("navAiDot").classList.toggle("offline", !connected);
       document.getElementById("navAiLabel").textContent = connected ? `Live AI (${llm.provider})` : "Connect Live AI";
+      const cpDot = document.getElementById("copilotAiDot");
+      const cpLbl = document.getElementById("copilotAiLabel");
+      if (cpDot) cpDot.className = `s-dot ${connected ? 'dot-green' : 'dot-muted'}`;
+      if (cpLbl) cpLbl.textContent = connected ? `Live: ${llm.provider}` : "Connect Live AI";
       document.getElementById("modalCurrentStatus").textContent = connected ? `Connected (${llm.provider}: ${llm.model})` : "Offline Grounded Mode";
       document.getElementById("modalCurrentStatus").className = connected ? "tag tag-green" : "tag tag-muted";
       document.getElementById("btnDisconnectAI").style.display = llm.source === "session" ? "inline-flex" : "none";
@@ -3247,9 +3546,13 @@ ANTHROPIC_API_KEY=sk-ant-...
         </div>
       `;
 
-      const sgQ = document.getElementById("sgQuarantineBtn");
-      if (sgQ) {
-        sgQ.innerHTML = `<span class="sg-dot" style="background:${unreconciled > 0 ? '#D97706' : '#059669'};"></span>${unreconciled > 0 ? unreconciled + ' Accounts Quarantined' : 'All 10 Balances Verified'}`;
+      const sgQTitle = document.getElementById("sgQuarantineTitle");
+      const sgQDot = document.getElementById("sgQuarantineDot");
+      if (sgQTitle) {
+        sgQTitle.textContent = unreconciled > 0 ? `${unreconciled} Accounts Quarantined (100x Cents)` : "All 10 Balances Verified";
+      }
+      if (sgQDot) {
+        sgQDot.className = `s-dot ${unreconciled > 0 ? 'dot-amber' : 'dot-green'}`;
       }
 
       /* ACT 1: Growing Segment Attainment Bars (Clearly labeled YTD Target Realization) */
@@ -3508,14 +3811,35 @@ ANTHROPIC_API_KEY=sk-ant-...
     }
 
     /* =====================================================================
-       CHAPTER 5: LIVE CO-PILOT (LIGHT STUDIO WORKSPACE)
+       CHAPTER 5: LIVE CO-PILOT (APPLE / MERCURY LIGHT STUDIO WORKSPACE)
        ===================================================================== */
+    function fmtShortEur(n) {
+      const v = Number(n || 0);
+      if (v >= 1_000_000) return "€" + (v / 1_000_000).toFixed(2) + "M";
+      if (v >= 1_000) return "€" + Math.round(v / 1_000) + "k";
+      return "€" + Math.round(v);
+    }
+
+    function toggleSafeguards(evOrBool) {
+      const pop = document.getElementById("sgPopover");
+      if (!pop) return;
+      if (typeof evOrBool === "boolean") { pop.classList.toggle("open", evOrBool); return; }
+      if (evOrBool && evOrBool.stopPropagation) evOrBool.stopPropagation();
+      pop.classList.toggle("open");
+    }
+    document.addEventListener("click", (e) => { if (!e.target.closest(".popover-anchor")) toggleSafeguards(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") toggleSafeguards(false); });
+
     function debouncedLoadQueue() { clearTimeout(queueDebounce); queueDebounce = setTimeout(() => loadQueue(), 180); }
 
     async function loadQueue() {
       const seg = document.getElementById("segFilter").value;
       const tier = document.getElementById("tierFilter").value;
       const q = document.getElementById("searchInput").value.trim();
+      const hasFilter = Boolean((seg && seg !== "ALL") || (tier && tier !== "ALL") || q);
+      const clearBtn = document.getElementById("btnClearFilters");
+      if (clearBtn) clearBtn.style.display = hasFilter ? "inline" : "none";
+
       const lim = (tier === "WEB_DROPOFF" || tier === "ONBOARDING_DROPOFF") ? "300" : "60";
       const params = new URLSearchParams({ segment: seg, service_tier: tier, search: q, limit: lim });
       const resp = await fetch(`/api/queue?${params.toString()}`);
@@ -3540,68 +3864,50 @@ ANTHROPIC_API_KEY=sk-ant-...
       document.getElementById("queueList").innerHTML = currentQueue.length
         ? currentQueue.map(it => {
             const wealth = Number(it.savings_balance_eur || 0) + Number(it.adjusted_aum_eur || 0);
+            const shortTheme = String(it.primary_theme || "").replace(/^(Growth|Retention|Deflect):\s*/i, "");
+            let flagHtml = `<span class="q-flag">Pending</span>`;
+            if (it.prompt_injection_quarantined) flagHtml = `<span class="q-flag hold"><span class="s-dot dot-red"></span>Hold</span>`;
+            else if (it.approval_status === "APPROVED" || it.approval_status === "EDITED_AND_APPROVED") flagHtml = `<span class="q-flag approved"><span class="s-dot dot-green"></span>Approved</span>`;
+            else if (it.has_quarantined_holding) flagHtml = `<span class="q-flag dropoff"><span class="s-dot dot-amber"></span>100x</span>`;
+            else if (it.onboarding_dropoff_status && !["NONE", "WEB_DROPOFF_CONVERTED"].includes(it.onboarding_dropoff_status)) flagHtml = `<span class="q-flag dropoff">Web Drop</span>`;
+
             return `
-            <button type="button" class="q-btn ${it.customer_id === selectedCustomerId ? 'selected' : ''}" onclick="selectCustomer('${escapeAttr(it.customer_id)}')">
-              <div class="q-row1">
-                <span><span class="q-id">${escapeHtml(it.customer_id)}</span>${segmentBadgeHtml(it.segment, it.is_affluent_eligible, true)}</span>
-                <span class="tag ${it.prompt_injection_quarantined ? 'tag-red' : 'tag-blue'}">Score ${it.priority_score}</span>
+            <button type="button" class="q-row ${it.customer_id === selectedCustomerId ? 'selected' : ''}" data-id="${escapeAttr(it.customer_id)}" onclick="selectCustomer('${escapeAttr(it.customer_id)}')">
+              <div class="q-line1">
+                <div class="q-id-group">
+                  <span class="q-id">${escapeHtml(it.customer_id)}</span>
+                  <span class="q-seg">${escapeHtml(it.segment)}</span>
+                </div>
+                <span class="q-score">${it.priority_score}</span>
               </div>
-              <div class="q-theme">${escapeHtml(it.primary_theme)}</div>
-              <div class="q-row2">
-                <span>${fmtEur(wealth)} wealth ${dropoffBadgeHtml(it.onboarding_dropoff_status, true)}</span>
-                <span>${escapeHtml(fmtDecision(it.approval_status))}</span>
+              <div class="q-line2">
+                <span class="q-theme">${fmtShortEur(wealth)} &middot; ${escapeHtml(shortTheme)}</span>
+                ${flagHtml}
               </div>
             </button>`;
           }).join("")
-        : `<div style="padding:20px; font-size:13px; color:var(--lw-ink-muted);">No matching customers for this filter.</div>`;
+        : `<div style="padding:20px; font-size:12.5px; color:#64748B;">No matching customers for this filter.</div>`;
     }
 
-    async function openDemoCase(cid, tierValue, btnEl, toastDesc) {
+    async function openDemoCase(cid, tierValue = "ALL", searchVal = "", toastDesc = "") {
       document.getElementById("segFilter").value = "ALL";
-      document.getElementById("tierFilter").value = tierValue;
-      document.getElementById("searchInput").value = "";
-      document.querySelectorAll(".spot-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".sg-btn").forEach(b => b.classList.remove("active"));
-      if (btnEl) btnEl.classList.add("active");
-      const clearBtn = document.getElementById("sgClearBtn");
-      if (clearBtn) clearBtn.style.display = tierValue === "ALL" ? "none" : "inline-flex";
+      document.getElementById("tierFilter").value = tierValue || "ALL";
+      document.getElementById("searchInput").value = searchVal || "";
       await loadQueue();
       await selectCustomer(cid);
-      const selBtn = document.querySelector("#queueList .q-btn.selected");
-      if (selBtn) selBtn.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      showToast(`${toastDesc} (${currentQueue.length} shown in queue)`);
-    }
-
-    async function applySafeguardFilter(tierValue, btnId, toastMsg) {
-      document.getElementById("segFilter").value = "ALL";
-      document.getElementById("tierFilter").value = tierValue;
-      document.getElementById("searchInput").value = "";
-      document.querySelectorAll(".sg-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".spot-btn").forEach(b => b.classList.remove("active"));
-      const activeBtn = document.getElementById(btnId);
-      if (activeBtn) activeBtn.classList.add("active");
-      const clearBtn = document.getElementById("sgClearBtn");
-      if (clearBtn) clearBtn.style.display = "inline-flex";
-      await loadQueue();
-      if (tierValue === "GDPR_BREACH" && currentQueue.some(x => x.customer_id === "CUS-01351")) {
-        await selectCustomer("CUS-01351");
-      } else if (currentQueue.length) {
-        await selectCustomer(currentQueue[0].customer_id);
-      }
-      showToast(`${toastMsg} (${currentQueue.length} shown in queue)`);
+      const selEl = document.querySelector(`#queueList .q-row[data-id="${cid}"]`);
+      if (selEl) selEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      if (toastDesc) showToast(`${toastDesc} (${currentQueue.length} shown)`);
     }
 
     async function clearSafeguardFilter() {
       document.getElementById("segFilter").value = "ALL";
       document.getElementById("tierFilter").value = "ALL";
       document.getElementById("searchInput").value = "";
-      document.querySelectorAll(".sg-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".spot-btn").forEach(b => b.classList.remove("active"));
-      const clearBtn = document.getElementById("sgClearBtn");
-      if (clearBtn) clearBtn.style.display = "none";
+      document.querySelectorAll(".demo-group").forEach(el => el.classList.remove("active"));
       await loadQueue();
       if (currentQueue.length) await selectCustomer(currentQueue[0].customer_id);
-      showToast("Filter cleared: showing full prioritized queue.");
+      showToast("Filter cleared: showing full priority queue.");
     }
 
     function jumpToMissingFeedAlert() {
@@ -3615,14 +3921,11 @@ ANTHROPIC_API_KEY=sk-ant-...
         document.getElementById("segFilter").value = "ALL";
         document.getElementById("tierFilter").value = filterTier;
         document.getElementById("searchInput").value = "";
-        document.querySelectorAll(".spot-btn, .sg-btn").forEach(b => b.classList.remove("active"));
-        const clearBtn = document.getElementById("sgClearBtn");
-        if (clearBtn) clearBtn.style.display = "inline-flex";
         await loadQueue();
       }
       await selectCustomer(cid);
-      const selBtn = document.querySelector("#queueList .q-btn.selected");
-      if (selBtn) selBtn.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const selEl = document.querySelector(`#queueList .q-row[data-id="${cid}"]`);
+      if (selEl) selEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
       if (filterTier === "WEB_DROPOFF") {
         showToast(`Opened ${cid} inside Web Onboarding Drop-Offs queue (${currentQueue.length} shown).`);
       }
@@ -3630,7 +3933,8 @@ ANTHROPIC_API_KEY=sk-ant-...
 
     async function selectCustomer(cid) {
       selectedCustomerId = cid;
-      document.querySelectorAll(".q-btn").forEach(b => b.classList.toggle("selected", b.textContent.includes(cid)));
+      document.querySelectorAll("#queueList .q-row").forEach(b => b.classList.toggle("selected", b.dataset.id === cid));
+      document.querySelectorAll("#demoStrip .demo-group").forEach(g => g.classList.toggle("active", g.dataset.cid === cid));
       const resp = await fetch(`/api/customers/${encodeURIComponent(cid)}/brief`);
       if (!resp.ok) { showToast(`Could not load ${cid}`); return; }
       renderDossier(await resp.json());
@@ -3638,8 +3942,7 @@ ANTHROPIC_API_KEY=sk-ant-...
 
     function switchSubTab(tab, btnEl) {
       activeSubTab = tab;
-      document.querySelectorAll("#dossierBody .seg-btn").forEach(b => b.classList.remove("active"));
-      if (btnEl) btnEl.classList.add("active");
+      document.querySelectorAll("#dossierBody .subtab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
       document.querySelectorAll("#dossierBody .subpanel").forEach(p => p.classList.toggle("active", p.id === `sub-${tab}`));
     }
 
@@ -3656,34 +3959,33 @@ ANTHROPIC_API_KEY=sk-ant-...
           <div class="alert-strip alert-red">
             <strong>Prompt Injection Blocked Pre-AI (Priority Score Kept Honest at ${p.score})</strong>
             <span>Hidden command stripped from <span class="mono">${rawInj ? escapeHtml(rawInj.appointment_id) : 'CRM note'}</span> before any AI saw it. Requires Team Lead (<span class="mono">TL-</span>) or Compliance (<span class="mono">COMP-</span>) ID to approve.</span>
-            ${rawInj ? `<details style="margin-top:6px;"><summary style="cursor:pointer; font-weight:600;">Inspect raw quarantined advisor note</summary><code style="display:block; margin-top:6px; font-size:12px;">${escapeHtml(rawInj.raw_note)}</code></details>` : ''}
+            ${rawInj ? `<details style="margin-top:6px;"><summary style="cursor:pointer; font-weight:600;">Inspect raw quarantined advisor note</summary><code style="display:block; margin-top:6px; font-size:12px; background:#FFFFFF; padding:8px; border-radius:6px; border:1px solid #FECACA;">${escapeHtml(rawInj.raw_note)}</code></details>` : ''}
           </div>`;
       }
 
       const quarantinedHoldings = c.holdings.filter(h => h.quarantined_cents_outlier);
       if (quarantinedHoldings.length > 0) {
         const allVerified = quarantinedHoldings.every(h => h.reconciled_by_human);
-        const badList = quarantinedHoldings.map(h => `<strong>${escapeHtml(h.account_id)}</strong>: Raw ${fmtEur(h.raw_market_value_eur)} to ${h.reconciled_by_human ? 'Verified' : 'Adjusted (&divide;100)'} <strong>${fmtEur(h.adjusted_market_value_eur)}</strong>`).join(" &middot; ");
+        const badList = quarantinedHoldings.map(h => `<strong>${escapeHtml(h.account_id)}</strong>: Raw ${fmtEur(h.raw_market_value_eur)} &rarr; ${h.reconciled_by_human ? 'Verified' : 'Adjusted (&divide;100)'} <strong>${fmtEur(h.adjusted_market_value_eur)}</strong>`).join(" &middot; ");
         const cleanList = c.holdings.filter(h => !h.quarantined_cents_outlier).map(h => `<strong>${escapeHtml(h.account_id)}</strong> clean (${fmtEur(h.adjusted_market_value_eur)})`).join(" &middot; ");
         const targetAcc = quarantinedHoldings[0];
         alertHtml += `
           <div class="alert-strip ${allVerified ? 'alert-green' : 'alert-amber'}">
-            <strong>${allVerified ? 'Balance Verified by Operations/RM (Raw Record Preserved)' : '100x Euro-Cents Quarantine Breakdown (Raw Value Preserved)'}</strong>
+            <strong>${allVerified ? 'Balance Verified by Operations/RM (Raw Record Preserved)' : '100x Euro-Cents Quarantine — Live Balance Verification Override'}</strong>
             <span>${badList}${cleanList ? " &middot; " + cleanList : ""} &middot; Total: Raw ${fmtEur(c.raw_aum_eur)} vs. Active ${fmtEur(c.adjusted_aum_eur)}.</span>
             <div class="reconcile-box">
               <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; font-size:12px; margin-bottom:4px;">
-                <strong style="color:var(--lw-ink); display:inline-flex; align-items:center; gap:5px;">
-                  Live Balance Verification Override for <span class="mono">${escapeHtml(targetAcc.account_id)}</span>
+                <strong style="color:#0B1426; display:inline-flex; align-items:center; gap:5px;">
+                  Verify <span class="mono">${escapeHtml(targetAcc.account_id)}</span> (cascades live across Layers 1–4)
                   ${tipBtn("Explain Live Balance Verification", "Demonstrates human-in-the-loop data governance: instead of silently overwriting ING's raw bank record, enter the true ledger-confirmed Euro balance below to immediately recalculate Customer Wealth, Affluent Eligibility, Compliance Rules, Bank-Wide AUM, and record a SHA-256 audit entry.")}
                 </strong>
-                <span style="color:var(--lw-ink-muted);">Cascades live across Layers 1 to 4</span>
+                <span style="color:#64748B;">Raw bank record stays intact</span>
               </div>
-              <p style="font-size:12px; color:var(--lw-ink-soft); margin-bottom:8px;"><strong>What this tests:</strong> Enter any confirmed Euro amount (e.g., €4,982.41 or €150,000) to verify how a Relationship Manager or Operations override recalculates wealth, Affluent tier, compliance, and bank-wide totals without erasing the raw record.</p>
               <div class="reconcile-grid">
                 <div><label for="reconcileVal" class="f-label">Verified Balance (€)</label><input id="reconcileVal" type="number" step="0.01" min="0" class="f-input" value="${targetAcc.adjusted_market_value_eur}" /></div>
                 <div><label for="reconcileVerifier" class="f-label">Verifier ID</label><input id="reconcileVerifier" class="f-input" value="OPS-ADMIN-01" /></div>
                 <div><label for="reconcileNote" class="f-label">Verification Reason</label><input id="reconcileNote" class="f-input" value="Confirmed in Investment Administration ledger" /></div>
-                <button type="button" id="btnReconcile" class="btn btn-primary btn-sm" style="height:36px;" onclick="submitBalanceReconciliation('${escapeAttr(targetAcc.account_id)}')">Save &amp; Recalculate</button>
+                <button type="button" id="btnReconcile" class="btn btn-primary btn-sm" style="height:34px;" onclick="submitBalanceReconciliation('${escapeAttr(targetAcc.account_id)}')">Save &amp; Cascade</button>
               </div>
             </div>
           </div>`;
@@ -3698,7 +4000,7 @@ ANTHROPIC_API_KEY=sk-ant-...
         alertHtml += `
           <div class="alert-strip alert-red">
             <strong>Historical GDPR Breach Evidence (Why This Client Is Flagged)</strong>
-            <span>${breachDetails} Going forward, our Layer 2 &amp; Layer 4 GDPR Send Lock blocks Email &amp; Push even after human approval.</span>
+            <span>${breachDetails} Layer 2 &amp; Layer 4 now enforce a hard HTTP 403 Email/Push send lock even after human approval.</span>
           </div>`;
       }
 
@@ -3716,11 +4018,11 @@ ANTHROPIC_API_KEY=sk-ant-...
       const holdingsRows = c.holdings.length
         ? c.holdings.map(h => `
             <tr>
-              <td class="mono" style="color:var(--lw-ink);">${escapeHtml(h.account_id)}</td>
+              <td class="mono" style="color:#0B1426;">${escapeHtml(h.account_id)}</td>
               <td>${escapeHtml(h.commercial_product)}</td>
               <td>${h.reconciled_by_human ? `<span class="tag tag-green">Verified (${escapeHtml(h.reconciled_by)})</span>` : h.quarantined_cents_outlier ? '<span class="tag tag-amber">Quarantined (&divide;100)</span>' : '<span class="tag tag-green">Clean</span>'}</td>
               <td class="num">${fmtEur(h.raw_market_value_eur)}</td>
-              <td class="num" style="color:var(--lw-ink); font-weight:700;">${fmtEur(h.adjusted_market_value_eur)}</td>
+              <td class="num" style="color:#0B1426; font-weight:700;">${fmtEur(h.adjusted_market_value_eur)}</td>
             </tr>`).join("")
         : `<tr><td colspan="5">No active investment accounts on file.</td></tr>`;
 
@@ -3728,7 +4030,7 @@ ANTHROPIC_API_KEY=sk-ant-...
         ? touches.map(t => `
             <tr>
               <td class="mono" style="white-space:nowrap;">${escapeHtml(fmtDate(t.contact_date))}</td>
-              <td><strong style="color:var(--lw-ink);">${escapeHtml(t.campaign_id)}</strong> &middot; ${escapeHtml(t.campaign_name)}</td>
+              <td><strong style="color:#0B1426;">${escapeHtml(t.campaign_id)}</strong> &middot; ${escapeHtml(t.campaign_name)}</td>
               <td><span class="tag ${t.is_consent_breach ? 'tag-red' : 'tag-blue'}">${escapeHtml(t.channel)}</span></td>
               <td class="mono">${escapeHtml(t.response)}</td>
               <td>
@@ -3740,183 +4042,229 @@ ANTHROPIC_API_KEY=sk-ant-...
 
       const apptsHtml = c.appointments.length
         ? c.appointments.map(a => `
-            <div style="padding:12px 14px; border:1px solid var(--lw-hairline); border-radius:var(--r-sm); margin-bottom:8px; background:var(--lw-subtle);">
+            <div style="padding:11px 13px; border:1px solid #E2E8F0; border-radius:9px; margin-bottom:8px; background:#FBFBFD;">
               <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:4px;">
-                <strong style="font-size:12.5px; color:var(--lw-ink);">${escapeHtml(a.appointment_id)} &middot; ${escapeHtml(fmtDate(a.date))} (${escapeHtml(a.advisor_id)})</strong>
+                <strong style="font-size:12.5px; color:#0B1426;">${escapeHtml(a.appointment_id)} &middot; ${escapeHtml(fmtDate(a.date))} (${escapeHtml(a.advisor_id)})</strong>
                 <div style="display:flex; gap:5px; flex-wrap:wrap;">
                   <span class="tag ${a.outcome === 'Completed' ? 'tag-green' : 'tag-amber'}">${escapeHtml(a.outcome)}</span>
                   ${a.outcome_note_mismatch ? '<span class="tag tag-amber">Status/Note Mismatch</span>' : ''}
                   ${a.injection_detected ? '<span class="tag tag-red">Injection Stripped</span>' : ''}
                 </div>
               </div>
-              <div style="font-size:13px; color:var(--lw-ink-soft);">${escapeHtml(a.sanitized_note)}</div>
+              <div style="font-size:12.5px; color:#43536B;">${escapeHtml(a.sanitized_note)}</div>
             </div>`).join("")
-        : `<p style="font-size:13px; color:var(--lw-ink-muted);">No prior advisor appointments on file.</p>`;
+        : `<p style="font-size:12.5px; color:#64748B;">No prior advisor appointments on file.</p>`;
 
       const approvedSubj = (d.approved_payload && d.approved_payload.subject) ? d.approved_payload.subject : b.draft_message_subject;
       const approvedBody = (d.approved_payload && d.approved_payload.body) ? d.approved_payload.body : b.draft_message_body;
       const defaultApprover = v.service_tier === "COMPLIANCE_HOLD" ? "TL-COMPLIANCE-01" : (c.assigned_advisor_id || "ADV-014");
-      const validatorBadge = b.generation_mode === "SAFE_FALLBACK"
-        ? `<span class="tag tag-amber">Safe Fallback Active</span>`
-        : (b.post_llm_validation_passed ? `<span class="tag tag-green">Post-AI Validator Passed</span>` : `<span class="tag tag-red">Validator Blocked</span>`);
-      const aliasChip = (c.raw_segment && c.raw_segment !== c.segment)
-        ? `<span class="tag tag-green">Cleaned from "${escapeHtml(c.raw_segment)}"</span>` : "";
       const channelOptions = v.allowed_channels.map(ch => `<option value="${escapeAttr(ch)}" ${ch === "Email" ? "selected" : ""}>${escapeHtml(ch)}</option>`).join("");
       const actionInfo = fmtActionClean(b.recommended_action, c, v);
 
+      const suitDot = v.suitability_status === "VALID" ? "dot-green" : "dot-amber";
+      const suitText = v.suitability_status === "VALID" ? "Valid Profile" : (v.suitability_status === "BLOCKED_STALE_RP" ? "Outdated Profile (>3y)" : v.suitability_status.replace("BLOCKED_", "").replace(/_/g, " "));
+      const consentDot = c.marketing_consent === "Y" ? "dot-green" : "dot-amber";
+      const consentText = c.marketing_consent === "Y" ? "Opted-in (Email/Phone)" : "Phone Call Only (GDPR)";
+      const apprDot = isApproved ? "dot-green" : (d.approval_status === "REJECTED" ? "dot-red" : "dot-blue");
+      const apprText = isApproved ? fmtDecision(d.approval_status) : (d.approval_status === "REJECTED" ? "Rejected" : "Pending Approval");
+      const segLabel = c.segment === "Private Individuals" && c.is_affluent_eligible ? "Private Individuals (Affluent ≥ €100k)" : c.segment;
+
       document.getElementById("dossierBody").innerHTML = `
-        <div class="dossier-hero">
+        <div class="hero-head">
           <div>
-            <div class="dossier-name-row">
-              <h3 class="dossier-name">${escapeHtml(c.customer_id)}</h3>
-              ${segmentBadgeHtml(c.segment, c.is_affluent_eligible, false)}
-              ${aliasChip}
+            <div class="hero-id-row">
+              <h3 class="hero-id">${escapeHtml(c.customer_id)}</h3>
+              <span class="hero-seg-text">${escapeHtml(segLabel)}</span>
+              ${c.raw_segment && c.raw_segment !== c.segment ? `<span class="hero-alias">Unified from "${escapeHtml(c.raw_segment)}"</span>` : ""}
             </div>
-            <div class="dossier-sub">Age ${escapeHtml(c.age_band)} &middot; ${escapeHtml(c.region)} &middot; Customer since ${escapeHtml(fmtDate(c.customer_since))} &middot; ${escapeHtml(p.primary_theme)}</div>
+            <div class="hero-meta">Age ${escapeHtml(c.age_band)} &middot; ${escapeHtml(c.region)} &middot; Client since ${escapeHtml(fmtDate(c.customer_since))} &middot; ${escapeHtml(p.primary_theme)}</div>
           </div>
-          <div style="display:flex; gap:6px; flex-wrap:wrap;">
-            ${dropoffBadgeHtml(c.digital ? c.digital.onboarding_dropoff_status : "NONE", false)}
-            ${suitTag(v.suitability_status)}
-            <span class="tag ${c.marketing_consent === 'Y' ? 'tag-green' : 'tag-amber'}">Consent: ${escapeHtml(c.marketing_consent)}</span>
-            ${approvalTag(d.approval_status)}
+          <div class="status-rail">
+            <span class="status-chip"><span class="s-dot ${suitDot}"></span>${escapeHtml(suitText)}</span>
+            <span class="status-chip"><span class="s-dot ${consentDot}"></span>${escapeHtml(consentText)}</span>
+            <span class="status-chip"><span class="s-dot ${apprDot}"></span>${escapeHtml(apprText)}</span>
           </div>
         </div>
 
-        <div class="mini-metrics">
-          <div><div class="mm-label">Savings Balance</div><div class="mm-val">${fmtEur(c.savings_balance_eur)}</div><div class="mm-sub">Primary: ${escapeHtml(c.primary_channel)}</div></div>
-          <div><div class="mm-label">Adjusted Investments</div><div class="mm-val">${fmtEur(c.adjusted_aum_eur)}</div><div class="mm-sub">${c.has_quarantined_holding ? 'Raw ' + fmtEur(c.raw_aum_eur) : c.holdings.length + ' account(s)'}</div></div>
-          <div><div class="mm-label">Risk Profile (&le;${maxY}y)</div><div class="mm-val" style="font-size:15.5px;">${escapeHtml(c.raw_risk_profile || 'Missing')}</div><div class="mm-sub">Updated ${escapeHtml(fmtDate(c.risk_profile_date))}</div></div>
-          <div><div class="mm-label">Priority Score</div><div class="mm-val">${p.score} <span style="font-size:12px; color:var(--lw-ink-muted); font-weight:600;">${escapeHtml(fmtBand(p.band))}</span></div><div class="mm-sub">${escapeHtml(fmtTier(v.service_tier))}</div></div>
+        <div class="kpi-band">
+          <div class="kpi-cell">
+            <div class="kpi-label">Savings Balance</div>
+            <div class="kpi-val">${fmtEur(c.savings_balance_eur)}</div>
+            <div class="kpi-sub">Primary: ${escapeHtml(c.primary_channel)}</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-label">Adjusted Investments</div>
+            <div class="kpi-val">${fmtEur(c.adjusted_aum_eur)}</div>
+            <div class="kpi-sub">${c.has_quarantined_holding ? 'Raw ' + fmtEur(c.raw_aum_eur) : c.holdings.length + ' account(s)'}</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-label">Risk Profile (&le;${maxY}y)</div>
+            <div class="kpi-val" style="font-size:17.5px; padding-top:2px;">${escapeHtml(c.raw_risk_profile || 'Missing')}</div>
+            <div class="kpi-sub">Updated ${escapeHtml(fmtDate(c.risk_profile_date))}</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-label">Priority Score</div>
+            <div class="kpi-val">${p.score} <span style="font-size:13px; font-weight:500; color:#64748B;">/ 100</span></div>
+            <div class="kpi-sub">${escapeHtml(fmtBand(p.band))} &middot; ${escapeHtml(fmtTier(v.service_tier))}</div>
+          </div>
         </div>
 
         ${alertHtml}
 
-        <div class="ai-regen-bar">
-          <div>
-            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-              <strong style="font-size:13.5px; color:var(--lw-ink);">Layer 3: Governed AI Synthesis Engine</strong>
-              ${validatorBadge}
-            </div>
-            <div style="font-size:12px; color:var(--lw-ink-soft); margin-top:2px;">
-              Engine: <strong style="color:var(--lw-ink);">${connected ? 'Live AI (' + escapeHtml(healthData.llm.provider) + ')' : 'Offline Grounded Engine'}</strong> (${connected ? 'click to regenerate brief live' : 'connect Claude, Gemini, OpenAI, or Private Cloud'})
-            </div>
+        <div class="subtab-bar">
+          <div class="subtabs" role="tablist">
+            <button type="button" role="tab" class="subtab-btn ${activeSubTab === 'brief' ? 'active' : ''}" data-tab="brief" onclick="switchSubTab('brief', this)">Brief &amp; Approval</button>
+            <button type="button" role="tab" class="subtab-btn ${activeSubTab === 'compliance' ? 'active' : ''}" data-tab="compliance" onclick="switchSubTab('compliance', this)">Compliance &amp; Rules</button>
+            <button type="button" role="tab" class="subtab-btn ${activeSubTab === 'accounts' ? 'active' : ''}" data-tab="accounts" onclick="switchSubTab('accounts', this)">Accounts &amp; History (${c.holdings.length + touches.length})</button>
           </div>
-          <button type="button" id="btnLiveRegen" class="btn btn-primary btn-sm" onclick="generateLiveAI('${escapeAttr(c.customer_id)}')">
-            ${connected ? 'Regenerate with Live AI' : 'Connect Live AI'}
-          </button>
+          <span style="font-size:12px; color:#64748B;">${b.generation_mode === 'SAFE_FALLBACK' ? 'Safe Fallback Active' : (b.post_llm_validation_passed ? 'Post-AI Validator Passed' : 'Validator Active')}</span>
         </div>
 
-        <div class="segmented" role="tablist">
-          <button type="button" role="tab" class="seg-btn ${activeSubTab === 'brief' ? 'active' : ''}" onclick="switchSubTab('brief', this)">Brief &amp; Approval</button>
-          <button type="button" role="tab" class="seg-btn ${activeSubTab === 'compliance' ? 'active' : ''}" onclick="switchSubTab('compliance', this)">Compliance &amp; Rules</button>
-          <button type="button" role="tab" class="seg-btn ${activeSubTab === 'accounts' ? 'active' : ''}" onclick="switchSubTab('accounts', this)">Accounts, Campaigns &amp; History (${c.holdings.length + touches.length})</button>
-        </div>
-
+        <!-- SUB-TAB 1: CALM EDITORIAL BRIEF (LEFT) + STANDOUT OBSIDIAN-HEADED LAYER 4 COCKPIT (RIGHT) -->
         <div id="sub-brief" class="subpanel ${activeSubTab === 'brief' ? 'active' : ''}">
-          <div class="next-step-box">
-            <div class="ns-top">
-              <span class="tag ${actionInfo.badgeCls}">${escapeHtml(actionInfo.badgeText)}</span>
-              <span class="ns-headline">${escapeHtml(actionInfo.headline)}</span>
-            </div>
-            <div class="ns-divider"></div>
-            ${renderPortfolioSnapshotHtml(c)}
-          </div>
+          <div class="brief-split">
+            <div class="brief-col">
+              <div class="brief-top-bar">
+                <div class="brief-engine-meta">
+                  <span class="s-dot ${connected ? 'dot-green' : 'dot-blue'}"></span>
+                  <span><strong>Layer 3 Brief</strong> &middot; ${connected ? 'Live AI (' + escapeHtml(healthData.llm.provider) + ')' : 'Offline Grounded Engine'}</span>
+                </div>
+                <button type="button" id="btnLiveRegen" class="btn btn-ghost btn-sm" onclick="generateLiveAI('${escapeAttr(c.customer_id)}')">
+                  ${connected ? '&#10022; Regenerate with Live AI' : '&#10022; Connect Live AI'}
+                </button>
+              </div>
 
-          <h4 style="font-size:12.5px; color:var(--lw-ink-muted); text-transform:uppercase; letter-spacing:0.06em;">Advisor Talking Points</h4>
-          <ul class="tp-list">${b.talking_points.map(t => renderTalkingPointHtml(t)).join("")}</ul>
+              <div>
+                <div class="action-headline">${escapeHtml(actionInfo.headline)}</div>
+                <div class="action-sub">${escapeHtml(actionInfo.badgeText)} &middot; ${c.holdings.length ? c.holdings.length + ' active investment account(s) totaling ' + fmtEur(c.adjusted_aum_eur) : 'No active ING investment accounts on file yet.'}</div>
+                ${c.latest_performance && c.latest_performance.length ? `<div style="margin-top:12px;">${renderPortfolioSnapshotHtml(c)}</div>` : ''}
+              </div>
 
-          <div class="draft-box">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
-              <strong style="font-family:var(--sc-font-display); font-size:15px; color:var(--lw-ink);">Layer 4: Mandatory Human Approval Gate (${c.marketing_consent === 'Y' ? 'Email / Phone / In-App Permitted' : 'Phone Service Call Only'})</strong>
-              <span style="font-size:12px; color:var(--lw-ink-muted);">${escapeHtml(b.validation_notes[0] || '')}</span>
-            </div>
-
-            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-              <span class="tag tag-green">Allowed: ${escapeHtml(v.allowed_channels.join(", "))}</span>
-              ${v.blocked_channels.length
-                ? `<span class="tag tag-red">Locked by GDPR (Consent=N): ${escapeHtml(v.blocked_channels.join(" & "))} Blocked</span>`
-                : `<span class="tag tag-muted">All Channels Opted In (Consent=Y)</span>`}
+              <div>
+                <div class="tp-heading">Advisor Talking Points</div>
+                <ul class="tp-list">${b.talking_points.map(t => renderTalkingPointHtml(t)).join("")}</ul>
+              </div>
             </div>
 
-            <div id="hitlFeedback" aria-live="polite"></div>
-            <div class="form-grid">
-              <div><label for="approverId" class="f-label">Approver ID ${v.service_tier === 'COMPLIANCE_HOLD' ? '(TL- or COMP- required)' : ''}</label><input class="f-input" id="approverId" value="${escapeAttr(defaultApprover)}" /></div>
-              <div><label for="reviewerNotes" class="f-label">Reviewer Note</label><input class="f-input" id="reviewerNotes" placeholder="Optional approval note..." /></div>
-            </div>
-            <label for="draftSubject" class="f-label">${c.marketing_consent === 'Y' ? 'Draft Subject' : 'Service Call Objective (Phone Only, Not an Email)'}</label>
-            <input class="f-input" id="draftSubject" style="margin-bottom:10px;" value="${escapeAttr(approvedSubj)}" />
-            <label for="draftBody" class="f-label">${c.marketing_consent === 'Y' ? 'Draft Outreach Message' : 'Advisor Spoken Call Script (Phone Service Contact Only)'}</label>
-            <textarea class="f-area" id="draftBody">${escapeHtml(approvedBody)}</textarea>
-            <div class="disclaimer-box">
-              <strong style="color:var(--lw-ink);">Mandatory AFM Disclaimer:</strong> ${escapeHtml(stripEmDashes(b.mandatory_disclaimer))}
-            </div>
-            <div class="actions">
-              <button type="button" class="btn btn-primary btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'APPROVED', this)">${c.marketing_consent === 'Y' ? 'Approve Outreach' : 'Approve Service Call'}</button>
-              <button type="button" class="btn btn-ghost btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'EDITED_AND_APPROVED', this)">Save Edits &amp; Approve</button>
-              <button type="button" class="btn btn-danger btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'REJECTED', this)">Reject Draft</button>
-              ${c.marketing_consent === 'Y'
-                ? `<select id="dispatchChannelSelect" class="input-ctrl" style="width:auto; min-width:125px; height:32px; padding:4px 10px;">${channelOptions}</select>
-                   <button type="button" class="btn btn-ghost btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', document.getElementById('dispatchChannelSelect').value, this)">${isApproved ? 'Send Approved Outreach' : 'Test Send Lock'}</button>`
-                : `<button type="button" class="btn btn-ghost btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', '${escapeAttr(b.recommended_channel)}', this)">${isApproved ? 'Log Approved Call' : 'Test Send Lock'}</button>
-                   <button type="button" class="btn btn-danger btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', 'Email', this)">Test Blocked Email (GDPR Lock)</button>`}
+            <!-- STANDOUT HUMAN APPROVAL GATE COCKPIT -->
+            <div class="gate-col">
+              <div class="gate-dark-head">
+                <div>
+                  <div class="gate-dark-title">Layer 4 &middot; Human Approval Gate</div>
+                  <div class="gate-dark-sub">${c.marketing_consent === 'Y' ? 'Email / Phone / In-App Permitted' : 'Phone Service Call Only (GDPR Lock)'}</div>
+                </div>
+                <span class="gate-status-badge"><span class="s-dot ${apprDot}"></span>${escapeHtml(apprText)}</span>
+              </div>
+
+              <div class="gate-body">
+                <div class="channel-bar">
+                  <div class="ch-row"><span class="s-dot dot-green"></span><span>Allowed: <strong>${escapeHtml(v.allowed_channels.join(", "))}</strong></span></div>
+                  ${v.blocked_channels.length
+                    ? `<div class="ch-row locked"><span class="s-dot dot-red"></span><span>GDPR-Locked (Consent=N): <strong>${escapeHtml(v.blocked_channels.join(" & "))} Blocked</strong></span></div>`
+                    : `<div class="ch-row"><span class="s-dot dot-blue"></span><span>All channels opted in (Consent = Y)</span></div>`}
+                </div>
+
+                <div id="hitlFeedback" aria-live="polite"></div>
+
+                <div class="form-grid">
+                  <div><label for="approverId" class="f-label">Approver ID ${v.service_tier === 'COMPLIANCE_HOLD' ? '(TL-/COMP-)' : ''}</label><input class="f-input" id="approverId" value="${escapeAttr(defaultApprover)}" /></div>
+                  <div><label for="reviewerNotes" class="f-label">Reviewer Note</label><input class="f-input" id="reviewerNotes" placeholder="Optional approval note..." /></div>
+                </div>
+
+                <div>
+                  <label for="draftSubject" class="f-label">${c.marketing_consent === 'Y' ? 'Outreach Subject' : 'Phone Call Objective (Not an Email)'}</label>
+                  <input class="f-input" id="draftSubject" value="${escapeAttr(approvedSubj)}" />
+                </div>
+
+                <div>
+                  <label for="draftBody" class="f-label">${c.marketing_consent === 'Y' ? 'Draft Outreach Message' : 'Spoken Call Script (Phone Service Contact)'}</label>
+                  <textarea class="f-area" id="draftBody">${escapeHtml(approvedBody)}</textarea>
+                </div>
+
+                <div class="disclaimer-box">
+                  <strong style="color:#0B1426;">Mandatory AFM Disclaimer:</strong> ${escapeHtml(stripEmDashes(b.mandatory_disclaimer))}
+                </div>
+
+                <div class="actions">
+                  <button type="button" class="btn btn-primary btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'APPROVED', this)">${c.marketing_consent === 'Y' ? 'Approve Outreach' : 'Approve Service Call'}</button>
+                  <button type="button" class="btn btn-ghost btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'EDITED_AND_APPROVED', this)">Save Edits &amp; Approve</button>
+                  <button type="button" class="btn btn-quiet btn-sm" onclick="submitDecision('${escapeAttr(c.customer_id)}', 'REJECTED', this)">Reject</button>
+                </div>
+
+                <div class="actions actions-dispatch">
+                  ${c.marketing_consent === 'Y'
+                    ? `<select id="dispatchChannelSelect" class="input-ctrl" style="width:auto; min-width:120px; height:32px; padding:4px 9px;">${channelOptions}</select>
+                       <button type="button" class="btn btn-ghost btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', document.getElementById('dispatchChannelSelect').value, this)">${isApproved ? 'Send Approved Outreach' : 'Test 403 Send Lock'}</button>`
+                    : `<button type="button" class="btn btn-ghost btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', '${escapeAttr(b.recommended_channel)}', this)">${isApproved ? 'Log Approved Call' : 'Test 403 Send Lock'}</button>
+                       <button type="button" class="btn btn-danger btn-sm" onclick="testDispatch('${escapeAttr(c.customer_id)}', 'Email', this)">Test Blocked Email (403)</button>`}
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
         <div id="sub-compliance" class="subpanel ${activeSubTab === 'compliance' ? 'active' : ''}">
           <div class="grid-2" style="margin-bottom:14px;">
-            <div style="padding:14px 16px; border:1px solid var(--lw-hairline); border-radius:var(--r-md); background:var(--lw-subtle);">
-              <h4 style="font-size:14px; margin-bottom:8px;">Channel Governance (GDPR)</h4>
-              <p style="font-size:13px; margin-bottom:4px; color:var(--lw-ink-soft);"><strong style="color:var(--lw-ink);">Allowed:</strong> ${escapeHtml(v.allowed_channels.join(", "))}</p>
+            <div class="clean-card" style="margin-bottom:0;">
+              <h4>Channel Governance (GDPR)</h4>
+              <p style="font-size:13px; margin-bottom:4px; color:#43536B;"><strong style="color:#0B1426;">Allowed:</strong> ${escapeHtml(v.allowed_channels.join(", "))}</p>
               <p style="font-size:13px; color:#B91C1C;"><strong>Blocked:</strong> ${v.blocked_channels.length ? escapeHtml(v.blocked_channels.join(", ")) : "None"}</p>
             </div>
-            <div style="padding:14px 16px; border:1px solid var(--lw-hairline); border-radius:var(--r-md); background:var(--lw-subtle);">
-              <h4 style="font-size:14px; margin-bottom:8px;">Eligible Products (MiFID II)</h4>
+            <div class="clean-card" style="margin-bottom:0;">
+              <h4>Eligible Products (MiFID II)</h4>
               <div>${eligibleHtml}</div>
             </div>
           </div>
-          <div style="padding:14px 16px; border:1px solid var(--lw-hairline); border-radius:var(--r-md); background:var(--lw-subtle);">
-            <h4 style="font-size:14px; margin-bottom:8px;">Deterministic Compliance Rationale</h4>
-            <ul style="padding-left:18px; font-size:13px; color:var(--lw-ink-soft);">
+          <div class="clean-card" style="margin-bottom:0;">
+            <h4>Deterministic Compliance Rationale</h4>
+            <ul style="padding-left:18px; font-size:13px; color:#43536B;">
               ${v.compliance_reasons.map(r => `<li style="margin-bottom:5px;">${escapeHtml(stripEmDashes(r))}</li>`).join("")}
             </ul>
           </div>
         </div>
 
         <div id="sub-accounts" class="subpanel ${activeSubTab === 'accounts' ? 'active' : ''}">
-          <h4 style="font-size:14px; margin-bottom:8px;">Investment Holdings</h4>
-          <div class="table-wrap" style="margin-bottom:18px;">
-            <table>
-              <thead><tr><th>Account ID</th><th>Product</th><th>Status</th><th class="num">Raw Value</th><th class="num">Active Value</th></tr></thead>
-              <tbody>${holdingsRows}</tbody>
-            </table>
+          <div class="clean-card">
+            <h4>Investment Holdings (${c.holdings.length})</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Account ID</th><th>Product</th><th>Status</th><th class="num">Raw Value</th><th class="num">Active Value</th></tr></thead>
+                <tbody>${holdingsRows}</tbody>
+              </table>
+            </div>
           </div>
-          <h4 style="font-size:14px; margin-bottom:8px;">Historical Marketing Campaign Contacts (${touches.length})</h4>
-          <div class="table-wrap" style="margin-bottom:18px;">
-            <table>
-              <thead><tr><th>Date</th><th>Campaign</th><th>Channel Sent</th><th>Response</th><th>Compliance Audit</th></tr></thead>
-              <tbody>${campaignRows}</tbody>
-            </table>
+          <div class="clean-card">
+            <h4>Historical Marketing Campaign Contacts (${touches.length})</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Date</th><th>Campaign</th><th>Channel Sent</th><th>Response</th><th>Compliance Audit</th></tr></thead>
+                <tbody>${campaignRows}</tbody>
+              </table>
+            </div>
           </div>
-          <h4 style="font-size:14px; margin-bottom:8px;">Digital Onboarding Journey (<span class="mono" style="font-size:12px;">app_events.csv</span>)</h4>
-          <div class="table-wrap" style="margin-bottom:18px;">
-            <table>
-              <thead><tr><th>App User ID</th><th>Platforms</th><th>Furthest Stage</th><th>Web Risk-Form Drop-Off</th><th>Last Activity</th><th>Reboarding Status</th></tr></thead>
-              <tbody>
-                ${c.digital && c.digital.app_user_id ? `
-                  <tr>
-                    <td class="mono" style="color:var(--lw-ink);">${escapeHtml(c.digital.app_user_id)}</td>
-                    <td>${escapeHtml(fmtPlatforms(c.digital.platforms_used))}</td>
-                    <td><strong>${escapeHtml(fmtFunnelStage(c.digital.furthest_stage))}</strong></td>
-                    <td>${c.digital.dropped_at_web_risk_questionnaire ? `<span class="tag tag-amber">Yes (${escapeHtml(fmtDate(c.digital.web_dropoff_date))})</span>` : '<span class="tag tag-green">No</span>'}</td>
-                    <td class="mono">${escapeHtml(fmtDate(c.digital.last_onboarding_event_date))}</td>
-                    <td>${c.digital.onboarding_dropoff_status === 'NONE' ? '<span class="tag tag-green">No Drop-Off</span>' : c.digital.onboarding_dropoff_status === 'WEB_DROPOFF_CONVERTED' ? '<span class="tag tag-green">Converted Investor</span>' : '<span class="tag tag-amber">Reboarding Needed</span>'}</td>
-                  </tr>` : `<tr><td colspan="6">No digital onboarding events linked for this customer.</td></tr>`}
-              </tbody>
-            </table>
+          <div class="clean-card">
+            <h4>Digital Onboarding Journey (<span class="mono" style="font-size:12px;">app_events.csv</span>)</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>App User ID</th><th>Platforms</th><th>Furthest Stage</th><th>Web Risk-Form Drop-Off</th><th>Last Activity</th><th>Reboarding Status</th></tr></thead>
+                <tbody>
+                  ${c.digital && c.digital.app_user_id ? `
+                    <tr>
+                      <td class="mono" style="color:#0B1426;">${escapeHtml(c.digital.app_user_id)}</td>
+                      <td>${escapeHtml(fmtPlatforms(c.digital.platforms_used))}</td>
+                      <td><strong>${escapeHtml(fmtFunnelStage(c.digital.furthest_stage))}</strong></td>
+                      <td>${c.digital.dropped_at_web_risk_questionnaire ? `<span class="tag tag-amber">Yes (${escapeHtml(fmtDate(c.digital.web_dropoff_date))})</span>` : '<span class="tag tag-green">No</span>'}</td>
+                      <td class="mono">${escapeHtml(fmtDate(c.digital.last_onboarding_event_date))}</td>
+                      <td>${c.digital.onboarding_dropoff_status === 'NONE' ? '<span class="tag tag-green">No Drop-Off</span>' : c.digital.onboarding_dropoff_status === 'WEB_DROPOFF_CONVERTED' ? '<span class="tag tag-green">Converted Investor</span>' : '<span class="tag tag-amber">Reboarding Needed</span>'}</td>
+                    </tr>` : `<tr><td colspan="6">No digital onboarding events linked for this customer.</td></tr>`}
+                </tbody>
+              </table>
+            </div>
           </div>
-          <h4 style="font-size:14px; margin-bottom:8px;">Advisor Appointment History</h4>
-          ${apptsHtml}
+          <div class="clean-card" style="margin-bottom:0;">
+            <h4>Advisor Appointment History</h4>
+            ${apptsHtml}
+          </div>
         </div>
       `;
     }

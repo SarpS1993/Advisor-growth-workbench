@@ -16,6 +16,7 @@ venv/
 # Runtime & Local Logs
 *.log
 runtime_audit_log.jsonl
+runtime_qa_log.jsonl
 
 # Private Candidate Prep, Video Studio & Original Case PDF (Excluded from Public Repo)
 interview_prep/

@@ -10,3 +10,7 @@ services:
         value: offline
       - key: CASE_QA_GEMINI_API_KEY
         sync: false
+      - key: CASE_QA_ADMIN_TOKEN
+        sync: false
+      - key: CASE_QA_WEBHOOK_URL
+        sync: false

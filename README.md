@@ -17,11 +17,11 @@ Before writing a line of AI code, a forensic audit of the 2,000-customer synthet
 
 ### Recommended Read Order (5 Minutes)
 1. **Live Interactive Workbench *(Hosted Online — Zero Setup)*:** [https://advisor-growth-workbench.onrender.com](https://advisor-growth-workbench.onrender.com) *(opens with the embedded Executive Demo Video Curtain + 1-click **Skip to Live Workbench**, plus the built-in **Ask Case Assistant** sidebar; hosted on Render free tier, so if idle the first load wakes in ~30 seconds)*.
-2. **Executive Demo Video *(Direct YouTube)*:** [Watch Executive Walkthrough](https://youtu.be/wKReyc0u0kY).
+2. **Executive Demo Video *(Direct YouTube + Full Transcript)*:** [Watch Executive Walkthrough](https://youtu.be/wKReyc0u0kY) · [Verbatim Transcript](docs/04_Demo_Video_Transcript.md).
 3. **Part B — 1-Page Workflow Diagram *(Read First)*:** [`docs/Part_B_Workflow_Diagram.pdf`](docs/Part_B_Workflow_Diagram.pdf) *(1-page A4 landscape; source: [`docs/01_Part_B_Workflow_Diagram.html`](docs/01_Part_B_Workflow_Diagram.html))*.
 4. **Part A — Opportunity Map *(max 1 page)*:** [`docs/Part_A_Opportunity_Map.pdf`](docs/Part_A_Opportunity_Map.pdf) *(source: [`docs/02_Part_A_Opportunity_Map.md`](docs/02_Part_A_Opportunity_Map.md))*.
 5. **Part D — 90-Day Plan *(max 1 page)*:** [`docs/Part_D_90_Day_Plan.pdf`](docs/Part_D_90_Day_Plan.pdf) *(source: [`docs/03_Part_D_90_Day_Plan.md`](docs/03_Part_D_90_Day_Plan.md))*.
-6. **Committed Proof Pack:** [`evidence/pytest_output.txt`](evidence/pytest_output.txt) (**35/35 tests passing**), [`evidence/data_quality_report.json`](evidence/data_quality_report.json), [`evidence/sample_advisor_queue.json`](evidence/sample_advisor_queue.json), [`evidence/sample_audit_log.jsonl`](evidence/sample_audit_log.jsonl), [`evidence/sample_ai_safety_eval.json`](evidence/sample_ai_safety_eval.json).
+6. **Committed Proof Pack & Plain-English Test Catalog:** [`docs/05_Automated_Test_Catalog.md`](docs/05_Automated_Test_Catalog.md) (**all 35 tests explained in plain English**), [`evidence/pytest_output.txt`](evidence/pytest_output.txt) (**35/35 passing**), [`evidence/data_quality_report.json`](evidence/data_quality_report.json), [`evidence/sample_advisor_queue.json`](evidence/sample_advisor_queue.json), [`evidence/sample_audit_log.jsonl`](evidence/sample_audit_log.jsonl), [`evidence/sample_ai_safety_eval.json`](evidence/sample_ai_safety_eval.json).
 
 ---
 
@@ -90,7 +90,7 @@ I approached this the way I would lead two Forward Deployed Engineers and three 
 ## Repository Structure & Optional Local Run
 
 ```text
-├── docs/                          # 3 strictly 1-page PDFs (Part A, Part B, Part D) + editable HTML/MD sources
+├── docs/                          # 3 strictly 1-page PDFs (Parts A/B/D) + Video Transcript + 35-Test Catalog
 ├── data/
 │   ├── original_ing_pack/         # 9 original ING CSVs (untouched)
 │   └── added_synthetic_sources/   # 2 added CSVs + reproducible generator (seed=42)

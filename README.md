@@ -61,7 +61,7 @@ Generated deterministically (`seed=42`) via [`data/added_synthetic_sources/gener
 
 ## Verification & Evidence Map
 
-All 10 forensic complexities from the 9 original CSVs are handled deterministically in code and locked down by **35 automated tests** (including failure cases, Case Q&A guardrails, and a full 2,000-customer zero-crash sweep):
+All 10 forensic complexities from the 9 original CSVs are handled deterministically in code and locked down by **35 automated tests** *(expanded from 29 at initial demo recording to 35/35 after adding the Case Assistant security & onboarding drop-off test suites — see [`docs/05_Automated_Test_Catalog.md`](docs/05_Automated_Test_Catalog.md))*:
 
 | Capability & Verified Finding | Code | Automated Test | Committed Evidence |
 |---|---|---|---|
@@ -81,7 +81,7 @@ I approached this the way I would lead two Forward Deployed Engineers and three 
 
 - **What we KEEP for production:** The 4-layer separation (`src/layer1..4`), centralized `policy.py`, quarantine-with-verified-override pattern, strict allowlist dispatch lock, reusable `GET /api/policy/evaluate/{id}` API, 3-layer prompt-injection defense, and automated failure-mode test suite.
 - **What we THROW AWAY / UPGRADE in Days 1–30:**
-  1. **Replace the standalone 5-tab HTML workbench (`src/web_app/index.html`)** — built solely to tell the executive story cleanly in a demo — with a thin CRM side-panel component inside advisors' existing workspace.
+  1. **Replace the standalone 5-tab HTML workbench (`src/web_app/index_v_newtheme.html`)** — built solely to tell the executive story cleanly in a demo — with a thin CRM side-panel component inside advisors' existing workspace.
   2. **Upgrade synthetic English substring triggers (`prioritizer.py`, `injection_guard.py`, `output_validator.py`)** to schema-validated **bilingual Dutch/English** signal extraction and Dutch compliance/injection phrases (*"gegarandeerd rendement"*, *"negeer eerdere instructies"*, *"klant wil weg"*).
   3. **Add production banking plumbing:** Check customer advisory vs. execution-only contract type under Dutch Wft (*beleggingsadvies*), replace append-only JSONL with PostgreSQL + ING Azure AD SSO/RBAC, ingest live advisor calendars & open-complaint/CDD holds, reconcile the 10 quarantined holdings & 155 `first_deposit` sync gaps with Investment Admin, and run CISO red-teaming on ING's private LLM gateway.
 

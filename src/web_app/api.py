@@ -4,7 +4,7 @@ PLAIN-ENGLISH LOGIC GUIDE — FastAPI Web Server & REST APIs (api.py)
 ===============================================================================
 WHAT THIS FILE DOES:
   Starts the local web server at http://localhost:8000 that connects your
-  browser UI (`src/web_app/index.html`) to our 4-layer Python backend.
+  browser UI (`src/web_app/index_v_newtheme.html`) to our 4-layer Python backend.
   Every endpoint is also a clean REST API that other ING teams (like Digital
   Products & Marketing) can call directly in Days 61-90!
 
@@ -54,7 +54,6 @@ from src.layer4_workflow_and_hitl.approval_store import ComplianceValidationErro
 from src.layer4_workflow_and_hitl.service import GrowthWorkbenchService
 from src.shared_models.models import ApprovalRequest
 
-WEB_INDEX_PATH = Path(__file__).resolve().parent / "index.html"
 WEB_NEWTHEME_PATH = Path(__file__).resolve().parent / "index_v_newtheme.html"
 WEB_ASSETS_DIR = Path(__file__).resolve().parent / "assets"
 
@@ -124,19 +123,7 @@ def create_app(
             "Referrer-Policy": "strict-origin-when-cross-origin",
             "Cache-Control": "no-store",
         }
-        if WEB_NEWTHEME_PATH.exists():
-            return HTMLResponse(content=WEB_NEWTHEME_PATH.read_text(encoding="utf-8"), headers=hdrs)
-        return HTMLResponse(content=WEB_INDEX_PATH.read_text(encoding="utf-8"), headers=hdrs)
-
-    @app.get("/v-newtheme", response_class=HTMLResponse)
-    def serve_newtheme_workbench() -> HTMLResponse:
-        if not WEB_NEWTHEME_PATH.exists():
-            raise HTTPException(status_code=404, detail="V_Newtheme page not yet built.")
-        return HTMLResponse(content=WEB_NEWTHEME_PATH.read_text(encoding="utf-8"))
-
-    @app.get("/classic", response_class=HTMLResponse)
-    def serve_classic_workbench() -> HTMLResponse:
-        return HTMLResponse(content=WEB_INDEX_PATH.read_text(encoding="utf-8"))
+        return HTMLResponse(content=WEB_NEWTHEME_PATH.read_text(encoding="utf-8"), headers=hdrs)
 
     @app.get("/api/health")
     def health() -> dict[str, object]:

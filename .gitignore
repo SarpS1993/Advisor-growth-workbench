@@ -1,0 +1,29 @@
+# Python & Local Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & Environment Variables (NEVER commit real keys!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime & Local Logs
+*.log
+runtime_audit_log.jsonl
+
+# Private Candidate Prep, Video Studio & Original Case PDF (Excluded from Public Repo)
+interview_prep/
+video_studio/
+Candidate case - Head of AI and Growth Intelligence.pdf
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

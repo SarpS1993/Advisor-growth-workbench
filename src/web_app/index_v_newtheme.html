@@ -1587,60 +1587,152 @@
     .cinema-play-btn:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.38); transform: translateY(-1px); }
     .cinema-meta { font-size: 12px; color: #7D8798; text-align: center; }
 
-    /* Apple-Minimalist Full-Height Slide-Over Case Assistant Sidebar */
+    /* Apple-Minimalist Glowing Mini-Window Dock & Full-Height Slide-Over Case Assistant Sidebar */
+    @property --qa-angle {
+      syntax: "<angle>";
+      initial-value: 0deg;
+      inherits: false;
+    }
+    @keyframes qaBorderSpin {
+      0% { --qa-angle: 0deg; }
+      100% { --qa-angle: 360deg; }
+    }
+    @keyframes qaGlowBreathe {
+      0%, 100% {
+        box-shadow:
+          0 18px 44px -10px rgba(2, 6, 23, 0.72),
+          0 0 24px -2px rgba(10, 132, 255, 0.48),
+          0 0 48px -10px rgba(255, 98, 0, 0.24),
+          inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      }
+      50% {
+        box-shadow:
+          0 22px 52px -10px rgba(2, 6, 23, 0.78),
+          0 0 36px 2px rgba(10, 132, 255, 0.72),
+          0 0 64px -6px rgba(255, 98, 0, 0.36),
+          inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      }
+    }
+    @keyframes qaDotPing {
+      0% { transform: scale(1); opacity: 0.85; }
+      75%, 100% { transform: scale(2.4); opacity: 0; }
+    }
     .qa-launcher {
       position: fixed;
       right: 24px;
       bottom: 24px;
       z-index: 165;
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      gap: 10px;
-      padding: 11px 16px 11px 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(14, 17, 24, 0.82);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      color: #F5F7FA;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: -0.01em;
+      gap: 13px;
+      width: 316px;
+      max-width: calc(100vw - 32px);
+      padding: 13px 16px 13px 14px;
+      border-radius: 18px;
+      border: 1.5px solid transparent;
+      background:
+        linear-gradient(145deg, rgba(11, 17, 32, 0.94), rgba(16, 26, 48, 0.92)) padding-box,
+        conic-gradient(from var(--qa-angle), #0A84FF 0deg, #38BDF8 95deg, #FF6200 180deg, #6366F1 265deg, #0A84FF 360deg) border-box;
+      backdrop-filter: blur(26px) saturate(185%);
+      -webkit-backdrop-filter: blur(26px) saturate(185%);
+      color: #F8FAFC;
+      text-align: left;
       cursor: pointer;
-      box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease, opacity 200ms ease;
+      animation: qaBorderSpin 5.5s linear infinite, qaGlowBreathe 3.2s ease-in-out infinite;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
     }
     .qa-launcher:hover {
-      transform: translateY(-2px);
-      background: rgba(20, 24, 34, 0.92);
-      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-4px) scale(1.015);
+    }
+    .qa-launcher:active {
+      transform: translateY(-1px) scale(0.99);
     }
     .qa-launcher.hidden-while-open {
       opacity: 0;
       pointer-events: none;
-      transform: translateY(8px);
+      transform: translateY(10px) scale(0.96);
     }
     body.in-light-workspace .qa-launcher {
-      background: rgba(18, 22, 31, 0.88);
-      border-color: rgba(15, 23, 42, 0.18);
-      box-shadow: 0 14px 34px -10px rgba(15, 23, 42, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      background:
+        linear-gradient(145deg, rgba(11, 19, 36, 0.96), rgba(19, 34, 66, 0.95)) padding-box,
+        conic-gradient(from var(--qa-angle), #0071E3 0deg, #38BDF8 95deg, #FF6200 180deg, #6366F1 265deg, #0071E3 360deg) border-box;
+    }
+    .qa-launcher-orb {
+      position: relative;
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #0A84FF 0%, #2563EB 55%, #4F46E5 100%);
+      box-shadow: 0 8px 20px -4px rgba(10, 132, 255, 0.65), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      color: #FFFFFF;
     }
     .qa-launcher-dot {
-      width: 8px;
-      height: 8px;
+      position: absolute;
+      top: -3px;
+      right: -3px;
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
       background: #30D158;
-      box-shadow: 0 0 8px rgba(48, 209, 88, 0.65);
-      flex-shrink: 0;
+      border: 2px solid #0B1222;
+      box-shadow: 0 0 10px rgba(48, 209, 88, 0.85);
     }
+    .qa-launcher-dot::after {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      border-radius: 50%;
+      background: rgba(48, 209, 88, 0.65);
+      animation: qaDotPing 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+    .qa-launcher-copy {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .qa-launcher-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .qa-launcher-title {
+      font-family: var(--sc-font-display);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+    .qa-launcher-sub {
+      font-size: 11.5px;
+      color: #93C5FD;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .qa-launcher-arrow {
+      display: inline-block;
+      margin-left: 3px;
+      transition: transform 200ms ease;
+    }
+    .qa-launcher:hover .qa-launcher-arrow { transform: translateX(3px); }
     .qa-launcher-badge {
       padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.10);
-      color: rgba(245, 247, 250, 0.82);
-      font-size: 11.5px;
-      font-weight: 600;
+      background: rgba(10, 132, 255, 0.22);
+      border: 1px solid rgba(96, 165, 250, 0.36);
+      color: #DBEAFE;
+      font-size: 11px;
+      font-weight: 700;
       font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
     }
     .qa-scrim {
       position: fixed;
@@ -1998,8 +2090,8 @@
 
     #toast {
       position: fixed;
-      right: 22px;
-      bottom: 82px;
+      right: 24px;
+      bottom: 108px;
       z-index: 150;
       background: #0F1D38;
       border: 1px solid rgba(148, 163, 184, 0.35);
@@ -2046,6 +2138,7 @@
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      .qa-launcher, .qa-launcher-dot::after { animation: none !important; }
       .hero-runway { height: auto; min-height: 0; }
       .hero-sticky { position: relative; height: auto; padding-bottom: 48px; }
       .reveal, .glide-left, .glide-right, .wipe-reveal, .chart-unfold, .stagger-row, .opp-bubble-g, .lw-window-entrance { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
@@ -2807,11 +2900,22 @@
     </div>
   </div>
 
-  <!-- APPLE-MINIMALIST FULL-HEIGHT SLIDE-OVER CASE ASSISTANT SIDEBAR -->
+  <!-- APPLE-MINIMALIST GLOWING MINI-WINDOW DOCK & FULL-HEIGHT SLIDE-OVER CASE ASSISTANT SIDEBAR -->
   <button type="button" class="qa-launcher" id="caseQaLauncher" onclick="toggleCaseQaDrawer()" aria-expanded="false" aria-controls="caseQaDrawer">
-    <span class="qa-launcher-dot" aria-hidden="true"></span>
-    <span>Ask Case Assistant</span>
-    <span class="qa-launcher-badge" id="qaLauncherBadge">10 left</span>
+    <span class="qa-launcher-orb" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.9 5.3L19 10.2l-5.1 1.9L12 17.5l-1.9-5.4L5 10.2l5.1-1.9L12 3z"/>
+        <path d="M19 3v3M20.5 4.5h-3M5 18v2M6 19H4"/>
+      </svg>
+      <span class="qa-launcher-dot"></span>
+    </span>
+    <span class="qa-launcher-copy">
+      <span class="qa-launcher-top">
+        <span class="qa-launcher-title">Ask Case Assistant</span>
+        <span class="qa-launcher-badge" id="qaLauncherBadge">10 left</span>
+      </span>
+      <span class="qa-launcher-sub">Live repo Q&amp;A &middot; Test our AI shield <span class="qa-launcher-arrow">&rarr;</span></span>
+    </span>
   </button>
 
   <div class="qa-scrim" id="caseQaScrim" onclick="toggleCaseQaDrawer(false)" aria-hidden="true"></div>

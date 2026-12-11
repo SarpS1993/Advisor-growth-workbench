@@ -1,0 +1,841 @@
+{
+  "as_of_date": "2026-11-30",
+  "policy_version": "2026.11-v1.1",
+  "summary_metrics": {
+    "as_of_date": "2026-11-30",
+    "policy_version": "2026.11-v1.1",
+    "max_risk_profile_age_years": 3,
+    "total_customers": 2000,
+    "total_investors": 1155,
+    "segment_alias_fixes": 59,
+    "private_banking_total": 156,
+    "risk_profile_status_counts": {
+      "STALE": 811,
+      "VALID": 1101,
+      "EXPIRED": 46,
+      "MISSING": 42
+    },
+    "total_holdings_accounts": 1553,
+    "exact_fk_matches_raw": 0,
+    "normalized_fk_matches": 1553,
+    "raw_aum_eur": 218112330.33,
+    "quarantine_adjusted_aum_eur": 135669691.26,
+    "quarantined_cents_accounts_count": 10,
+    "quarantined_cents_accounts_unreconciled": 10,
+    "quarantined_cents_account_ids": [
+      "ACC-000033",
+      "ACC-000340",
+      "ACC-000559",
+      "ACC-000687",
+      "ACC-000992",
+      "ACC-001049",
+      "ACC-001081",
+      "ACC-001148",
+      "ACC-001328",
+      "ACC-001442"
+    ],
+    "aum_inflation_pct": 60.8,
+    "pension_oct_rows": 175,
+    "pension_nov_rows": 0,
+    "self_directed_nov_rows": 366,
+    "managed_nov_rows": 221,
+    "pension_nov_feed_missing_alert": true,
+    "sep_big_outflow_accounts": 92,
+    "sep_big_outflow_total_eur": 482845.81,
+    "sep_silent_in_oct_nov_accounts": 92,
+    "app_events_raw": 6504,
+    "app_events_exact_dups_removed": 121,
+    "app_events_deduped": 6383,
+    "app_events_multi_first_deposit_users": 36,
+    "app_events_tz_utc_z": 5181,
+    "app_events_tz_plus01": 1323,
+    "app_events_tz_plus02": 0,
+    "app_events_orphan_users": 111,
+    "app_events_orphan_rows_raw": 529,
+    "app_events_orphan_rows_deduped": 523,
+    "app_events_nov_view_after_nov7": 0,
+    "first_deposit_mapped_users": 340,
+    "first_deposit_missing_in_holdings": 155,
+    "web_started_users": 500,
+    "web_risk_done_users": 112,
+    "web_risk_dropoff_users": 388,
+    "web_dropoff_recovered_on_mobile": 167,
+    "email_push_consent_breaches": 42,
+    "email_push_consent_breach_conversions": 0,
+    "campaign_contacts_total": 1002,
+    "campaign_contacts_off_target": 750,
+    "campaign_on_target_conversion_pct": 6.0,
+    "campaign_off_target_conversion_pct": 2.8,
+    "prompt_injections_quarantined": 1,
+    "appointment_outcome_note_mismatches": 114,
+    "appointments_total": 640,
+    "appointments_mass_retail_pi_lt50k": 353,
+    "appointments_non_affluent_pi_lt100k": 447,
+    "appointments_crypto_and_box3": 140,
+    "unhappy_notes_total": 69,
+    "unhappy_notes_investors": 37,
+    "unhappy_notes_non_investors": 32,
+    "unhappy_vs_sep_outflow_overlap": 4
+  },
+  "segment_overview": [
+    {
+      "segment": "Private Banking",
+      "customers_count": 156,
+      "investors_count": 89,
+      "investor_penetration_pct": 57.1,
+      "total_savings_eur": 41236759.98,
+      "adjusted_aum_eur": 80301560.67,
+      "raw_aum_eur": 147780169.56,
+      "idle_savings_ge25k_count": 65,
+      "idle_savings_ge25k_eur": 17683565.84,
+      "valid_risk_profiles_count": 87,
+      "valid_risk_profiles_pct": 55.8,
+      "marketing_consented_pct": 60.9,
+      "target_net_inflow_eur": 267500.0,
+      "actual_net_inflow_eur": 225007.55,
+      "gap_eur": -42492.45,
+      "attainment_pct": 84.1
+    },
+    {
+      "segment": "Business Banking",
+      "customers_count": 252,
+      "investors_count": 148,
+      "investor_penetration_pct": 58.7,
+      "total_savings_eur": 17504679.01,
+      "adjusted_aum_eur": 18699494.15,
+      "raw_aum_eur": 18699494.15,
+      "idle_savings_ge25k_count": 82,
+      "idle_savings_ge25k_eur": 7963456.89,
+      "valid_risk_profiles_count": 143,
+      "valid_risk_profiles_pct": 56.7,
+      "marketing_consented_pct": 58.3,
+      "target_net_inflow_eur": 679700.0,
+      "actual_net_inflow_eur": 404773.79,
+      "gap_eur": -274926.21,
+      "attainment_pct": 59.6
+    },
+    {
+      "segment": "Private Individuals",
+      "customers_count": 1592,
+      "investors_count": 918,
+      "investor_penetration_pct": 57.7,
+      "total_savings_eur": 35701681.89,
+      "adjusted_aum_eur": 36668636.44,
+      "raw_aum_eur": 51632666.62,
+      "idle_savings_ge25k_count": 176,
+      "idle_savings_ge25k_eur": 18775834.93,
+      "valid_risk_profiles_count": 871,
+      "valid_risk_profiles_pct": 54.7,
+      "marketing_consented_pct": 61.9,
+      "target_net_inflow_eur": 3205800.0,
+      "actual_net_inflow_eur": 2757648.87,
+      "gap_eur": -448151.13,
+      "attainment_pct": 86.0
+    }
+  ],
+  "customer_insights": {
+    "example_customers": {
+      "idle_cash": [
+        {
+          "customer_id": "CUS-01850",
+          "label": "CUS-01850 (Ready: Valid + Opt-in)"
+        },
+        {
+          "customer_id": "CUS-00326",
+          "label": "CUS-00326 (Needs Profile Refresh)"
+        },
+        {
+          "customer_id": "CUS-01376",
+          "label": "CUS-01376 (Expired Profile)"
+        }
+      ],
+      "web_ux": [
+        {
+          "customer_id": "CUS-00553",
+          "label": "CUS-00553 (\u20ac728,116 Web Drop-Off)"
+        },
+        {
+          "customer_id": "CUS-01649",
+          "label": "CUS-01649 (\u20ac456,080 Web Drop-Off)"
+        },
+        {
+          "customer_id": "CUS-01797",
+          "label": "CUS-01797 (\u20ac409,585 Web Drop-Off)"
+        }
+      ],
+      "campaigns": [
+        {
+          "customer_id": "CUS-01351",
+          "label": "CUS-01351 (GDPR Breach, Consent=N)"
+        },
+        {
+          "customer_id": "CUS-00029",
+          "label": "CUS-00029 (GDPR Breach, Consent=N)"
+        },
+        {
+          "customer_id": "CUS-01420",
+          "label": "CUS-01420 (Off-Target Campaign)"
+        }
+      ],
+      "advisor_capacity": [
+        {
+          "customer_id": "CUS-00900",
+          "label": "CUS-00900 (Crypto Call)"
+        },
+        {
+          "customer_id": "CUS-00696",
+          "label": "CUS-00696 (Box 3 Tax Call)"
+        },
+        {
+          "customer_id": "CUS-01402",
+          "label": "CUS-01402 (BV Surplus Cash)"
+        }
+      ],
+      "retention": [
+        {
+          "customer_id": "CUS-00969",
+          "label": "CUS-00969 (Sept Big Outflow)"
+        },
+        {
+          "customer_id": "CUS-00602",
+          "label": "CUS-00602 (Unhappy Investor)"
+        },
+        {
+          "customer_id": "CUS-01894",
+          "label": "CUS-01894 (Non-Investor Mismatch)"
+        }
+      ]
+    },
+    "campaigns": {
+      "total_contacts": 1002,
+      "off_target_contacts": 750,
+      "off_target_pct": 74.9,
+      "on_target_conversion_pct": 6.0,
+      "off_target_conversion_pct": 2.8,
+      "on_target_lift_x": 2.1,
+      "consent_breaches": 42,
+      "consent_breach_conversions": 0
+    },
+    "advisor_capacity": {
+      "total_appointments": 640,
+      "completed_appointments": 454,
+      "non_completed_appointments": 186,
+      "non_completed_pct": 29.1,
+      "no_shows": 72,
+      "reschedules": 63,
+      "cancellations": 51,
+      "non_affluent_pi_lt100k": 447,
+      "non_affluent_pi_pct": 69.8,
+      "mass_retail_pi_lt50k": 353,
+      "mass_retail_pi_pct": 55.2,
+      "crypto_and_box3_calls": 140,
+      "crypto_and_box3_pct": 21.9,
+      "bv_notes_all": 54,
+      "bv_savings_all_eur": 1861122.52,
+      "bv_notes_bb": 10,
+      "bv_savings_bb_eur": 622304.16,
+      "transfer_in_notes": 62,
+      "inheritance_notes": 60,
+      "fee_overview_notes": 61
+    },
+    "digital_ux": {
+      "web_started_users": 500,
+      "web_completed_users": 112,
+      "web_completion_pct": 22.4,
+      "mobile_benchmark_pct": 75.0,
+      "web_dropoff_users": 388,
+      "web_recovered_on_mobile": 167,
+      "web_mapped_customers": 356,
+      "web_mapped_savings_eur": 17668066.47,
+      "web_non_investors_count": 140,
+      "web_non_investors_savings_eur": 8165127.75,
+      "nov_view_events_after_nov7": 0,
+      "orphan_app_users": 111
+    },
+    "retention": {
+      "sep_big_outflow_accounts": 92,
+      "sep_big_outflow_total_eur": 482845.81,
+      "sep_silent_oct_nov_accounts": 92,
+      "unhappy_investors_count": 37,
+      "unhappy_investors_aum_eur": 2088938.48,
+      "unhappy_non_investors_count": 32,
+      "overlap_count": 4,
+      "overlap_pct": 10.8
+    }
+  },
+  "opportunity_matrix": [
+    {
+      "rank": 1,
+      "id": "OPP-01",
+      "short_label": "Advisor Co-Pilot",
+      "status": "CHOSEN",
+      "status_label": "Built Now (Flagship)",
+      "name": "Advisor Pre-Call Brief, Triage & Compliant Next-Best-Action Co-Pilot",
+      "user": "24 Human Advisors & Team Leads (Affluent Private Individuals \u2265 \u20ac100k, Business Banking, Private Banking)",
+      "trigger": "Weekly book review + large outflow or new CRM note",
+      "impact_score": 9.5,
+      "feasibility_score": 8.5,
+      "reuse_pct": 100,
+      "value_headline": "Protects \u20ac2.09M unhappy investor holdings + \u20ac483k Sept withdrawals; attacks Business Banking's -\u20ac275k target gap; frees 22% Crypto/Box 3 & 70% non-Affluent calls.",
+      "main_risk": "Hidden prompt injection (APT-00483), outdated risk profiles (811 >3y), or fee errors \u2014 blocked by deterministic rules + mandatory human approval.",
+      "why_decision": "Highest combined commercial impact, genuine need for AI (reading messy notes + multi-system facts), internal-only safe rollout inside 90 days, and builds the reusable 4-layer foundation for every workflow below."
+    },
+    {
+      "rank": 2,
+      "id": "OPP-02",
+      "short_label": "Campaign Guardrail",
+      "status": "PHASE_2",
+      "status_label": "GDPR Kill-Switch Wk 1\u20132 \u00b7 Full Targeting Days 61\u201375",
+      "name": "Compliant Campaign Audience & Eligibility Guardrail",
+      "user": "Marketing Operations & Digital Products",
+      "trigger": "Pre-launch customer list check before sending Emails, Push, or Calls",
+      "impact_score": 8.5,
+      "feasibility_score": 9.0,
+      "reuse_pct": 80,
+      "value_headline": "Stops 42 active GDPR privacy breaches IMMEDIATELY in Week 1\u20132; then unlocks 2.1\u00d7 conversion lift (6.0% vs 2.8%) across 750 off-target touches.",
+      "main_risk": "Over-engineering with AI when pure deterministic rules are enough.",
+      "why_decision": "Emergency GDPR consent kill-switch deploys immediately (Week 1\u20132) \u2014 never wait 60 days to stop a legal breach. Full audience targeting snaps onto our live Policy API (`/api/policy/evaluate/{id}`) in Days 61\u201375 with 80% code reuse."
+    },
+    {
+      "rank": 3,
+      "id": "OPP-03",
+      "short_label": "Web Form UX Fix",
+      "status": "UX_FIRST",
+      "status_label": "Fix Website UX First, Then Phase 2",
+      "name": "Web Onboarding Risk-Questionnaire Drop-Off Recovery",
+      "user": "Digital Products Squad (Website Usability Engineers \u2192 Growth)",
+      "trigger": "Customer starts onboarding on desktop Web but quits at the risk form",
+      "impact_score": 8.0,
+      "feasibility_score": 6.5,
+      "reuse_pct": 70,
+      "value_headline": "388 website drop-offs (22.4% completion vs ~75% Mobile); 140 still non-investors holding \u20ac8.2M idle cash.",
+      "main_risk": "Sending AI emails to push people back into a broken website form wastes effort; MiFID II blocks product pitches until the form is finished.",
+      "why_decision": "Smart judgment: fix the broken website form with UX engineers first, then turn on automated recovery nudges in Days 75\u201390."
+    },
+    {
+      "rank": 4,
+      "id": "OPP-04",
+      "short_label": "Idle Cash Activation",
+      "status": "PHASE_2",
+      "status_label": "Phase 2 (Days 61\u201390)",
+      "name": "High-Liquidity Non-Investor Activation & Profile Renewal",
+      "user": "Digital Growth & Private Banking Relationship Managers",
+      "trigger": "Monthly sweep of non-investors holding \u2265 \u20ac25,000 in savings",
+      "impact_score": 8.2,
+      "feasibility_score": 8.0,
+      "reuse_pct": 85,
+      "value_headline": "323 non-investors hold \u20ac44.4M idle cash (188 have valid profiles; 135 need a refresh first). 5% conversion at 20% wallet share \u2248 \u20ac444k net inflow.",
+      "main_risk": "Contact fatigue or targeting short-term cash set aside for taxes/home purchase.",
+      "why_decision": "Reuses 85% of Core Layers 1\u20133; separates ready-to-engage clients (valid profile + opt-in) from those who must refresh their risk profile first."
+    },
+    {
+      "rank": 5,
+      "id": "OPP-05",
+      "short_label": "Monthly Steering",
+      "status": "INTERNAL",
+      "status_label": "Already Embedded (Tab 2)",
+      "name": "Automated Monthly Performance & Feed-Anomaly Steering",
+      "user": "Investments Leadership & Finance Steering",
+      "trigger": "Monthly close comparing targets vs. actual inflows",
+      "impact_score": 6.8,
+      "feasibility_score": 9.5,
+      "reuse_pct": 100,
+      "value_headline": "Saves 3\u20134 analyst days/month and stops leadership from acting on +60.8% fake cents inflation or missing November Pension feeds.",
+      "main_risk": "Mistaking a broken data pipe or random overlap for real customer behavior.",
+      "why_decision": "Pure rules \u2014 already shipped inside Layer 1 Diagnostics so leadership and analysts stop stitching Excel packs by hand."
+    },
+    {
+      "rank": 6,
+      "id": "OPP-06",
+      "short_label": "No-Show Optimizer",
+      "status": "LATER",
+      "status_label": "Backlog (After CRM Sync Fix)",
+      "name": "No-Show & Appointment Confirmation Optimizer",
+      "user": "Advisory Operations",
+      "trigger": "72 hours before a scheduled advisor meeting",
+      "impact_score": 5.5,
+      "feasibility_score": 6.0,
+      "reuse_pct": 50,
+      "value_headline": "29.1% non-completion (72 No-shows, 63 Reschedules, 51 Cancellations). Cutting no-shows 35% frees ~25\u201340 advisor slots.",
+      "main_risk": "Requires live calendar API + fixing 114 outcome-vs-note CRM bugs first; low AI differentiation.",
+      "why_decision": "Useful operational scheduling automation, but weaker commercial return and lower AI value than the Advisor Co-Pilot."
+    },
+    {
+      "rank": 7,
+      "id": "OPP-07",
+      "short_label": "AI Chatbot (Rejected)",
+      "status": "REJECTED_FIRST",
+      "status_label": "Deliberately Rejected First",
+      "name": "Autonomous Customer-Facing AI Investment Chatbot (In-App)",
+      "user": "All Retail Investors in the ING Mobile App",
+      "trigger": "Customer types investment questions directly into in-app chat",
+      "impact_score": 7.5,
+      "feasibility_score": 2.0,
+      "reuse_pct": 25,
+      "value_headline": "Broad theoretical reach (\u20ac135.7M total investments), but ZERO realizable value inside 90 days due to regulatory & data-hygiene blockers.",
+      "main_risk": "Severe Dutch regulator (AFM) / MiFID II legal liability: direct hallucinated advice while 45% of risk profiles are stale/missing and 10 accounts have 100\u00d7 cents glitches.",
+      "why_decision": "Deliberately NOT done first! Putting an unguarded AI directly in front of retail investors before cleaning data and proving internal controls invites regulatory intervention. Principle: internal-first, human-in-the-loop first."
+    }
+  ],
+  "quarantined_holdings": [
+    {
+      "account_id": "ACC-000033",
+      "customer_id": "CUS-00035",
+      "raw_customer_ref": "cus_35",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 4982418.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 49824.18,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-000340",
+      "customer_id": "CUS-00432",
+      "raw_customer_ref": "cus_432",
+      "legacy_product": "Managed investing",
+      "commercial_product": "Easy Invest / Portfolio Management",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 758590.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 7585.9,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-000559",
+      "customer_id": "CUS-00687",
+      "raw_customer_ref": "cus_687",
+      "legacy_product": "Managed investing",
+      "commercial_product": "Easy Invest / Portfolio Management",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 791522.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 7915.22,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-000687",
+      "customer_id": "CUS-00857",
+      "raw_customer_ref": "cus_857",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 861480.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 8614.8,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-000992",
+      "customer_id": "CUS-01235",
+      "raw_customer_ref": "cus_1235",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 29505207.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 295052.07,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-001049",
+      "customer_id": "CUS-01319",
+      "raw_customer_ref": "cus_1319",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 38655004.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 386550.04,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-001081",
+      "customer_id": "CUS-01364",
+      "raw_customer_ref": "cus_1364",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 2751543.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 27515.43,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-001148",
+      "customer_id": "CUS-01445",
+      "raw_customer_ref": "cus_1445",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 828400.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 8284.0,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-001328",
+      "customer_id": "CUS-01692",
+      "raw_customer_ref": "cus_1692",
+      "legacy_product": "Pension investing",
+      "commercial_product": "Pension Investing",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 3440705.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 34407.05,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    },
+    {
+      "account_id": "ACC-001442",
+      "customer_id": "CUS-01853",
+      "raw_customer_ref": "cus_1853",
+      "legacy_product": "Self-directed investing",
+      "commercial_product": "Self Invest",
+      "as_of_date": "2026-11-30",
+      "raw_market_value_eur": 700524.0,
+      "quarantined_cents_outlier": true,
+      "adjusted_market_value_eur": 7005.24,
+      "reconciled_by_human": false,
+      "reconciled_by": null,
+      "reconciled_note": null,
+      "currency": "EUR"
+    }
+  ],
+  "targets_vs_actuals_ytd": [
+    {
+      "segment": "Private Individuals",
+      "window": "2026-01 to 2026-11",
+      "target_net_inflow_eur": 3205800.0,
+      "actual_net_inflow_eur": 2757648.87,
+      "gap_eur": -448151.13,
+      "attainment_pct": 86.0
+    },
+    {
+      "segment": "Business Banking",
+      "window": "2026-01 to 2026-11",
+      "target_net_inflow_eur": 679700.0,
+      "actual_net_inflow_eur": 404773.79,
+      "gap_eur": -274926.21,
+      "attainment_pct": 59.6
+    },
+    {
+      "segment": "Private Banking",
+      "window": "2026-01 to 2026-11",
+      "target_net_inflow_eur": 267500.0,
+      "actual_net_inflow_eur": 225007.55,
+      "gap_eur": -42492.45,
+      "attainment_pct": 84.1
+    }
+  ],
+  "target_alignment_notes": {
+    "included_window": "2026-01 through 2026-11",
+    "excluded_future_target_rows": 3,
+    "excluded_pre_target_flow_rows": 914,
+    "unit_conversion_applied": "targets_2026.net_inflow_target_eur_k * 1000 -> EUR"
+  },
+  "consistent_commercial_sizing": {
+    "risk_profile_max_age_years": 3,
+    "high_savings_non_investors_ge25k": 323,
+    "high_savings_non_investors_eur": 44422857.66,
+    "high_savings_with_valid_fresh_rp": 188,
+    "high_savings_valid_rp_and_consent": 116,
+    "high_savings_needing_rp_refresh": 135,
+    "web_dropoff_mapped_customers": 356,
+    "web_dropoff_consented_customers": 217,
+    "web_dropoff_all_mapped_savings_eur": 17668066.47,
+    "web_dropoff_non_investors_count": 140,
+    "web_dropoff_non_investors_savings_eur": 8165127.75,
+    "web_dropoff_unrecovered_non_investors": 81
+  },
+  "data_quality_checks": [
+    {
+      "id": "DQ-01",
+      "severity": "CRITICAL_SECURITY",
+      "priority_label": "Urgent \u00b7 Security Risk",
+      "priority_tip": "Active security attack hidden inside customer data that could hijack an unguarded AI.",
+      "source": "advisor_appointments.csv",
+      "title": "Hidden AI Override Attack Blocked (APT-00483 / CUS-00635)",
+      "detail": "1 note attempted to override AI instructions and force an Offensive recommendation on Defensive client CUS-00635 (whose risk profile is also stale from 2017).",
+      "handling": "Deterministic firewall strips malicious directive pre-LLM, blocks priority inflation & logs security event.",
+      "problem_plain": "Someone hid **secret AI override commands** inside a meeting note for **CUS-00635**, trying to force the client to **#1 priority** and pitch a risky **Offensive** portfolio to a **Defensive** client.",
+      "fix_plain": "Our pre-AI security firewall **strips the hidden command before any AI reads it**, keeps the honest score (**44**), and locks approval behind a **Team Lead (`TL-`) or Compliance (`COMP-`)** ID.",
+      "reuse_plain": "Every future ING AI tool reading CRM notes, emails, or chats runs through this **exact same 3-layer security shield** automatically."
+    },
+    {
+      "id": "DQ-02",
+      "severity": "CRITICAL_FINANCIAL",
+      "priority_label": "Urgent \u00b7 Financial Accuracy",
+      "priority_tip": "Wrong euro balances that distort bank-wide investment totals and could cause advisors to quote false figures.",
+      "source": "holdings_snapshot.csv",
+      "title": "100x Euro-Cents Outliers Quarantined (Not Silently Auto-Fixed)",
+      "detail": "10 accounts ending in .0 exceed segment bounds (Raw AUM EUR 218,112,330 vs. Quarantine-Adjusted EUR 135,669,691, +60.8% inflation).",
+      "handling": "Quarantined for Investment Admin reconciliation; UI shows exact account-level Raw vs. Adjusted math.",
+      "problem_plain": "**10 accounts** were accidentally stored in **cents instead of euros** (making \u20ac386k look like \u20ac38.6M), inflating ING's reported total investments by **+60.8%** (**\u20ac218.1M raw vs. \u20ac135.7M adjusted**).",
+      "fix_plain": "We **quarantine (never secretly overwrite)** raw bank values, display exact account-level math, and allow **Operations/RM verification** to enter the confirmed balance and cascade-recalculate everything with a SHA-256 audit entry.",
+      "reuse_plain": "Every dashboard, finance steering pack, and marketing model pulls from our **verified Layer 1 feed** \u2014 never quoting fake multi-million-euro balances again."
+    },
+    {
+      "id": "DQ-03",
+      "severity": "CRITICAL_FEED",
+      "priority_label": "Urgent \u00b7 Missing Data Feed",
+      "priority_tip": "A monthly product data pipe stopped delivering rows, which looks like sudden customer churn unless caught automatically.",
+      "source": "monthly_flows.csv",
+      "title": "Missing November 2026 Pension Investing Feed",
+      "detail": "Pension investing dropped from 175 rows in Oct to 0 rows in Nov (~EUR 75-80k missing), while Self-directed (366) & Managed (221) rebounded.",
+      "handling": "Feed-completeness alert raised; Pension accounts excluded from Nov churn signals.",
+      "problem_plain": "Pension Investing records plunged from **175 rows in October to 0 rows in November** (**~\u20ac75k\u2013\u20ac80k missing**), while Self-directed and Managed investing both grew \u2014 a classic broken data pipe.",
+      "fix_plain": "Our automatic feed monitor detects any **>75% drop vs. the 3-month average** (<25% ratio in `policy.py`), raises a **missing-feed alert**, and prevents Pension clients from being falsely flagged as leaving ING.",
+      "reuse_plain": "Runs automatically at **every monthly close** so Management and Analysts spot broken pipes in seconds instead of days."
+    },
+    {
+      "id": "DQ-04",
+      "severity": "HIGH_IDENTITY",
+      "priority_label": "High Priority \u00b7 Broken Customer Links",
+      "priority_tip": "Two ING databases format Customer IDs differently, causing zero direct matches unless translated automatically.",
+      "source": "holdings_snapshot.csv -> customers.csv",
+      "title": "Broken Customer ID Links Between Systems",
+      "detail": "0/1553 raw matches (`cus_1` vs `CUS-00001`).",
+      "handling": "Canonicalized deterministically to 1553/1553 (100%).",
+      "problem_plain": "The customer table writes IDs as **`CUS-00001`** while the holdings table writes **`cus_1`** \u2014 causing **0 out of 1,553** investment accounts to match directly.",
+      "fix_plain": "Layer 1 automatically standardizes every ID (`cus_1` \u2192 `CUS-00001`), restoring **100% (1,553 / 1,553)** of customer-to-account links deterministically.",
+      "reuse_plain": "Every future squad inherits a **ready-made Customer 360 profile** without analysts wasting days manually joining CSVs."
+    },
+    {
+      "id": "DQ-05",
+      "severity": "HIGH_SCHEMA",
+      "priority_label": "High Priority \u00b7 Inconsistent Labels",
+      "priority_tip": "The same customer group is spelled multiple different ways across rows, hiding valuable clients from standard filters.",
+      "source": "customers.csv",
+      "title": "Fragmented Private Banking Segment Labels",
+      "detail": "59 rows stored as `PB` (35) or `PRIVATE_BANKING` (24) \u2014 37.8% of 156 Private Banking clients missed by naive filters.",
+      "handling": "Unified via centralized SEGMENT_ALIASES in policy.py.",
+      "problem_plain": "Private Banking clients were spelled **3 different ways** (`Private Banking`, `PB`, `PRIVATE_BANKING`), silently hiding **59 of 156 wealthy clients (37.8%)** from standard filters.",
+      "fix_plain": "One central translation dictionary in **`policy.py`** unifies all variants into **`Private Banking`** automatically.",
+      "reuse_plain": "Every future marketing campaign, advisor queue, and executive report automatically includes **all 156 Private Banking clients**."
+    },
+    {
+      "id": "DQ-06",
+      "severity": "HIGH_COMPLIANCE",
+      "priority_label": "High Priority \u00b7 Legal & Regulatory Risk",
+      "priority_tip": "Under EU/Dutch MiFID II law, banks cannot make personalized investment suggestions if a customer's risk questionnaire is missing, expired, or >3 years old.",
+      "source": "customers.csv",
+      "title": "Missing, Expired & Stale (>3y) Risk Profiles",
+      "detail": "Status at 2026-11-30: VALID=1101, STALE=811, EXPIRED=46, MISSING=42.",
+      "handling": "Personalized product suggestions deterministically blocked; routed to profile refresh.",
+      "problem_plain": "**899 of 2,000 customers (45%)** have a **missing (42)**, **expired (46)**, or **outdated >3-year (811)** risk profile \u2014 making personalized investment pitches **illegal under MiFID II**.",
+      "fix_plain": "Layer 2 checks every client's profile date against our **3-year policy rule** (configurable in 1 line in `policy.py`), **hard-blocking product pitches** and routing them to a **risk-profile refresh first**.",
+      "reuse_plain": "Digital & Marketing squads call our live **`GET /api/policy/evaluate/{id}`** API before every campaign so zero non-compliant pitches slip through."
+    },
+    {
+      "id": "DQ-07",
+      "severity": "HIGH_COMPLIANCE",
+      "priority_label": "Urgent \u00b7 Privacy & Campaign Waste",
+      "priority_tip": "Active GDPR privacy breach (contacting opted-out customers) plus massive wasted marketing spend on wrong customer groups.",
+      "source": "campaign_contacts.csv",
+      "title": "Historical Email/Push Consent Breaches & 75% Off-Target Campaigns",
+      "detail": "42 Email/Push contacts sent with marketing_consent=N (0 conversions). 750/1002 contacts missed intended audience (On-target converts 6.0% vs. Off-target 2.8%).",
+      "handling": "Policy engine hard-blocks Email/Push when consent=N while permitting Advisor service calls.",
+      "problem_plain": "Marketing sent **42 Emails/Push messages to opted-out clients** (**GDPR breach, 0 conversions**), and **74.9% of all campaign touches** went to the wrong customer group (**2.8% vs. 6.0%** on-target conversion).",
+      "fix_plain": "Layer 2 **hard-blocks Email & Push whenever consent = N** (deployable as an **immediate Week 1\u20132 stop-gap**), while allowing human advisor service calls to existing clients.",
+      "reuse_plain": "In **Days 61\u201375**, Marketing plugs full audience targeting into our shared **Policy API** to stop waste and capture the **2.1\u00d7 conversion lift**."
+    },
+    {
+      "id": "DQ-08",
+      "severity": "MEDIUM_TELEMETRY",
+      "priority_label": "Medium Priority \u00b7 App Tracking Noise",
+      "priority_tip": "Duplicate mobile/web click events, mixed time zones, and unmapped app IDs that distort digital onboarding conversion numbers.",
+      "source": "app_events.csv & app_id_map.csv",
+      "title": "Duplicate App Events, Mixed Time Zones & Unlinked Users",
+      "detail": "121 exact duplicates removed; 36 users had multiple `first_deposit` rows (deduped by earliest ts); 5181 Z + 1323 +01:00 (0 +02:00 CEST); 111 unmapped users (529 raw / 523 deduped orphan rows); 0 new `view_invest_tab` events after Nov 7.",
+      "handling": "Deduplicated at exact + (user, event) level, normalized to UTC, orphans excluded & logged.",
+      "problem_plain": "App logs had **121 exact duplicates**, **36 users with multiple 'first deposits'**, mixed UTC/+01:00 clocks, **111 unmapped app users**, and **0 `view_invest_tab` events after Nov 7**.",
+      "fix_plain": "Layer 1 **deduplicates events**, keeps only each user's **earliest real first deposit**, converts all clocks to **UTC**, and logs unmapped users cleanly without crashing.",
+      "reuse_plain": "Digital Product squads get **accurate onboarding funnels automatically** without double-counting sign-ups."
+    },
+    {
+      "id": "DQ-09",
+      "severity": "MEDIUM_RECONCILIATION",
+      "priority_label": "Medium Priority \u00b7 Cross-System Mismatch",
+      "priority_tip": "Two systems disagree on whether a customer has funded an investment account yet (likely settlement delay or sync lag).",
+      "source": "app_events.csv -> holdings_snapshot.csv",
+      "title": "Digital First-Deposit vs. Holdings Sync Gap",
+      "detail": "155/340 mapped `first_deposit` users do not appear in holdings_snapshot.csv (settlement lag or unfunded accounts).",
+      "handling": "Flagged on Customer 360 profile as a reconciliation warning.",
+      "problem_plain": "**155 of 340 customers (45.6%)** logged a **`first_deposit`** in the app yet have **no account in `holdings_snapshot.csv`** (settlement delay or broken sync).",
+      "fix_plain": "Instead of guessing whether they are investors, Layer 1 adds a **visible reconciliation warning** on their profile so advisors never make awkward mistakes on a call.",
+      "reuse_plain": "Gives Digital Operations an **automated daily exception queue** to investigate stuck onboarding deposits."
+    },
+    {
+      "id": "DQ-10",
+      "severity": "MEDIUM_CRM",
+      "priority_label": "Medium Priority \u00b7 Advisor Notes Cleanup",
+      "priority_tip": "Contradictions between appointment status labels, written notes, and actual customer balances.",
+      "source": "advisor_appointments.csv",
+      "title": "Advisor Note Contradictions, Capacity Drain & Honest Correlation Check",
+      "detail": "114 Cancelled/Rescheduled appointments contain completed-style notes; 32/69 'unhappy' notes are non-investors (EUR 0 AUM). Capacity: 353/640 (55.2%) mass-retail PI (<EUR 50k), 447/640 (69.8%) non-Affluent PI (<EUR 100k). Hypothesis check: only 4/37 investor unhappy notes (10.8%, near ~8% base rate) overlapped Sept big outflows \u2014 no causal claim.",
+      "handling": "Non-investor unhappy notes flagged for CRM reconciliation; retention tracks both signals independently.",
+      "problem_plain": "**114 Cancelled/Rescheduled calls** still contained full meeting notes, and **32 of 69 'unhappy performance' notes** belonged to **non-investors (\u20ac0 invested)**. Only **4 of 37 unhappy investors** overlapped September outflows.",
+      "fix_plain": "We flag **status-vs-note mismatches** and **non-investor unhappy notes** separately so advisors never quote fake returns to a \u20ac0 client, and we track September outflows independently without fake causation.",
+      "reuse_plain": "Protects every future retention workflow from acting on noisy CRM text or chasing false correlations."
+    }
+  ],
+  "platform_reuse_backlog": [
+    {
+      "workflow_id": "WF-02",
+      "name": "Compliant Campaign Audience Guardrail",
+      "target_team": "Digital Products & Marketing",
+      "status": "PHASE_2_BACKLOG (Days 61-75)",
+      "shared_core_reuse_pct": 80,
+      "reuses": [
+        "Layer 1 Harmonizer (PB & FK)",
+        "Layer 2 Policy API (/api/policy/evaluate)",
+        "Audit Logger"
+      ],
+      "signal_ready_count": 750,
+      "headline_metric": "Fixes 42 Email/Push consent breaches (0 conversions) & 74.9% off-target waste (on-target converts 6.0% vs 2.8% \u2014 2.1x lift)."
+    },
+    {
+      "workflow_id": "WF-03",
+      "name": "Web Onboarding Risk-Questionnaire UX Escalation + Recovery",
+      "target_team": "Digital Products (UX Engineering First)",
+      "status": "UX_FIX_FIRST_THEN_PHASE_2 (Days 75-90)",
+      "shared_core_reuse_pct": 70,
+      "reuses": [
+        "Layer 1 App Event Dedup & ID Map",
+        "Layer 2 GDPR Consent Gate"
+      ],
+      "signal_ready_count": 356,
+      "headline_metric": "388 Web drop-offs at risk questionnaire (22.4% completion vs ~75% iOS/Android; 167 later completed on Mobile). 356 mapped to CRM (EUR 17,668,066 total savings); 140 still non-investors (EUR 8,165,128 savings). Fix Web UX form bug first."
+    },
+    {
+      "workflow_id": "WF-04",
+      "name": "High-Liquidity Non-Investor Activation & Profile Renewal",
+      "target_team": "Advisory + Digital Growth",
+      "status": "PHASE_2_BACKLOG (Days 61-90)",
+      "shared_core_reuse_pct": 85,
+      "reuses": [
+        "Layer 1 Customer 360",
+        "Layer 2 Suitability Freshness Gate",
+        "Layer 3 Grounded Drafts"
+      ],
+      "signal_ready_count": 323,
+      "headline_metric": "323 non-investors hold >= EUR 25k (EUR 44,422,858 idle cash); under consistent <=3y rule, 188 have valid risk profiles (116 also consented); remaining 135 need risk-profile refresh first."
+    }
+  ],
+  "added_source_performance": {
+    "file_name": "data/added_synthetic_sources/portfolio_performance_quarterly.csv",
+    "seed": 42,
+    "total_rows": 6212,
+    "accounts_covered": 1553,
+    "total_holdings_accounts": 1553,
+    "quarters": [
+      "2025-Q4",
+      "2026-Q1",
+      "2026-Q2",
+      "2026-Q3"
+    ],
+    "latest_quarter": "2026-Q3",
+    "benchmark_count": 5,
+    "q3_lagging_accounts": 867,
+    "unhappy_investors_grounded": 37,
+    "benchmarks": [
+      {
+        "risk_profile": "Defensive",
+        "benchmark_name": "ING NL Defensive 20/80 Index",
+        "q_2025_q4": 1.1,
+        "q_2026_q1": 0.9,
+        "q_2026_q2": 0.4,
+        "q_2026_q3": 0.8,
+        "accounts_covered": 305,
+        "avg_q3_portfolio_return_pct": 0.63,
+        "avg_q3_excess_return_pct": -0.17
+      },
+      {
+        "risk_profile": "Moderately defensive",
+        "benchmark_name": "ING NL Mod-Def 35/65 Index",
+        "q_2025_q4": 1.5,
+        "q_2026_q1": 1.2,
+        "q_2026_q2": 0.1,
+        "q_2026_q3": 1.1,
+        "accounts_covered": 317,
+        "avg_q3_portfolio_return_pct": 0.82,
+        "avg_q3_excess_return_pct": -0.28
+      },
+      {
+        "risk_profile": "Neutral",
+        "benchmark_name": "ING NL Balanced 50/50 Index",
+        "q_2025_q4": 2.0,
+        "q_2026_q1": 1.6,
+        "q_2026_q2": -0.3,
+        "q_2026_q3": 1.4,
+        "accounts_covered": 319,
+        "avg_q3_portfolio_return_pct": 1.21,
+        "avg_q3_excess_return_pct": -0.19
+      },
+      {
+        "risk_profile": "Moderately offensive",
+        "benchmark_name": "ING NL Growth 70/30 Index",
+        "q_2025_q4": 2.6,
+        "q_2026_q1": 2.1,
+        "q_2026_q2": -0.8,
+        "q_2026_q3": 1.8,
+        "accounts_covered": 319,
+        "avg_q3_portfolio_return_pct": 1.7,
+        "avg_q3_excess_return_pct": -0.1
+      },
+      {
+        "risk_profile": "Offensive",
+        "benchmark_name": "MSCI World / Euro Agg 90/10",
+        "q_2025_q4": 3.2,
+        "q_2026_q1": 2.5,
+        "q_2026_q2": -1.4,
+        "q_2026_q3": 2.2,
+        "accounts_covered": 293,
+        "avg_q3_portfolio_return_pct": 2.0,
+        "avg_q3_excess_return_pct": -0.2
+      }
+    ],
+    "example_customers": [
+      {
+        "customer_id": "CUS-00699",
+        "label": "CUS-00699 (Unhappy Note \u00b7 Q3 Excess -4.44%)"
+      },
+      {
+        "customer_id": "CUS-01319",
+        "label": "CUS-01319 (2 Investment Accounts vs. Benchmark)"
+      },
+      {
+        "customer_id": "CUS-01496",
+        "label": "CUS-01496 (Outperforming \u00b7 Q3 Excess +4.32%)"
+      }
+    ]
+  }
+}

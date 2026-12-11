@@ -1,0 +1,10 @@
+[project]
+name = "ing-growth-intelligence-workbench"
+version = "1.0.0"
+description = "Governed AI Advisor Growth & Retention Workbench for ING Investments NL (Head of AI & Growth Intelligence Case Study)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

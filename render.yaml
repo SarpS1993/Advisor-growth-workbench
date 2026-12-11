@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ing-advisor-growth-workbench
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ING_LLM_MODE
+        value: offline

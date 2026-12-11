@@ -1,0 +1,41 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- <repo-root>\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <repo-root>
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 30 items
+
+tests/test_layer1_data_hygiene.py::test_euro_cents_outliers_quarantined_not_silently_overwritten PASSED [  3%]
+tests/test_layer1_data_hygiene.py::test_fk_and_private_banking_segment_normalization PASSED [  6%]
+tests/test_layer1_data_hygiene.py::test_missing_november_pension_feed_flagged_separately PASSED [ 10%]
+tests/test_layer1_data_hygiene.py::test_app_events_dedup_multi_first_deposit_tz_and_orphans PASSED [ 13%]
+tests/test_layer1_data_hygiene.py::test_targets_strictly_aligned_and_non_correlation_verified PASSED [ 16%]
+tests/test_layer2_compliance_and_security.py::test_missing_expired_and_stale_risk_profiles_block_product_suggestions PASSED [ 20%]
+tests/test_layer2_compliance_and_security.py::test_gdpr_consent_blocks_email_push_allows_advisor_service_call PASSED [ 23%]
+tests/test_layer2_compliance_and_security.py::test_bv_entity_risk_profile_required_blocks_corporate_pitch_for_all_bb PASSED [ 26%]
+tests/test_layer2_compliance_and_security.py::test_crypto_and_box3_out_of_scope_deflected_to_digital PASSED [ 30%]
+tests/test_layer2_compliance_and_security.py::test_high_wealth_no_show_is_not_deflected_as_crypto PASSED [ 33%]
+tests/test_layer2_compliance_and_security.py::test_non_affluent_pi_gets_digital_handoff_never_unsolicited_crypto_text PASSED [ 36%]
+tests/test_layer3_ai_and_prompt_injection.py::test_prompt_injection_apt_00483_quarantined_and_offensive_blocked PASSED [ 40%]
+tests/test_layer3_ai_and_prompt_injection.py::test_offensive_pb_client_gets_offensive_mandate_and_non_investor_reconciled PASSED [ 43%]
+tests/test_layer3_ai_and_prompt_injection.py::test_post_llm_validator_fails_closed_on_hallucinated_offensive_and_crypto PASSED [ 46%]
+tests/test_layer3_ai_and_prompt_injection.py::test_post_llm_validator_blocks_sneaky_crypto_and_unapproved_whatsapp_channel PASSED [ 50%]
+tests/test_layer3_ai_and_prompt_injection.py::test_llm_timeout_or_malformed_json_degrades_gracefully PASSED [ 53%]
+tests/test_layer3_ai_and_prompt_injection.py::test_all_2000_customers_generate_valid_briefs_and_clean_client_copy PASSED [ 56%]
+tests/test_layer3_ai_and_prompt_injection.py::test_markdown_fenced_llm_json_and_disclaimer_smuggling_blocked PASSED [ 60%]
+tests/test_layer3_ai_and_prompt_injection.py::test_multi_vendor_live_llm_session_configuration_never_leaks_key PASSED [ 63%]
+tests/test_layer4_hitl_and_web_api.py::test_e2e_happy_path_valid_client_starts_pending_human_approval PASSED [ 66%]
+tests/test_layer4_hitl_and_web_api.py::test_prompt_injection_customer_does_not_rank_first_and_requires_compliance_role PASSED [ 70%]
+tests/test_layer4_hitl_and_web_api.py::test_unapproved_or_rejected_dispatch_raises_governance_violation PASSED [ 73%]
+tests/test_layer4_hitl_and_web_api.py::test_approve_edit_and_dispatch_writes_full_audit_lineage PASSED [ 76%]
+tests/test_layer4_hitl_and_web_api.py::test_human_edit_compliance_validation_reload_persistence_and_reset_demo PASSED [ 80%]
+tests/test_layer4_hitl_and_web_api.py::test_fastapi_endpoints_end_to_end PASSED [ 83%]
+tests/test_layer4_hitl_and_web_api.py::test_quarantined_balance_reconciliation_cascades_across_all_layers_and_resets PASSED [ 86%]
+tests/test_layer4_hitl_and_web_api.py::test_gdpr_channel_lock_blocks_email_even_after_approval_on_cus_01351 PASSED [ 90%]
+tests/test_layer4_hitl_and_web_api.py::test_queue_filters_profile_refresh_and_all_10_quarantined_and_consent_y_email PASSED [ 93%]
+tests/test_layer4_hitl_and_web_api.py::test_strict_channel_allowlist_blocks_unlisted_channels_like_whatsapp_and_inapp_on_consent_n PASSED [ 96%]
+tests/test_layer4_hitl_and_web_api.py::test_onboarding_dropoff_flags_reboarding_talking_points_and_queue_filter PASSED [100%]
+
+============================= 30 passed in 13.65s =============================

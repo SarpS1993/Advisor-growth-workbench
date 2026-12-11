@@ -1,0 +1,2001 @@
+customer_id,segment,age_band,region,customer_since,risk_profile,risk_profile_date,marketing_consent,primary_channel,savings_balance_eur
+CUS-00001,Private Individuals,55-64,Zeeland,2020-03-06,Neutral,2023-11-22,N,Web,2351.99
+CUS-00002,Business Banking,55-64,Noord-Brabant,2018-04-21,Moderately defensive,2020-01-28,Y,App,124555.15
+CUS-00003,Private Individuals,65+,Gelderland,2026-09-03,Moderately offensive,2026-10-25,Y,App,88821.89
+CUS-00004,Private Individuals,65+,Zuid-Holland,2026-09-01,Moderately offensive,2026-09-28,Y,Web,4922.34
+CUS-00005,Private Individuals,35-44,Drenthe,2025-04-07,Defensive,2025-10-17,N,App,21431.34
+CUS-00006,Private Individuals,35-44,Limburg,2020-06-08,Moderately defensive,2021-11-22,N,Web,12009.43
+CUS-00007,Business Banking,25-34,Gelderland,2016-06-11,Offensive,2020-10-04,N,Web,60671.67
+CUS-00008,Private Individuals,55-64,Groningen,2026-09-07,Defensive,2026-09-23,Y,App,23329.36
+CUS-00009,Private Individuals,55-64,Groningen,2025-09-29,Offensive,2026-10-25,Y,Branch/phone,10550.34
+CUS-00010,Business Banking,45-54,Utrecht,2019-09-03,Neutral,2022-05-10,Y,App,301705.02
+CUS-00011,Private Individuals,25-34,Noord-Brabant,2022-08-10,Defensive,2023-01-21,Y,App,6546.73
+CUS-00012,Private Individuals,25-34,Limburg,2022-05-20,Moderately offensive,2026-10-21,Y,App,17217.24
+CUS-00013,Private Individuals,45-54,Flevoland,2023-05-05,Moderately defensive,2025-03-20,N,App,3394.13
+CUS-00014,Private Individuals,45-54,Noord-Holland,2023-01-05,Moderately offensive,2026-02-10,Y,App,17443.41
+CUS-00015,Private Individuals,25-34,Utrecht,2025-07-13,Defensive,2026-07-29,Y,App,3494.98
+CUS-00016,Private Individuals,55-64,Zuid-Holland,2023-10-06,Offensive,2026-05-03,Y,Branch/phone,10665.63
+CUS-00017,Private Individuals,65+,Drenthe,2025-03-07,Defensive,2026-10-08,Y,App,1745.7
+CUS-00018,Private Individuals,55-64,Flevoland,2022-08-17,Offensive,2026-08-21,Y,Web,89068.56
+CUS-00019,Private Individuals,25-34,Zeeland,2024-03-28,Defensive,2026-09-28,Y,App,4696.33
+CUS-00020,Private Banking,65+,Limburg,2025-07-23,Offensive,2025-07-24,N,App,43576.75
+CUS-00021,Private Individuals,55-64,Limburg,2026-05-01,Moderately defensive,2026-07-19,N,App,10392.54
+CUS-00022,PB,35-44,Gelderland,2016-06-05,Moderately offensive,2021-10-18,Y,App,68147.52
+CUS-00023,Private Individuals,45-54,Friesland,2022-09-09,Neutral,2024-07-15,N,Web,12473.47
+CUS-00024,Private Individuals,55-64,Overijssel,2016-06-14,Neutral,2024-12-17,Y,Advisor,13417.44
+CUS-00025,Business Banking,55-64,Gelderland,2021-11-16,Offensive,2025-06-28,Y,App,85849.67
+CUS-00026,Private Individuals,35-44,Drenthe,2021-03-13,Offensive,2024-07-23,N,App,11720.02
+CUS-00027,Private Individuals,35-44,Gelderland,2021-07-11,Moderately offensive,2021-11-20,Y,App,6945.13
+CUS-00028,Private Individuals,25-34,Zeeland,2019-11-05,Moderately offensive,2025-06-09,Y,Web,9735.71
+CUS-00029,Private Individuals,35-44,Noord-Holland,2017-08-27,Neutral,2026-11-06,N,Web,232803.58
+CUS-00030,Business Banking,35-44,Zeeland,2017-11-22,Defensive,2026-09-12,N,App,27965.28
+CUS-00031,Private Individuals,45-54,Zuid-Holland,2023-09-02,Moderately offensive,2023-11-08,Y,App,3736.92
+CUS-00032,PRIVATE_BANKING,45-54,Gelderland,2019-01-16,Offensive,2019-02-17,Y,App,104134.05
+CUS-00033,Private Individuals,65+,Gelderland,2018-11-13,Moderately defensive,2025-02-05,N,App,6166.14
+CUS-00034,Private Individuals,55-64,Flevoland,2024-05-22,Moderately defensive,2024-07-08,N,App,13532.97
+CUS-00035,Private Individuals,35-44,Gelderland,2020-06-21,Defensive,2024-11-25,N,App,6788.42
+CUS-00036,Private Individuals,45-54,Groningen,2018-07-09,Neutral,2022-12-21,Y,Web,24453.0
+CUS-00037,Private Individuals,55-64,Friesland,2015-04-10,Neutral,2018-05-19,N,Web,5090.49
+CUS-00038,Private Individuals,25-34,Utrecht,2020-04-17,Defensive,2021-09-15,N,App,16349.28
+CUS-00039,Private Individuals,45-54,Noord-Holland,2016-08-05,Moderately offensive,2020-01-13,N,App,5765.07
+CUS-00040,Business Banking,35-44,Zuid-Holland,2023-04-22,Neutral,2026-07-07,Y,App,7785.07
+CUS-00041,Private Individuals,35-44,Overijssel,2017-11-17,Offensive,2023-06-06,Y,App,28021.52
+CUS-00042,Private Individuals,25-34,Friesland,2020-12-23,Moderately offensive,2022-02-11,Y,App,5249.45
+CUS-00043,Business Banking,18-24,Utrecht,2022-02-03,Defensive,2022-08-31,Y,Web,80514.9
+CUS-00044,Private Individuals,65+,Zuid-Holland,2021-11-18,Offensive,2025-03-27,Y,App,17134.06
+CUS-00045,Private Individuals,25-34,Overijssel,2015-05-26,Moderately offensive,2025-06-03,Y,App,17616.68
+CUS-00046,Private Individuals,45-54,Utrecht,2021-05-07,Moderately defensive,2023-01-24,N,Advisor,3868.05
+CUS-00047,Private Individuals,65+,Noord-Holland,2018-05-06,Neutral,2026-01-10,Y,App,5984.64
+CUS-00048,Private Individuals,45-54,Overijssel,2019-09-16,Moderately offensive,2025-10-24,Y,Web,13529.48
+CUS-00049,Private Individuals,65+,Limburg,2025-12-05,Moderately defensive,2026-08-02,N,App,28561.02
+CUS-00050,Private Individuals,25-34,Zeeland,2016-12-11,Offensive,2018-12-19,Y,App,17535.69
+CUS-00051,Private Individuals,35-44,Zeeland,2024-09-27,Moderately offensive,2026-09-30,N,App,13537.34
+CUS-00052,Private Individuals,45-54,Limburg,2026-03-05,Neutral,2026-11-25,Y,App,2264.23
+CUS-00053,Private Individuals,25-34,Drenthe,2021-05-17,Moderately defensive,2022-12-26,Y,Web,14833.32
+CUS-00054,Private Individuals,65+,Gelderland,2021-05-02,Offensive,2021-12-12,N,Web,28164.97
+CUS-00055,Private Individuals,35-44,Flevoland,2019-03-21,Moderately offensive,2024-04-09,Y,App,6604.58
+CUS-00056,Private Individuals,55-64,Zeeland,2016-07-30,Offensive,2018-05-26,N,App,9277.42
+CUS-00057,Business Banking,55-64,Zeeland,2024-05-12,Neutral,2025-12-11,N,App,221536.09
+CUS-00058,Private Individuals,25-34,Utrecht,2024-01-03,Defensive,2026-03-24,Y,App,6699.9
+CUS-00059,Private Individuals,45-54,Limburg,2016-09-23,Moderately offensive,2024-05-07,N,Web,10497.2
+CUS-00060,Private Individuals,18-24,Friesland,2016-02-27,Offensive,2023-09-11,Y,App,18602.36
+CUS-00061,Private Individuals,65+,Flevoland,2021-03-04,Moderately defensive,2022-05-31,N,Advisor,8186.84
+CUS-00062,Private Individuals,65+,Friesland,2016-01-11,Moderately offensive,2023-04-29,Y,App,8099.15
+CUS-00063,Business Banking,55-64,Groningen,2014-11-11,Moderately defensive,2025-07-07,Y,App,79031.76
+CUS-00064,Private Individuals,25-34,Zeeland,2025-01-26,Neutral,2025-08-08,Y,App,3894.11
+CUS-00065,Business Banking,25-34,Utrecht,2022-11-01,Moderately offensive,2022-12-20,N,App,25843.74
+CUS-00066,Business Banking,35-44,Overijssel,2023-09-03,Defensive,2024-05-19,N,App,79882.79
+CUS-00067,Private Individuals,35-44,Zeeland,2021-01-02,Moderately defensive,2024-02-21,Y,App,1866.42
+CUS-00068,Private Individuals,45-54,Friesland,2020-08-10,Defensive,2022-07-23,N,App,55433.75
+CUS-00069,Private Individuals,18-24,Drenthe,2018-07-12,Moderately offensive,2022-04-19,Y,Web,5439.34
+CUS-00070,Private Individuals,45-54,Flevoland,2019-08-30,Moderately defensive,2021-08-15,Y,App,103000.39
+CUS-00071,Private Individuals,55-64,Utrecht,2023-08-03,Neutral,2026-07-04,Y,Advisor,3149.34
+CUS-00072,Private Individuals,35-44,Gelderland,2020-02-13,Neutral,2022-10-10,Y,App,13722.25
+CUS-00073,Private Individuals,35-44,Flevoland,2018-03-22,Moderately defensive,2026-02-26,Y,App,26184.83
+CUS-00074,Private Individuals,35-44,Drenthe,2022-11-01,Moderately offensive,2023-07-26,N,App,20059.5
+CUS-00075,Private Individuals,65+,Utrecht,2016-09-20,Defensive,2017-10-18,Y,Web,2201.46
+CUS-00076,Business Banking,55-64,Utrecht,2014-11-29,Neutral,2015-08-26,N,App,15589.48
+CUS-00077,Private Individuals,55-64,Zeeland,2018-10-14,Offensive,2020-10-25,Y,Advisor,235272.16
+CUS-00078,Private Individuals,35-44,Zeeland,2014-10-04,Moderately defensive,2026-02-21,Y,Web,14619.13
+CUS-00079,Private Individuals,45-54,Drenthe,2018-09-06,Moderately offensive,2022-05-10,N,App,4385.19
+CUS-00080,Business Banking,45-54,Noord-Holland,2019-12-28,Moderately offensive,2021-04-17,Y,App,16803.42
+CUS-00081,Private Individuals,25-34,Overijssel,2016-03-20,Moderately offensive,2024-12-10,Y,App,4263.77
+CUS-00082,Business Banking,25-34,Zeeland,2026-06-02,Offensive,2026-07-11,Y,Advisor,47858.24
+CUS-00083,Private Individuals,55-64,Noord-Holland,2014-06-30,Neutral,2018-10-14,N,App,7580.16
+CUS-00084,Private Individuals,25-34,Friesland,2017-02-20,Moderately offensive,2026-09-17,N,App,1958.65
+CUS-00085,Private Individuals,25-34,Gelderland,2022-07-14,Moderately defensive,2023-01-30,Y,Web,2958.3
+CUS-00086,Private Individuals,55-64,Noord-Holland,2021-06-20,Defensive,2022-03-21,Y,Advisor,11169.68
+CUS-00087,Private Individuals,55-64,Utrecht,2014-11-10,Moderately offensive,2016-08-02,Y,App,1067.15
+CUS-00088,Business Banking,55-64,Gelderland,2014-05-20,Moderately defensive,2025-10-26,Y,App,31151.53
+CUS-00089,Private Individuals,65+,Noord-Holland,2022-01-28,Moderately offensive,2025-06-29,Y,Advisor,2597.38
+CUS-00090,Private Individuals,45-54,Limburg,2016-07-01,Moderately defensive,2020-07-13,N,Web,213596.39
+CUS-00091,Private Individuals,65+,Overijssel,2015-02-08,Neutral,2025-08-23,N,Web,27597.75
+CUS-00092,Private Banking,65+,Drenthe,2025-01-19,Moderately defensive,2025-12-15,N,Advisor,122863.54
+CUS-00093,Private Individuals,55-64,Zeeland,2026-01-29,Moderately offensive,2026-11-26,Y,Branch/phone,28581.33
+CUS-00094,Private Individuals,45-54,Zuid-Holland,2025-12-02,Offensive,2026-09-25,Y,Branch/phone,91807.06
+CUS-00095,Private Individuals,55-64,Gelderland,2018-12-10,Defensive,2025-07-24,Y,Advisor,2818.95
+CUS-00096,Private Individuals,35-44,Flevoland,2023-07-06,Defensive,2026-06-21,Y,App,35368.81
+CUS-00097,Business Banking,55-64,Noord-Holland,2016-10-06,Moderately offensive,2025-11-16,Y,App,108920.64
+CUS-00098,Private Individuals,35-44,Groningen,2019-02-11,Defensive,2020-06-19,N,Advisor,3560.2
+CUS-00099,Private Individuals,45-54,Groningen,2018-04-27,Moderately defensive,2020-03-03,N,App,2771.32
+CUS-00100,Private Individuals,65+,Groningen,2022-12-30,Moderately offensive,2024-09-16,Y,Web,3740.33
+CUS-00101,Private Banking,55-64,Flevoland,2018-09-09,Defensive,2020-08-23,Y,App,38098.18
+CUS-00102,Private Individuals,55-64,Friesland,2021-12-10,Neutral,2024-06-28,Y,App,6028.93
+CUS-00103,Private Individuals,65+,Drenthe,2026-09-03,Neutral,2026-09-03,Y,App,11696.84
+CUS-00104,Private Individuals,55-64,Zeeland,2016-11-01,Defensive,2024-03-01,N,Web,12601.32
+CUS-00105,Private Individuals,45-54,Drenthe,2022-05-30,Moderately defensive,2026-07-26,Y,Web,7929.41
+CUS-00106,Private Individuals,45-54,Friesland,2022-09-20,Moderately offensive,2025-12-22,Y,Branch/phone,16018.09
+CUS-00107,Private Individuals,18-24,Zeeland,2023-06-01,Offensive,2024-01-13,Y,App,5066.55
+CUS-00108,Private Individuals,25-34,Limburg,2024-01-04,Moderately offensive,2026-11-09,Y,Web,1972.59
+CUS-00109,Private Individuals,35-44,Utrecht,2022-12-10,Moderately offensive,2023-12-23,Y,App,4151.0
+CUS-00110,Private Individuals,25-34,Drenthe,2017-12-09,EXPIRED,,N,App,13441.6
+CUS-00111,Private Individuals,45-54,Flevoland,2020-12-16,Neutral,2025-06-18,Y,Branch/phone,43562.51
+CUS-00112,Private Individuals,65+,Gelderland,2019-02-01,Offensive,2026-05-05,N,App,5132.0
+CUS-00113,Private Banking,55-64,Utrecht,2024-01-29,Moderately offensive,2026-08-25,Y,App,886993.85
+CUS-00114,Private Individuals,45-54,Drenthe,2021-11-13,Offensive,2023-08-03,Y,App,4465.77
+CUS-00115,Business Banking,35-44,Zeeland,2025-03-09,Moderately offensive,2025-11-10,Y,Web,141195.81
+CUS-00116,Private Individuals,25-34,Noord-Brabant,2020-12-01,Neutral,2026-11-10,Y,App,2151.47
+CUS-00117,Private Individuals,45-54,Noord-Holland,2017-03-29,Moderately defensive,2021-03-31,N,Web,5298.35
+CUS-00118,Private Individuals,35-44,Limburg,2016-11-16,Moderately defensive,2016-12-10,N,App,8853.54
+CUS-00119,Private Individuals,65+,Noord-Holland,2014-12-11,Moderately offensive,2015-02-24,Y,App,4220.29
+CUS-00120,Private Individuals,65+,Utrecht,2014-07-03,Moderately defensive,2025-06-19,Y,App,14559.89
+CUS-00121,Private Individuals,45-54,Zeeland,2016-03-11,Moderately defensive,2022-12-05,N,Web,30003.57
+CUS-00122,Private Individuals,18-24,Drenthe,2014-08-06,Defensive,2025-07-18,Y,Web,14861.99
+CUS-00123,Business Banking,65+,Zeeland,2015-03-28,Defensive,2015-09-08,Y,Advisor,63384.09
+CUS-00124,Private Individuals,25-34,Limburg,2014-09-02,Moderately offensive,2023-06-27,N,App,11548.73
+CUS-00125,Private Individuals,18-24,Noord-Brabant,2015-09-12,Defensive,2022-02-19,Y,App,916.46
+CUS-00126,Private Individuals,45-54,Noord-Brabant,2016-02-01,Defensive,2018-06-23,Y,App,3060.1
+CUS-00127,Private Individuals,25-34,Drenthe,2018-07-03,Moderately offensive,2019-10-14,N,App,37308.73
+CUS-00128,Private Individuals,25-34,Groningen,2015-06-21,EXPIRED,,N,App,11296.38
+CUS-00129,Private Individuals,25-34,Zeeland,2016-08-29,Neutral,2023-01-06,Y,Advisor,4552.24
+CUS-00130,Private Individuals,45-54,Friesland,2020-11-07,Defensive,2021-03-27,Y,Web,4968.35
+CUS-00131,Business Banking,65+,Utrecht,2019-07-05,Offensive,2026-11-09,Y,App,38897.65
+CUS-00132,Private Individuals,25-34,Overijssel,2017-11-26,Offensive,2024-02-10,N,App,30511.72
+CUS-00133,Private Individuals,55-64,Flevoland,2022-08-07,Moderately offensive,2024-05-21,N,Advisor,162419.35
+CUS-00134,Private Individuals,55-64,Noord-Holland,2020-10-16,Moderately offensive,2024-01-07,Y,App,3758.35
+CUS-00135,Business Banking,35-44,Gelderland,2019-09-13,Moderately defensive,2023-12-10,N,App,25122.01
+CUS-00136,PRIVATE_BANKING,65+,Utrecht,2017-08-27,Moderately defensive,2021-03-15,Y,Advisor,299089.59
+CUS-00137,Private Individuals,25-34,Friesland,2018-03-01,Neutral,2021-01-24,Y,App,4129.17
+CUS-00138,Private Individuals,65+,Groningen,2015-07-22,Neutral,2026-06-21,N,Advisor,103612.73
+CUS-00139,Business Banking,35-44,Friesland,2026-07-06,Offensive,2026-10-03,Y,App,144934.97
+CUS-00140,Private Individuals,35-44,Limburg,2019-10-21,Neutral,2025-02-13,N,Web,79917.62
+CUS-00141,Private Individuals,45-54,Groningen,2023-11-11,Neutral,2026-04-24,Y,Advisor,3102.62
+CUS-00142,Private Individuals,45-54,Flevoland,2026-10-12,Neutral,2026-11-23,Y,App,5416.4
+CUS-00143,Private Individuals,45-54,Noord-Holland,2016-06-27,Defensive,2025-04-14,N,Web,4026.48
+CUS-00144,Private Individuals,45-54,Drenthe,2017-05-22,Defensive,2024-07-29,Y,App,10530.96
+CUS-00145,Private Individuals,25-34,Gelderland,2026-08-20,Offensive,2026-09-13,Y,Advisor,4715.3
+CUS-00146,PB,65+,Zuid-Holland,2016-07-25,Moderately offensive,2026-08-01,Y,App,715185.34
+CUS-00147,Business Banking,35-44,Noord-Holland,2018-05-20,Moderately defensive,2020-09-30,N,App,50499.07
+CUS-00148,Private Individuals,55-64,Zuid-Holland,2025-11-02,Defensive,2026-05-21,Y,App,8797.49
+CUS-00149,Private Individuals,55-64,Overijssel,2020-09-12,Moderately offensive,2023-02-28,Y,Branch/phone,32177.77
+CUS-00150,Private Individuals,45-54,Utrecht,2018-09-03,Moderately defensive,2024-10-29,Y,Web,38866.69
+CUS-00151,Private Individuals,45-54,Gelderland,2014-01-09,Moderately defensive,2021-01-31,Y,Web,21773.81
+CUS-00152,Business Banking,35-44,Overijssel,2015-03-02,Defensive,2023-09-23,N,App,91723.77
+CUS-00153,Private Individuals,55-64,Limburg,2015-09-05,Neutral,2024-11-11,Y,App,175157.35
+CUS-00154,Business Banking,45-54,Zuid-Holland,2022-11-08,Moderately offensive,2025-03-18,N,App,100962.35
+CUS-00155,Private Individuals,45-54,Overijssel,2015-06-08,Moderately offensive,2022-05-17,Y,App,14183.3
+CUS-00156,Private Individuals,55-64,Groningen,2021-05-30,Defensive,2022-05-08,N,App,5062.09
+CUS-00157,Private Individuals,35-44,Gelderland,2024-07-12,Moderately defensive,2025-02-06,Y,App,13937.81
+CUS-00158,Private Individuals,45-54,Zuid-Holland,2024-05-27,Moderately defensive,2025-11-30,Y,Branch/phone,7426.94
+CUS-00159,Private Individuals,45-54,Friesland,2024-01-15,Moderately defensive,2025-12-23,N,App,49809.72
+CUS-00160,Private Individuals,35-44,Limburg,2014-07-29,Moderately offensive,2023-03-16,N,Advisor,17706.67
+CUS-00161,Private Individuals,25-34,Drenthe,2021-06-22,Moderately defensive,2021-08-24,Y,App,6147.84
+CUS-00162,Private Individuals,35-44,Noord-Brabant,2019-01-12,Moderately offensive,2022-04-10,Y,App,2091.84
+CUS-00163,Private Individuals,35-44,Gelderland,2024-06-25,Moderately defensive,2025-10-29,N,App,33029.53
+CUS-00164,Private Individuals,45-54,Zuid-Holland,2019-01-11,Offensive,2024-10-22,N,App,18207.34
+CUS-00165,Business Banking,55-64,Friesland,2017-11-14,Moderately defensive,2026-11-13,N,App,208966.41
+CUS-00166,Private Individuals,25-34,Groningen,2025-03-14,,,Y,App,10288.43
+CUS-00167,Private Banking,55-64,Groningen,2016-09-18,Neutral,2022-07-17,Y,App,148913.05
+CUS-00168,Private Individuals,35-44,Friesland,2025-05-04,Moderately offensive,2026-03-13,N,App,117693.02
+CUS-00169,Business Banking,25-34,Friesland,2022-10-26,Moderately defensive,2026-07-31,Y,Advisor,28312.78
+CUS-00170,Private Individuals,35-44,Limburg,2023-07-10,Offensive,2024-01-11,Y,Advisor,9796.67
+CUS-00171,Private Individuals,65+,Noord-Holland,2014-09-04,Moderately defensive,2023-04-06,Y,App,8306.07
+CUS-00172,Private Individuals,65+,Drenthe,2024-06-01,Defensive,2025-12-13,Y,App,46576.12
+CUS-00173,Private Individuals,18-24,Overijssel,2021-09-04,Moderately defensive,2023-05-15,Y,App,8828.73
+CUS-00174,Private Individuals,65+,Gelderland,2016-09-18,Moderately offensive,2017-08-14,Y,App,5634.21
+CUS-00175,Private Individuals,65+,Noord-Holland,2017-08-30,Offensive,2026-06-12,N,Advisor,9819.17
+CUS-00176,Private Individuals,25-34,Utrecht,2018-11-03,Neutral,2020-08-25,N,App,13088.54
+CUS-00177,Private Individuals,25-34,Noord-Holland,2025-07-25,Defensive,2026-05-29,Y,Advisor,2724.68
+CUS-00178,Private Individuals,25-34,Gelderland,2024-12-24,,,N,App,11519.79
+CUS-00179,Private Individuals,65+,Groningen,2025-11-30,,,Y,App,191883.45
+CUS-00180,Private Individuals,18-24,Noord-Brabant,2025-05-17,Offensive,2025-09-09,Y,Advisor,14958.46
+CUS-00181,Private Individuals,65+,Flevoland,2022-04-23,Neutral,2023-05-26,Y,Advisor,28909.46
+CUS-00182,Business Banking,45-54,Utrecht,2025-03-16,Offensive,2026-03-17,Y,App,10806.74
+CUS-00183,Private Individuals,25-34,Overijssel,2021-10-29,Moderately defensive,2023-06-01,Y,Advisor,1070.72
+CUS-00184,Private Individuals,25-34,Noord-Holland,2016-11-24,Offensive,2023-01-16,Y,App,10725.23
+CUS-00185,Business Banking,65+,Overijssel,2026-10-13,Moderately offensive,2026-10-17,Y,Advisor,45546.11
+CUS-00186,Private Individuals,25-34,Zeeland,2015-02-06,Offensive,2022-10-07,N,App,1769.63
+CUS-00187,Private Individuals,65+,Limburg,2018-11-10,Offensive,2026-10-03,Y,Web,23433.13
+CUS-00188,Private Individuals,55-64,Noord-Holland,2023-09-17,Offensive,2024-01-15,Y,Web,5167.52
+CUS-00189,Private Individuals,65+,Zeeland,2022-05-24,Defensive,2026-01-31,N,Web,19990.33
+CUS-00190,Private Individuals,25-34,Groningen,2023-05-01,Moderately defensive,2025-03-20,Y,App,20070.7
+CUS-00191,Private Individuals,25-34,Utrecht,2018-12-16,Moderately defensive,2022-03-27,Y,App,5304.04
+CUS-00192,Private Individuals,65+,Drenthe,2014-08-05,Defensive,2017-10-15,Y,App,148953.29
+CUS-00193,Private Individuals,25-34,Gelderland,2020-12-15,Defensive,2026-08-31,N,Advisor,22437.34
+CUS-00194,Private Individuals,18-24,Groningen,2014-11-30,Moderately offensive,2023-10-22,N,App,19134.86
+CUS-00195,Private Individuals,25-34,Overijssel,2020-04-21,Offensive,2026-07-01,Y,App,2637.08
+CUS-00196,Private Individuals,55-64,Zeeland,2019-12-09,Moderately defensive,2024-04-01,Y,App,5633.12
+CUS-00197,Private Individuals,18-24,Zeeland,2017-01-08,Offensive,2018-07-01,N,App,44896.98
+CUS-00198,Private Individuals,55-64,Limburg,2025-11-29,Offensive,2026-04-10,N,Advisor,5098.87
+CUS-00199,Private Individuals,65+,Groningen,2017-12-06,Offensive,2026-05-09,Y,App,9210.23
+CUS-00200,PRIVATE_BANKING,55-64,Flevoland,2020-08-27,Moderately defensive,2021-02-04,Y,Web,662739.09
+CUS-00201,Private Individuals,45-54,Friesland,2020-05-15,Defensive,2022-11-11,N,Advisor,6500.86
+CUS-00202,Private Banking,25-34,Noord-Holland,2025-08-12,Moderately defensive,2026-10-04,Y,Web,172576.01
+CUS-00203,Private Individuals,55-64,Groningen,2023-02-20,Offensive,2023-12-16,N,Web,4814.43
+CUS-00204,Private Individuals,45-54,Noord-Holland,2016-08-15,Moderately defensive,2025-01-03,Y,App,5302.92
+CUS-00205,Private Individuals,65+,Flevoland,2026-07-21,Offensive,2026-11-14,Y,Web,8543.79
+CUS-00206,Private Individuals,65+,Drenthe,2016-08-15,Moderately defensive,2024-03-28,Y,App,14814.79
+CUS-00207,Private Individuals,45-54,Overijssel,2014-11-11,,,Y,App,7157.23
+CUS-00208,Private Individuals,35-44,Noord-Holland,2015-06-20,Neutral,2022-08-02,Y,App,3409.85
+CUS-00209,Private Individuals,45-54,Overijssel,2024-11-08,Defensive,2025-06-28,Y,App,12836.97
+CUS-00210,Private Individuals,45-54,Flevoland,2023-02-14,Moderately offensive,2025-09-29,Y,App,8511.39
+CUS-00211,Private Individuals,18-24,Drenthe,2026-10-07,Offensive,2026-11-10,Y,App,2509.09
+CUS-00212,Private Individuals,18-24,Zuid-Holland,2016-02-28,Offensive,2026-11-08,N,Advisor,6595.27
+CUS-00213,Private Individuals,65+,Zuid-Holland,2016-07-26,Moderately offensive,2024-03-10,Y,App,235757.59
+CUS-00214,Private Individuals,35-44,Friesland,2014-09-05,Neutral,2018-12-28,N,App,4973.34
+CUS-00215,Private Individuals,45-54,Limburg,2024-01-18,Offensive,2026-07-04,N,App,6902.98
+CUS-00216,Private Individuals,55-64,Zuid-Holland,2018-04-26,Offensive,2022-05-16,N,Web,5274.72
+CUS-00217,Private Individuals,45-54,Limburg,2017-12-10,Moderately defensive,2026-09-15,N,Advisor,8160.21
+CUS-00218,Private Individuals,45-54,Noord-Brabant,2024-06-05,Offensive,2026-02-17,N,App,32561.82
+CUS-00219,Private Individuals,55-64,Friesland,2022-05-11,Neutral,2025-02-21,N,App,8354.36
+CUS-00220,Private Individuals,65+,Overijssel,2026-03-10,Defensive,2026-03-28,Y,App,9886.59
+CUS-00221,Private Individuals,35-44,Zeeland,2014-04-01,Offensive,2015-02-14,N,Web,8148.2
+CUS-00222,Private Individuals,55-64,Flevoland,2019-07-09,Neutral,2023-05-19,Y,App,25248.34
+CUS-00223,Private Individuals,55-64,Utrecht,2016-03-08,Neutral,2016-12-08,Y,App,9474.57
+CUS-00224,Private Banking,25-34,Utrecht,2017-09-21,Neutral,2019-04-18,Y,Advisor,446270.05
+CUS-00225,Private Individuals,65+,Overijssel,2025-04-19,Moderately defensive,2026-10-25,N,Advisor,3502.03
+CUS-00226,Private Individuals,25-34,Groningen,2026-05-17,Moderately offensive,2026-11-22,N,Web,37717.91
+CUS-00227,Private Individuals,18-24,Zuid-Holland,2016-12-01,Neutral,2023-02-17,Y,Web,4475.63
+CUS-00228,Private Individuals,65+,Limburg,2016-04-06,Moderately offensive,2018-12-01,N,App,222432.81
+CUS-00229,Private Individuals,25-34,Gelderland,2023-03-10,Moderately defensive,2025-10-31,Y,App,4840.14
+CUS-00230,Private Individuals,65+,Flevoland,2022-04-30,Moderately offensive,2025-05-26,Y,Web,4132.61
+CUS-00231,Private Individuals,55-64,Noord-Brabant,2019-07-26,Moderately defensive,2024-06-21,N,Advisor,45306.1
+CUS-00232,PB,35-44,Noord-Holland,2014-03-09,Neutral,2014-04-02,N,Web,193597.34
+CUS-00233,Private Individuals,65+,Utrecht,2023-03-01,Defensive,2024-02-09,N,App,12260.54
+CUS-00234,Private Banking,55-64,Noord-Holland,2020-11-03,Offensive,2021-08-04,Y,App,509255.83
+CUS-00235,Business Banking,55-64,Friesland,2026-03-24,Moderately defensive,2026-10-09,Y,Advisor,9926.22
+CUS-00236,Private Individuals,35-44,Noord-Holland,2020-05-18,Neutral,2020-09-29,Y,App,2502.87
+CUS-00237,Private Individuals,55-64,Overijssel,2023-12-06,Moderately offensive,2024-02-17,N,App,150803.04
+CUS-00238,Private Individuals,45-54,Drenthe,2026-07-25,Defensive,2026-10-07,Y,App,20273.54
+CUS-00239,Private Individuals,55-64,Noord-Holland,2025-01-15,Moderately offensive,2025-12-23,N,App,7923.18
+CUS-00240,Private Individuals,45-54,Groningen,2021-11-16,Defensive,2022-10-19,Y,Web,12398.8
+CUS-00241,Private Individuals,18-24,Limburg,2019-05-09,Moderately defensive,2021-04-30,Y,Advisor,7962.74
+CUS-00242,Private Individuals,45-54,Zuid-Holland,2015-08-08,Moderately defensive,2022-06-07,N,App,14140.23
+CUS-00243,Business Banking,55-64,Zuid-Holland,2021-09-29,Defensive,2023-05-01,Y,Advisor,29117.18
+CUS-00244,Private Individuals,35-44,Zuid-Holland,2018-05-01,Neutral,2020-08-03,N,Advisor,119168.01
+CUS-00245,Private Individuals,45-54,Gelderland,2016-10-12,Offensive,2026-07-31,Y,App,3743.39
+CUS-00246,Private Individuals,25-34,Groningen,2021-01-31,,,Y,App,30229.04
+CUS-00247,Business Banking,25-34,Friesland,2024-08-10,Defensive,2025-06-09,Y,App,37754.03
+CUS-00248,Private Individuals,55-64,Limburg,2018-03-08,Offensive,2022-07-18,Y,App,9435.95
+CUS-00249,Private Individuals,25-34,Noord-Brabant,2019-11-06,Moderately defensive,2020-07-23,Y,App,15243.75
+CUS-00250,Private Individuals,18-24,Drenthe,2020-11-17,Defensive,2021-10-09,N,Branch/phone,2960.67
+CUS-00251,Private Individuals,18-24,Flevoland,2022-09-06,Neutral,2026-10-17,N,App,5062.11
+CUS-00252,Business Banking,25-34,Noord-Brabant,2017-08-23,Neutral,2026-02-13,Y,App,66272.55
+CUS-00253,Private Individuals,45-54,Zeeland,2017-11-01,Moderately defensive,2024-07-22,N,Branch/phone,6084.49
+CUS-00254,Private Banking,35-44,Friesland,2023-09-15,Moderately offensive,2026-08-30,N,App,375603.81
+CUS-00255,Private Individuals,55-64,Gelderland,2018-09-17,Neutral,2023-11-01,N,App,212730.74
+CUS-00256,Private Individuals,45-54,Limburg,2026-10-26,Moderately offensive,2026-11-15,Y,App,33972.97
+CUS-00257,Private Individuals,35-44,Flevoland,2025-06-17,Defensive,2026-01-26,N,Advisor,15483.58
+CUS-00258,Private Individuals,25-34,Friesland,2020-06-22,Neutral,2022-05-14,Y,Branch/phone,36459.56
+CUS-00259,Private Individuals,55-64,Utrecht,2025-10-09,Moderately offensive,2026-05-03,N,App,55435.28
+CUS-00260,Private Individuals,65+,Friesland,2020-09-08,Defensive,2022-03-24,Y,Web,63067.2
+CUS-00261,Private Individuals,55-64,Zeeland,2024-06-01,Neutral,2025-11-19,N,Advisor,6569.15
+CUS-00262,Private Individuals,25-34,Groningen,2019-06-19,Moderately offensive,2025-08-11,Y,Branch/phone,50143.59
+CUS-00263,Private Individuals,35-44,Groningen,2023-03-31,Moderately defensive,2024-03-27,Y,Web,5772.0
+CUS-00264,PB,45-54,Groningen,2025-10-24,Offensive,2026-07-03,Y,Advisor,12193.52
+CUS-00265,PB,65+,Groningen,2026-02-06,Offensive,2026-11-28,Y,App,90235.54
+CUS-00266,Private Individuals,25-34,Groningen,2024-09-08,Neutral,2026-09-22,N,Web,4460.09
+CUS-00267,Private Individuals,35-44,Noord-Brabant,2016-03-27,Moderately defensive,2020-05-25,N,Advisor,21754.92
+CUS-00268,Private Individuals,18-24,Flevoland,2015-02-16,Neutral,2016-03-26,Y,App,25210.43
+CUS-00269,Private Individuals,45-54,Friesland,2021-10-23,Moderately offensive,2023-03-02,N,Web,4221.67
+CUS-00270,Business Banking,35-44,Gelderland,2026-06-18,Neutral,2026-09-16,Y,Advisor,6049.96
+CUS-00271,Private Individuals,25-34,Zeeland,2022-03-27,Moderately defensive,2026-02-03,N,App,47543.52
+CUS-00272,Private Individuals,18-24,Drenthe,2026-05-08,Offensive,2026-06-10,Y,Web,30226.65
+CUS-00273,Private Individuals,65+,Noord-Holland,2021-12-12,Moderately defensive,2025-12-19,N,Web,10296.26
+CUS-00274,Private Individuals,65+,Zuid-Holland,2014-12-26,Neutral,2020-07-20,N,App,134565.12
+CUS-00275,Business Banking,25-34,Limburg,2022-02-10,Neutral,2024-12-12,Y,App,68957.84
+CUS-00276,Private Individuals,65+,Zuid-Holland,2026-03-04,Defensive,2026-06-17,Y,Branch/phone,8442.79
+CUS-00277,Private Individuals,45-54,Friesland,2014-07-09,Neutral,2025-08-12,Y,Advisor,12541.72
+CUS-00278,Private Individuals,45-54,Drenthe,2023-03-31,Defensive,2026-04-25,Y,App,4871.79
+CUS-00279,Private Individuals,25-34,Zeeland,2024-12-01,Neutral,2025-11-20,Y,Web,2786.15
+CUS-00280,Private Individuals,55-64,Groningen,2025-01-15,Neutral,2026-01-29,Y,Advisor,28041.43
+CUS-00281,Private Individuals,35-44,Drenthe,2014-06-18,Moderately defensive,2024-03-27,N,App,10439.16
+CUS-00282,Private Individuals,55-64,Noord-Brabant,2023-09-21,Neutral,2024-03-30,N,App,11613.35
+CUS-00283,Private Individuals,35-44,Zeeland,2022-06-10,Neutral,2026-01-07,N,App,8833.08
+CUS-00284,Private Individuals,25-34,Groningen,2022-08-26,Moderately offensive,2025-06-01,Y,App,8678.11
+CUS-00285,Private Banking,25-34,Zuid-Holland,2016-11-14,Neutral,2019-09-17,Y,Web,505627.73
+CUS-00286,PB,65+,Zuid-Holland,2020-09-02,Offensive,2023-11-07,N,Advisor,144966.28
+CUS-00287,Private Individuals,25-34,Zuid-Holland,2025-02-28,Offensive,2025-10-17,N,App,15422.6
+CUS-00288,Private Individuals,35-44,Noord-Brabant,2016-11-30,Offensive,2018-03-06,N,App,13796.32
+CUS-00289,Business Banking,55-64,Drenthe,2023-05-12,Offensive,2024-09-14,N,App,35451.39
+CUS-00290,Business Banking,65+,Utrecht,2017-02-08,Moderately defensive,2023-10-11,Y,Web,62693.5
+CUS-00291,Private Individuals,35-44,Overijssel,2024-04-06,Offensive,2026-10-04,Y,App,3283.99
+CUS-00292,Private Individuals,45-54,Limburg,2020-03-12,Defensive,2022-10-21,Y,App,13376.34
+CUS-00293,Private Individuals,25-34,Zuid-Holland,2018-09-11,Moderately defensive,2025-03-17,N,App,506.35
+CUS-00294,Private Individuals,55-64,Flevoland,2025-01-04,Moderately offensive,2026-03-07,Y,Branch/phone,11623.55
+CUS-00295,Private Individuals,35-44,Limburg,2026-09-23,Offensive,2026-11-09,N,App,5319.37
+CUS-00296,Business Banking,55-64,Noord-Brabant,2018-06-23,Defensive,2024-09-05,N,Web,72530.39
+CUS-00297,Business Banking,65+,Utrecht,2025-12-22,Offensive,2026-04-24,Y,Advisor,26010.02
+CUS-00298,Private Individuals,35-44,Friesland,2017-09-06,Offensive,2018-11-01,N,App,3203.66
+CUS-00299,Private Individuals,25-34,Limburg,2022-05-08,Neutral,2025-08-23,N,Web,3156.31
+CUS-00300,Private Banking,65+,Overijssel,2017-10-29,Moderately offensive,2026-06-01,N,App,199321.91
+CUS-00301,Private Individuals,35-44,Friesland,2022-02-02,Offensive,2026-02-11,Y,App,31616.53
+CUS-00302,Business Banking,35-44,Noord-Brabant,2018-08-14,Neutral,2026-06-29,Y,App,24809.89
+CUS-00303,Private Individuals,45-54,Limburg,2022-05-29,Neutral,2025-10-04,Y,Web,4131.58
+CUS-00304,Business Banking,65+,Limburg,2014-08-12,Moderately defensive,2024-12-17,N,App,12142.98
+CUS-00305,Private Individuals,65+,Limburg,2020-02-11,Moderately offensive,2022-05-05,Y,Web,42588.81
+CUS-00306,Private Individuals,25-34,Gelderland,2014-07-12,Defensive,2014-10-10,N,Web,8681.08
+CUS-00307,Private Individuals,25-34,Limburg,2018-08-10,Defensive,2026-04-06,Y,Web,15218.32
+CUS-00308,Private Individuals,45-54,Zuid-Holland,2017-06-12,Moderately offensive,2019-05-10,Y,Advisor,3737.71
+CUS-00309,Private Individuals,35-44,Utrecht,2023-09-14,Neutral,2025-04-19,N,Advisor,14350.03
+CUS-00310,Private Individuals,65+,Flevoland,2023-01-04,Defensive,2025-01-15,N,App,5552.94
+CUS-00311,Private Individuals,25-34,Flevoland,2016-10-05,Defensive,2020-12-30,N,App,7709.58
+CUS-00312,Private Individuals,45-54,Overijssel,2018-07-05,EXPIRED,,Y,Web,9152.59
+CUS-00313,Private Banking,18-24,Zeeland,2026-01-01,Defensive,2026-08-10,Y,Web,441135.3
+CUS-00314,Private Individuals,35-44,Gelderland,2025-03-14,Moderately offensive,2026-11-13,Y,Advisor,4570.14
+CUS-00315,Private Individuals,25-34,Gelderland,2023-11-08,Defensive,2024-02-01,N,App,42857.67
+CUS-00316,Private Individuals,45-54,Zuid-Holland,2022-03-23,Defensive,2022-06-19,Y,Web,73754.72
+CUS-00317,Private Individuals,25-34,Utrecht,2019-01-11,Moderately defensive,2024-11-26,Y,Web,2840.42
+CUS-00318,Private Individuals,65+,Noord-Holland,2016-05-23,Moderately defensive,2017-12-21,Y,App,6529.96
+CUS-00319,Private Individuals,25-34,Zuid-Holland,2024-09-22,Moderately defensive,2026-03-31,N,Web,4395.97
+CUS-00320,Private Individuals,18-24,Overijssel,2020-07-08,Moderately defensive,2024-12-17,N,App,20129.18
+CUS-00321,Private Individuals,45-54,Zuid-Holland,2018-10-14,Offensive,2019-03-21,Y,Web,3271.4
+CUS-00322,Private Individuals,35-44,Flevoland,2015-10-12,Offensive,2023-01-17,Y,Web,143849.31
+CUS-00323,Private Individuals,35-44,Friesland,2018-11-10,Neutral,2025-06-08,Y,App,10168.22
+CUS-00324,Business Banking,55-64,Zuid-Holland,2023-04-18,Defensive,2024-07-18,Y,App,32315.37
+CUS-00325,Private Individuals,55-64,Gelderland,2021-04-03,Neutral,2026-06-12,Y,App,9674.15
+CUS-00326,PRIVATE_BANKING,18-24,Zeeland,2014-03-16,Moderately offensive,2022-08-25,Y,Advisor,986305.33
+CUS-00327,Private Individuals,55-64,Drenthe,2022-11-04,Moderately defensive,2023-03-21,Y,App,39261.97
+CUS-00328,Private Individuals,65+,Overijssel,2023-03-08,Offensive,2026-09-12,N,App,76621.12
+CUS-00329,Private Individuals,45-54,Zeeland,2022-05-18,Moderately defensive,2023-02-16,Y,App,5857.51
+CUS-00330,Private Individuals,18-24,Groningen,2022-01-23,Neutral,2023-07-01,Y,Advisor,7187.43
+CUS-00331,Private Banking,65+,Limburg,2019-10-20,Neutral,2021-01-12,N,Advisor,75759.48
+CUS-00332,Private Individuals,25-34,Noord-Holland,2026-01-15,Neutral,2026-03-03,N,App,18310.05
+CUS-00333,Private Individuals,25-34,Noord-Holland,2015-03-11,Defensive,2022-01-30,N,App,6192.64
+CUS-00334,Private Individuals,55-64,Drenthe,2021-10-06,Defensive,2023-08-04,N,Web,3607.5
+CUS-00335,Private Individuals,65+,Limburg,2016-11-11,Moderately offensive,2019-09-23,N,App,3747.72
+CUS-00336,Private Individuals,45-54,Groningen,2020-09-02,Moderately defensive,2026-04-16,Y,App,3349.6
+CUS-00337,Private Banking,65+,Limburg,2015-12-19,Moderately defensive,2021-09-28,N,Advisor,340325.03
+CUS-00338,Private Individuals,55-64,Noord-Brabant,2024-10-21,Moderately defensive,2024-11-21,Y,Web,10064.17
+CUS-00339,Private Individuals,25-34,Overijssel,2023-08-25,Offensive,2025-03-09,N,Web,12244.57
+CUS-00340,Private Individuals,35-44,Groningen,2022-08-22,Defensive,2025-11-17,Y,App,5598.26
+CUS-00341,Private Individuals,25-34,Noord-Holland,2026-07-18,Neutral,2026-10-24,Y,Web,8519.11
+CUS-00342,Business Banking,18-24,Zeeland,2021-10-09,Offensive,2025-01-02,Y,App,39635.58
+CUS-00343,Private Individuals,55-64,Zeeland,2026-09-13,Neutral,2026-10-03,N,Web,114070.93
+CUS-00344,Private Individuals,65+,Utrecht,2019-08-07,Offensive,2023-07-14,Y,App,4091.45
+CUS-00345,Business Banking,65+,Flevoland,2015-04-10,Moderately offensive,2021-01-21,N,App,53690.79
+CUS-00346,Private Individuals,45-54,Noord-Brabant,2015-04-25,Moderately offensive,2025-06-04,Y,Web,190244.89
+CUS-00347,Private Individuals,55-64,Overijssel,2014-03-02,Defensive,2019-02-19,Y,App,3224.46
+CUS-00348,Private Individuals,45-54,Noord-Holland,2021-12-21,Defensive,2022-05-28,N,App,23932.17
+CUS-00349,Private Individuals,35-44,Utrecht,2022-06-01,Offensive,2023-06-22,N,App,3848.31
+CUS-00350,Private Individuals,45-54,Zeeland,2025-09-04,Moderately defensive,2025-10-06,Y,Web,14124.71
+CUS-00351,Private Individuals,65+,Friesland,2017-07-18,Moderately offensive,2026-07-31,Y,App,12224.62
+CUS-00352,Private Individuals,65+,Noord-Holland,2022-03-02,Defensive,2026-08-08,N,App,29609.67
+CUS-00353,Private Individuals,55-64,Utrecht,2025-01-04,Neutral,2026-06-27,Y,App,190285.61
+CUS-00354,Private Individuals,25-34,Limburg,2020-03-27,Offensive,2021-01-26,Y,Web,6130.0
+CUS-00355,Private Individuals,25-34,Groningen,2014-11-01,Moderately offensive,2024-05-31,N,Web,14967.38
+CUS-00356,Business Banking,55-64,Utrecht,2026-05-31,Offensive,2026-07-12,N,App,280791.24
+CUS-00357,Private Individuals,35-44,Utrecht,2014-03-11,Moderately defensive,2016-08-03,Y,Advisor,5041.54
+CUS-00358,PB,25-34,Friesland,2018-01-16,Moderately defensive,2020-01-28,Y,Web,250711.9
+CUS-00359,Private Individuals,18-24,Gelderland,2021-06-04,Offensive,2026-05-01,Y,Web,19334.73
+CUS-00360,Private Individuals,45-54,Limburg,2014-05-01,Offensive,2026-06-07,N,Web,115544.68
+CUS-00361,Private Individuals,35-44,Zuid-Holland,2025-03-03,Neutral,2026-01-16,N,App,15211.86
+CUS-00362,PRIVATE_BANKING,35-44,Groningen,2018-12-29,EXPIRED,,Y,App,1015949.4
+CUS-00363,Private Individuals,55-64,Gelderland,2023-11-04,Offensive,2024-09-30,N,App,24148.65
+CUS-00364,Private Individuals,25-34,Overijssel,2019-01-16,Offensive,2019-01-22,Y,Advisor,129235.34
+CUS-00365,Private Individuals,45-54,Flevoland,2025-09-26,Defensive,2025-11-10,Y,Web,3925.49
+CUS-00366,Private Individuals,35-44,Groningen,2026-04-06,Offensive,2026-10-16,Y,App,77877.4
+CUS-00367,Private Individuals,65+,Overijssel,2019-12-18,Neutral,2023-11-02,N,App,226100.34
+CUS-00368,Private Individuals,45-54,Utrecht,2017-04-20,Offensive,2025-07-29,Y,Web,6125.35
+CUS-00369,Private Individuals,45-54,Friesland,2026-01-03,Defensive,2026-03-15,Y,App,7716.6
+CUS-00370,Business Banking,65+,Friesland,2016-02-23,Moderately defensive,2025-02-16,N,Branch/phone,65191.08
+CUS-00371,Business Banking,55-64,Groningen,2022-08-06,Moderately offensive,2026-04-17,Y,App,85755.29
+CUS-00372,Private Individuals,25-34,Overijssel,2016-10-05,Offensive,2017-05-08,N,Advisor,8326.31
+CUS-00373,Private Individuals,55-64,Gelderland,2024-06-18,Offensive,2025-08-28,Y,Advisor,5178.04
+CUS-00374,Private Individuals,55-64,Utrecht,2015-12-19,Offensive,2022-03-13,Y,Advisor,31743.37
+CUS-00375,Private Individuals,55-64,Noord-Holland,2020-12-13,Defensive,2023-04-28,Y,App,6926.08
+CUS-00376,Private Individuals,25-34,Limburg,2015-08-03,Neutral,2021-12-21,Y,App,5166.47
+CUS-00377,Business Banking,65+,Noord-Brabant,2026-06-28,Offensive,2026-10-09,Y,App,54528.99
+CUS-00378,Private Individuals,65+,Drenthe,2025-02-11,Offensive,2025-08-04,Y,Web,4956.7
+CUS-00379,Private Individuals,65+,Limburg,2017-07-22,Moderately defensive,2020-05-06,N,App,1716.44
+CUS-00380,Private Individuals,25-34,Gelderland,2018-05-15,Moderately offensive,2024-01-28,N,Advisor,8614.91
+CUS-00381,PB,35-44,Limburg,2018-02-23,Offensive,2022-10-18,N,Web,319529.28
+CUS-00382,Private Individuals,35-44,Overijssel,2023-12-02,Offensive,2025-06-07,N,App,3214.99
+CUS-00383,Private Individuals,35-44,Utrecht,2021-12-25,Moderately offensive,2026-10-06,Y,App,4038.01
+CUS-00384,Private Individuals,65+,Groningen,2016-12-15,Moderately defensive,2025-10-26,Y,Advisor,8937.55
+CUS-00385,Private Individuals,45-54,Groningen,2014-02-05,Moderately offensive,2018-09-25,N,App,40447.82
+CUS-00386,Private Individuals,18-24,Groningen,2023-03-07,Offensive,2023-11-15,Y,Web,4909.68
+CUS-00387,Private Individuals,35-44,Noord-Brabant,2024-03-11,Moderately defensive,2024-04-23,N,Web,4837.77
+CUS-00388,Private Banking,35-44,Zeeland,2015-08-22,Offensive,2017-05-14,N,App,301650.03
+CUS-00389,Private Individuals,18-24,Zeeland,2021-12-14,Offensive,2023-10-26,Y,Advisor,5944.34
+CUS-00390,Private Individuals,45-54,Gelderland,2017-01-30,Offensive,2020-12-10,N,App,8232.49
+CUS-00391,Private Individuals,35-44,Overijssel,2014-02-03,Moderately offensive,2016-08-04,N,Web,21853.55
+CUS-00392,Private Individuals,35-44,Friesland,2026-08-11,Neutral,2026-11-11,Y,Web,10804.71
+CUS-00393,Private Individuals,55-64,Noord-Brabant,2026-03-31,Defensive,2026-08-29,Y,App,207122.88
+CUS-00394,Private Banking,55-64,Noord-Brabant,2025-05-30,Defensive,2026-11-29,Y,App,13012.75
+CUS-00395,Private Individuals,55-64,Zuid-Holland,2018-12-13,Moderately defensive,2021-06-09,N,App,10438.86
+CUS-00396,Business Banking,25-34,Limburg,2021-06-24,Defensive,2022-05-30,N,App,147312.81
+CUS-00397,Private Individuals,25-34,Zeeland,2016-10-24,Neutral,2020-10-11,Y,Web,3143.02
+CUS-00398,Private Individuals,18-24,Zuid-Holland,2022-03-24,Moderately defensive,2023-06-18,N,Branch/phone,10301.73
+CUS-00399,Private Individuals,65+,Drenthe,2022-04-16,Neutral,2024-11-18,Y,Web,7685.4
+CUS-00400,Private Individuals,65+,Groningen,2015-09-27,Offensive,2025-11-24,N,App,47509.78
+CUS-00401,Private Individuals,35-44,Drenthe,2017-07-22,Moderately offensive,2024-12-07,Y,Advisor,11610.23
+CUS-00402,Private Individuals,35-44,Noord-Brabant,2017-07-13,Moderately offensive,2020-04-06,Y,App,4223.4
+CUS-00403,Private Banking,65+,Zuid-Holland,2022-06-19,Neutral,2025-07-04,Y,App,68539.55
+CUS-00404,Business Banking,35-44,Utrecht,2021-01-12,Neutral,2024-07-21,N,App,7705.0
+CUS-00405,Private Individuals,45-54,Flevoland,2017-02-02,Moderately defensive,2025-10-04,N,App,11483.21
+CUS-00406,Private Individuals,55-64,Noord-Brabant,2024-02-29,Moderately defensive,2025-01-11,Y,App,8684.9
+CUS-00407,Private Individuals,45-54,Flevoland,2020-01-20,Defensive,2022-12-31,N,Advisor,3191.63
+CUS-00408,Private Individuals,45-54,Flevoland,2025-04-26,Moderately offensive,2025-09-25,Y,App,92108.62
+CUS-00409,Private Individuals,55-64,Noord-Holland,2020-08-26,Moderately offensive,2026-09-28,Y,Web,10004.66
+CUS-00410,Private Individuals,45-54,Limburg,2020-05-05,Defensive,2024-01-22,Y,Advisor,3808.29
+CUS-00411,Private Individuals,35-44,Flevoland,2017-07-02,Defensive,2025-06-02,Y,Web,10599.2
+CUS-00412,Private Individuals,25-34,Zeeland,2023-01-25,Moderately offensive,2023-11-07,Y,Web,3776.64
+CUS-00413,Private Individuals,55-64,Drenthe,2025-10-10,Moderately defensive,2026-07-07,Y,App,14814.18
+CUS-00414,Private Individuals,35-44,Zeeland,2020-06-05,Defensive,2024-03-15,N,Web,11664.25
+CUS-00415,Business Banking,25-34,Limburg,2022-01-26,Defensive,2026-07-23,N,App,25557.89
+CUS-00416,Business Banking,35-44,Overijssel,2020-02-22,Defensive,2021-04-17,N,App,308252.69
+CUS-00417,Private Individuals,45-54,Groningen,2018-04-16,Moderately offensive,2019-02-12,Y,App,5327.95
+CUS-00418,Private Individuals,18-24,Flevoland,2019-10-13,Neutral,2025-10-27,Y,App,6253.67
+CUS-00419,Private Individuals,18-24,Zuid-Holland,2017-07-31,Neutral,2024-09-27,Y,Web,3643.54
+CUS-00420,Business Banking,45-54,Flevoland,2022-12-08,,,N,Web,51007.92
+CUS-00421,Private Individuals,25-34,Friesland,2026-06-16,Defensive,2026-10-05,Y,Web,42058.12
+CUS-00422,Private Individuals,55-64,Noord-Brabant,2014-05-10,Moderately offensive,2026-09-02,Y,App,17401.83
+CUS-00423,Private Individuals,35-44,Friesland,2020-06-19,EXPIRED,,Y,App,12457.23
+CUS-00424,Private Individuals,45-54,Groningen,2022-11-05,Defensive,2023-03-20,Y,App,4106.44
+CUS-00425,Private Individuals,45-54,Drenthe,2016-01-22,Moderately defensive,2024-12-24,Y,Web,13237.82
+CUS-00426,PRIVATE_BANKING,25-34,Noord-Brabant,2025-10-20,Moderately defensive,2025-11-28,N,Web,462187.53
+CUS-00427,Private Individuals,18-24,Limburg,2026-06-14,Defensive,2026-08-10,Y,Branch/phone,8885.47
+CUS-00428,Private Individuals,35-44,Noord-Brabant,2023-08-16,Moderately offensive,2024-09-17,Y,App,3187.67
+CUS-00429,Private Individuals,55-64,Zeeland,2025-10-16,Defensive,2026-06-06,Y,App,6404.03
+CUS-00430,Private Individuals,55-64,Noord-Brabant,2015-01-09,Neutral,2024-11-20,Y,App,249210.55
+CUS-00431,Private Individuals,65+,Overijssel,2022-08-28,Moderately offensive,2024-01-01,Y,App,242020.45
+CUS-00432,Private Individuals,65+,Limburg,2025-01-14,Moderately offensive,2025-12-20,Y,App,1506.19
+CUS-00433,Private Individuals,45-54,Groningen,2021-11-12,Moderately defensive,2024-09-08,Y,App,24811.12
+CUS-00434,Private Individuals,55-64,Noord-Holland,2017-04-19,Offensive,2022-01-02,Y,App,1633.12
+CUS-00435,Private Individuals,65+,Flevoland,2017-11-08,Offensive,2023-02-08,Y,Web,222214.07
+CUS-00436,Private Individuals,25-34,Noord-Brabant,2023-11-25,Offensive,2024-07-11,Y,Web,4184.84
+CUS-00437,Private Individuals,35-44,Zuid-Holland,2025-10-13,Moderately offensive,2026-10-31,Y,Advisor,155546.37
+CUS-00438,Private Individuals,35-44,Groningen,2024-11-07,Offensive,2025-07-09,N,Advisor,13468.5
+CUS-00439,Private Individuals,25-34,Noord-Holland,2018-11-18,Offensive,2020-07-08,N,App,27878.62
+CUS-00440,Business Banking,18-24,Groningen,2026-09-22,Moderately defensive,2026-11-11,N,App,58550.28
+CUS-00441,PB,45-54,Zuid-Holland,2018-06-24,Defensive,2024-12-13,Y,Advisor,229965.67
+CUS-00442,Private Individuals,65+,Noord-Brabant,2017-03-26,EXPIRED,,Y,App,586.93
+CUS-00443,Private Banking,65+,Gelderland,2018-05-27,Moderately offensive,2021-05-17,N,App,475526.84
+CUS-00444,Private Individuals,25-34,Flevoland,2019-03-13,Moderately offensive,2023-08-17,N,App,5800.87
+CUS-00445,Private Individuals,35-44,Groningen,2014-09-30,Neutral,2020-09-14,Y,Advisor,108383.74
+CUS-00446,Private Individuals,45-54,Utrecht,2026-10-12,Neutral,2026-11-25,Y,Advisor,3105.39
+CUS-00447,Private Individuals,18-24,Gelderland,2019-12-11,Moderately defensive,2024-08-30,Y,App,1451.61
+CUS-00448,Private Individuals,55-64,Drenthe,2017-03-15,Moderately offensive,2017-04-08,Y,Advisor,1944.72
+CUS-00449,Private Individuals,45-54,Gelderland,2021-10-10,Defensive,2022-10-25,N,App,3660.99
+CUS-00450,Private Individuals,55-64,Friesland,2016-09-30,EXPIRED,,Y,App,2933.11
+CUS-00451,Private Individuals,35-44,Limburg,2018-09-26,Defensive,2025-05-25,Y,App,40476.61
+CUS-00452,Private Individuals,55-64,Gelderland,2020-01-15,Moderately offensive,2021-06-12,N,Web,16681.55
+CUS-00453,Private Individuals,65+,Utrecht,2020-11-03,Defensive,2026-07-01,Y,App,5266.28
+CUS-00454,Private Individuals,45-54,Friesland,2024-09-17,Offensive,2026-04-17,Y,App,28629.17
+CUS-00455,Private Individuals,45-54,Gelderland,2015-05-22,,,N,App,24627.47
+CUS-00456,Business Banking,45-54,Noord-Brabant,2016-07-03,,,Y,Branch/phone,45218.84
+CUS-00457,Private Individuals,45-54,Noord-Holland,2026-04-09,Defensive,2026-10-08,Y,App,4282.58
+CUS-00458,Private Individuals,55-64,Drenthe,2014-02-19,Moderately defensive,2017-12-18,Y,Web,3112.96
+CUS-00459,Private Individuals,25-34,Limburg,2023-03-11,Moderately offensive,2024-02-01,Y,App,8015.05
+CUS-00460,Private Individuals,18-24,Drenthe,2016-01-06,Defensive,2023-10-17,Y,Branch/phone,20419.97
+CUS-00461,Private Individuals,65+,Drenthe,2019-02-01,Moderately defensive,2022-02-11,Y,Web,6720.11
+CUS-00462,Business Banking,45-54,Friesland,2016-03-02,Neutral,2023-08-19,N,App,43796.01
+CUS-00463,Private Individuals,25-34,Flevoland,2024-12-27,Defensive,2026-04-08,Y,Web,13178.93
+CUS-00464,Private Individuals,45-54,Noord-Holland,2016-04-02,EXPIRED,,Y,App,12120.54
+CUS-00465,Private Individuals,55-64,Groningen,2021-08-01,Defensive,2025-10-15,N,App,3314.92
+CUS-00466,Private Individuals,25-34,Noord-Brabant,2020-10-28,Offensive,2024-09-23,Y,App,740.88
+CUS-00467,Private Individuals,65+,Friesland,2024-06-06,Offensive,2026-10-20,Y,Advisor,22665.89
+CUS-00468,Business Banking,18-24,Overijssel,2022-10-25,Defensive,2026-08-15,Y,App,51647.57
+CUS-00469,Private Individuals,25-34,Noord-Brabant,2018-07-29,Moderately offensive,2022-07-29,Y,App,11818.37
+CUS-00470,Private Individuals,35-44,Zeeland,2024-02-23,Moderately defensive,2026-04-27,Y,App,9590.86
+CUS-00471,Private Individuals,25-34,Noord-Brabant,2017-11-25,Moderately offensive,2021-09-18,N,Advisor,7678.53
+CUS-00472,Private Individuals,55-64,Friesland,2025-07-20,Moderately offensive,2025-10-10,N,App,2826.92
+CUS-00473,Private Individuals,25-34,Drenthe,2022-05-23,Moderately defensive,2024-07-21,Y,App,778.64
+CUS-00474,Private Individuals,55-64,Zuid-Holland,2023-01-06,Neutral,2024-07-17,N,App,10210.29
+CUS-00475,Private Banking,45-54,Zeeland,2015-05-29,Moderately offensive,2020-01-10,N,App,250563.23
+CUS-00476,Private Individuals,35-44,Flevoland,2020-08-01,Moderately defensive,2023-09-05,Y,App,236446.1
+CUS-00477,Private Individuals,35-44,Noord-Holland,2017-09-29,Neutral,2022-05-07,N,Advisor,7949.68
+CUS-00478,Private Individuals,18-24,Noord-Holland,2014-12-08,Moderately defensive,2017-07-05,N,App,6684.53
+CUS-00479,Private Individuals,25-34,Flevoland,2018-07-19,Offensive,2020-11-21,Y,App,11768.34
+CUS-00480,Private Individuals,35-44,Noord-Brabant,2015-01-09,Defensive,2020-06-12,Y,Advisor,15570.05
+CUS-00481,PB,45-54,Friesland,2022-06-22,Moderately offensive,2023-06-25,Y,App,309811.09
+CUS-00482,Private Individuals,65+,Limburg,2014-03-20,Moderately defensive,2024-05-08,Y,App,100517.92
+CUS-00483,Private Individuals,45-54,Zeeland,2020-07-04,Defensive,2026-01-31,Y,Branch/phone,16100.92
+CUS-00484,Private Individuals,35-44,Zuid-Holland,2026-06-12,Offensive,2026-11-25,N,Web,7119.42
+CUS-00485,Private Individuals,35-44,Drenthe,2023-11-15,Defensive,2025-09-06,N,App,4933.39
+CUS-00486,Private Banking,65+,Overijssel,2024-03-09,Moderately defensive,2024-07-06,Y,App,220249.38
+CUS-00487,Private Individuals,65+,Gelderland,2020-06-07,Defensive,2022-10-31,N,App,70049.05
+CUS-00488,Private Individuals,25-34,Flevoland,2021-05-31,Neutral,2026-04-15,N,Web,5734.67
+CUS-00489,Private Individuals,55-64,Gelderland,2015-02-21,Defensive,2020-09-03,Y,Branch/phone,27955.79
+CUS-00490,Private Banking,35-44,Noord-Holland,2023-09-15,Neutral,2025-12-10,Y,App,122112.69
+CUS-00491,Private Individuals,25-34,Groningen,2017-02-21,Offensive,2021-09-26,Y,Web,31029.81
+CUS-00492,Private Individuals,55-64,Noord-Holland,2020-08-17,Moderately defensive,2023-03-27,N,App,97415.58
+CUS-00493,Business Banking,65+,Friesland,2015-09-18,Moderately offensive,2024-11-08,Y,App,33609.31
+CUS-00494,Private Individuals,35-44,Flevoland,2016-08-03,Moderately defensive,2020-09-01,Y,App,97962.68
+CUS-00495,Business Banking,35-44,Groningen,2020-09-05,Defensive,2026-10-03,Y,Web,107461.02
+CUS-00496,Private Individuals,65+,Overijssel,2023-09-02,Neutral,2025-12-15,N,App,2485.31
+CUS-00497,Private Individuals,35-44,Groningen,2023-04-05,Moderately defensive,2024-10-28,N,App,9990.82
+CUS-00498,Private Individuals,45-54,Gelderland,2023-05-25,Offensive,2023-09-03,Y,Web,187721.72
+CUS-00499,Private Banking,35-44,Gelderland,2023-04-29,Offensive,2023-09-03,N,App,343302.79
+CUS-00500,Private Individuals,35-44,Utrecht,2025-11-20,Offensive,2026-05-27,N,Advisor,4229.43
+CUS-00501,Private Individuals,25-34,Gelderland,2019-05-24,Neutral,2025-05-05,Y,App,15153.16
+CUS-00502,Private Individuals,45-54,Drenthe,2022-06-15,Moderately offensive,2024-12-01,Y,Advisor,17949.43
+CUS-00503,Private Individuals,45-54,Drenthe,2018-04-24,Moderately defensive,2024-11-28,N,App,37244.87
+CUS-00504,Private Individuals,65+,Zuid-Holland,2025-09-18,Neutral,2026-10-18,N,App,1012.55
+CUS-00505,Private Individuals,45-54,Flevoland,2015-04-20,Moderately offensive,2020-05-28,Y,App,28976.75
+CUS-00506,Business Banking,45-54,Gelderland,2026-08-01,EXPIRED,,Y,App,36225.32
+CUS-00507,Private Individuals,35-44,Groningen,2016-02-29,Defensive,2019-10-10,N,App,11714.31
+CUS-00508,Private Individuals,45-54,Noord-Brabant,2024-01-26,Defensive,2025-08-19,Y,Web,11693.74
+CUS-00509,Private Individuals,65+,Utrecht,2025-07-18,Moderately defensive,2026-08-12,Y,Branch/phone,8267.08
+CUS-00510,Business Banking,65+,Friesland,2022-01-18,Neutral,2025-12-10,Y,App,19636.63
+CUS-00511,Private Individuals,25-34,Gelderland,2022-03-10,Offensive,2025-02-04,Y,App,2988.06
+CUS-00512,Private Individuals,65+,Utrecht,2018-04-04,Moderately defensive,2023-04-15,N,Web,7956.83
+CUS-00513,Private Individuals,25-34,Drenthe,2020-10-16,Moderately offensive,2021-10-30,Y,Web,18623.16
+CUS-00514,Private Individuals,65+,Noord-Brabant,2024-05-01,Defensive,2026-02-02,Y,Branch/phone,14857.88
+CUS-00515,Private Individuals,35-44,Limburg,2016-06-30,Moderately offensive,2018-04-04,Y,App,7341.93
+CUS-00516,Private Individuals,55-64,Flevoland,2021-06-26,Defensive,2023-09-12,N,App,2177.37
+CUS-00517,Private Individuals,25-34,Drenthe,2020-12-15,Moderately defensive,2026-09-11,Y,App,1557.72
+CUS-00518,Business Banking,18-24,Groningen,2023-06-29,Moderately defensive,2024-05-10,N,Web,70750.25
+CUS-00519,Private Individuals,65+,Noord-Brabant,2019-12-28,Moderately offensive,2024-12-12,Y,Web,9765.52
+CUS-00520,Private Individuals,55-64,Groningen,2019-05-21,Moderately defensive,2024-06-14,N,App,13011.25
+CUS-00521,Private Individuals,45-54,Zeeland,2024-03-12,Offensive,2026-03-10,Y,App,8135.53
+CUS-00522,Private Individuals,55-64,Utrecht,2018-07-08,Offensive,2022-07-20,Y,App,7696.8
+CUS-00523,Private Individuals,25-34,Groningen,2024-06-05,Moderately defensive,2024-09-25,N,Web,5868.78
+CUS-00524,Private Individuals,65+,Overijssel,2024-07-19,Moderately defensive,2025-10-28,Y,App,10243.55
+CUS-00525,Private Individuals,18-24,Noord-Holland,2020-07-14,Moderately defensive,2022-03-07,Y,Web,5825.38
+CUS-00526,Private Individuals,55-64,Noord-Brabant,2025-04-29,Offensive,2026-03-09,Y,Web,7173.19
+CUS-00527,Private Individuals,45-54,Drenthe,2018-07-07,Moderately defensive,2026-07-19,Y,Branch/phone,4178.15
+CUS-00528,Private Individuals,35-44,Limburg,2018-03-29,Offensive,2020-02-25,Y,Advisor,30665.51
+CUS-00529,Private Banking,55-64,Noord-Holland,2018-08-21,Offensive,2019-10-11,N,App,172745.07
+CUS-00530,Private Individuals,45-54,Drenthe,2022-06-07,Moderately defensive,2024-02-13,N,App,2692.23
+CUS-00531,Private Individuals,45-54,Limburg,2026-04-12,Offensive,2026-05-22,N,App,3170.87
+CUS-00532,Private Individuals,45-54,Gelderland,2026-09-06,Defensive,2026-11-27,N,Web,2720.45
+CUS-00533,Private Banking,35-44,Limburg,2014-02-10,Defensive,2019-12-06,N,App,255972.37
+CUS-00534,Private Individuals,55-64,Groningen,2016-03-11,Defensive,2019-01-10,N,Branch/phone,6380.17
+CUS-00535,Private Individuals,25-34,Friesland,2014-07-30,Moderately offensive,2015-01-14,N,Advisor,26711.16
+CUS-00536,Business Banking,45-54,Utrecht,2020-10-18,,,Y,Web,60950.95
+CUS-00537,Private Individuals,18-24,Friesland,2014-10-06,Neutral,2025-07-19,N,App,724.29
+CUS-00538,Private Individuals,55-64,Zuid-Holland,2018-02-07,Neutral,2025-09-14,N,App,18087.93
+CUS-00539,Private Individuals,35-44,Zuid-Holland,2014-05-12,Defensive,2020-02-05,Y,Web,11259.49
+CUS-00540,Private Individuals,25-34,Friesland,2017-01-02,Neutral,2019-07-31,N,Web,9899.18
+CUS-00541,Private Individuals,35-44,Drenthe,2015-06-23,Moderately offensive,2026-04-09,N,App,15858.1
+CUS-00542,Private Individuals,35-44,Overijssel,2025-06-04,Offensive,2026-10-11,Y,Advisor,3133.76
+CUS-00543,Private Individuals,25-34,Overijssel,2018-11-11,Moderately offensive,2021-06-19,N,App,10545.39
+CUS-00544,Private Individuals,25-34,Noord-Brabant,2024-03-26,Moderately offensive,2024-12-22,Y,App,6457.72
+CUS-00545,Private Individuals,65+,Noord-Brabant,2025-01-01,Neutral,2026-06-28,Y,Web,15363.11
+CUS-00546,Private Individuals,18-24,Zuid-Holland,2026-03-18,Neutral,2026-08-06,N,App,14477.51
+CUS-00547,Private Individuals,35-44,Overijssel,2026-04-29,Neutral,2026-11-17,Y,Web,9123.51
+CUS-00548,Private Individuals,65+,Friesland,2018-06-06,Offensive,2019-09-10,N,App,12246.06
+CUS-00549,Business Banking,35-44,Drenthe,2017-01-10,Moderately offensive,2020-10-31,N,App,41676.91
+CUS-00550,Private Individuals,45-54,Noord-Brabant,2018-05-24,Moderately defensive,2020-01-24,N,Branch/phone,139388.02
+CUS-00551,Private Individuals,55-64,Friesland,2024-10-19,Moderately defensive,2025-07-30,N,App,6249.96
+CUS-00552,Private Individuals,35-44,Friesland,2023-08-06,Offensive,2025-02-25,Y,Web,30981.63
+CUS-00553,PB,25-34,Noord-Holland,2016-03-15,Offensive,2026-03-10,N,App,728116.22
+CUS-00554,Private Individuals,35-44,Noord-Holland,2019-10-21,Neutral,2020-08-14,N,App,3081.9
+CUS-00555,Private Individuals,25-34,Friesland,2021-12-09,Defensive,2022-07-18,N,App,7817.09
+CUS-00556,Business Banking,25-34,Noord-Brabant,2022-03-26,Moderately offensive,2026-01-11,Y,Web,44301.72
+CUS-00557,Private Individuals,55-64,Noord-Holland,2016-04-22,Defensive,2022-01-25,N,App,17397.54
+CUS-00558,Private Individuals,45-54,Overijssel,2015-06-13,Neutral,2022-02-06,N,App,4746.93
+CUS-00559,Private Individuals,55-64,Utrecht,2021-05-04,Offensive,2024-09-11,Y,Web,5686.18
+CUS-00560,Private Individuals,55-64,Noord-Holland,2018-03-21,Offensive,2021-07-01,Y,App,4493.28
+CUS-00561,Private Individuals,25-34,Zeeland,2022-09-26,Moderately offensive,2022-09-29,Y,App,3971.47
+CUS-00562,Business Banking,65+,Gelderland,2019-10-02,Moderately defensive,2020-07-23,Y,Web,90886.12
+CUS-00563,Private Individuals,25-34,Gelderland,2025-05-17,Defensive,2026-04-07,Y,App,29495.34
+CUS-00564,Private Individuals,55-64,Utrecht,2015-01-01,Moderately offensive,2019-10-15,N,App,3916.76
+CUS-00565,Private Banking,25-34,Limburg,2015-08-15,Moderately defensive,2023-03-30,Y,Web,980354.68
+CUS-00566,Private Individuals,55-64,Gelderland,2021-03-11,Offensive,2025-03-08,Y,App,27251.99
+CUS-00567,Private Banking,45-54,Limburg,2015-08-19,Defensive,2017-08-28,N,App,312497.12
+CUS-00568,Business Banking,18-24,Groningen,2024-08-19,Moderately offensive,2026-09-07,Y,App,38838.77
+CUS-00569,Private Individuals,45-54,Noord-Brabant,2019-03-02,Moderately offensive,2024-01-01,Y,App,6856.24
+CUS-00570,Private Individuals,55-64,Noord-Brabant,2022-03-18,Moderately defensive,2023-04-01,N,Web,4310.88
+CUS-00571,Private Individuals,55-64,Drenthe,2017-06-01,Neutral,2023-07-07,N,App,13390.5
+CUS-00572,Private Individuals,45-54,Drenthe,2014-07-30,Defensive,2018-09-04,N,App,87759.31
+CUS-00573,Business Banking,25-34,Gelderland,2018-06-07,Moderately offensive,2019-10-03,Y,App,63933.74
+CUS-00574,Private Individuals,45-54,Friesland,2022-12-18,Neutral,2025-09-13,N,App,69487.46
+CUS-00575,Private Individuals,35-44,Utrecht,2020-10-01,Moderately offensive,2023-05-08,Y,App,10307.72
+CUS-00576,Business Banking,35-44,Zeeland,2023-01-24,Moderately defensive,2025-02-05,Y,Advisor,37699.64
+CUS-00577,Private Individuals,35-44,Gelderland,2024-03-19,Moderately defensive,2025-06-29,N,App,4878.12
+CUS-00578,Private Individuals,35-44,Zeeland,2018-06-03,Defensive,2024-05-20,Y,Web,49893.27
+CUS-00579,Private Individuals,35-44,Flevoland,2022-06-24,Moderately offensive,2022-10-31,Y,Advisor,6043.91
+CUS-00580,Private Individuals,25-34,Zuid-Holland,2022-10-31,Neutral,2024-10-11,Y,App,26377.02
+CUS-00581,Private Banking,45-54,Friesland,2024-03-20,Neutral,2026-02-07,Y,App,48661.42
+CUS-00582,Private Individuals,65+,Zuid-Holland,2018-12-09,Defensive,2019-03-15,Y,Advisor,22768.99
+CUS-00583,Private Individuals,18-24,Friesland,2015-12-23,Moderately offensive,2017-02-04,N,Web,3686.85
+CUS-00584,Private Individuals,18-24,Gelderland,2021-02-12,Offensive,2021-09-03,Y,Web,3144.19
+CUS-00585,Private Individuals,45-54,Friesland,2020-06-29,Moderately offensive,2021-05-18,N,Web,3953.52
+CUS-00586,Private Individuals,35-44,Noord-Brabant,2022-04-20,Neutral,2024-02-06,N,Web,1932.07
+CUS-00587,Private Individuals,55-64,Utrecht,2023-08-24,Moderately offensive,2024-05-30,Y,App,9593.82
+CUS-00588,Business Banking,55-64,Noord-Brabant,2015-10-17,Neutral,2020-07-14,Y,App,212380.81
+CUS-00589,Business Banking,55-64,Friesland,2014-12-27,Defensive,2017-02-14,Y,App,77311.91
+CUS-00590,Private Banking,18-24,Limburg,2015-02-18,Offensive,2017-02-11,Y,App,687187.7
+CUS-00591,Business Banking,25-34,Noord-Brabant,2026-05-12,Offensive,2026-08-09,Y,Web,27268.27
+CUS-00592,Business Banking,55-64,Groningen,2017-04-16,Moderately defensive,2024-04-26,N,Web,57874.27
+CUS-00593,Private Individuals,65+,Noord-Holland,2023-12-05,Defensive,2026-04-14,Y,Branch/phone,14106.77
+CUS-00594,Private Individuals,45-54,Noord-Holland,2026-01-26,Neutral,2026-04-05,Y,Advisor,4115.22
+CUS-00595,Business Banking,55-64,Noord-Brabant,2016-11-09,Defensive,2024-07-01,N,Branch/phone,58899.7
+CUS-00596,Private Individuals,65+,Limburg,2021-12-29,Moderately offensive,2023-10-17,Y,Branch/phone,3532.73
+CUS-00597,Private Individuals,35-44,Flevoland,2026-07-19,Offensive,2026-09-29,N,App,18826.86
+CUS-00598,Private Individuals,45-54,Groningen,2025-10-28,Moderately defensive,2026-03-22,Y,App,2158.02
+CUS-00599,Private Individuals,45-54,Noord-Brabant,2026-02-21,Moderately defensive,2026-09-20,Y,App,28115.15
+CUS-00600,Private Banking,35-44,Drenthe,2019-09-23,Moderately offensive,2021-10-14,Y,App,258134.87
+CUS-00601,Private Individuals,35-44,Gelderland,2021-10-20,Defensive,2023-05-17,Y,App,1064.15
+CUS-00602,Private Individuals,35-44,Noord-Holland,2021-11-24,Moderately defensive,2026-03-05,Y,App,10033.03
+CUS-00603,Private Individuals,35-44,Drenthe,2020-02-23,Moderately defensive,2025-03-27,N,Web,37392.07
+CUS-00604,Private Individuals,35-44,Gelderland,2016-08-09,Moderately defensive,2021-01-13,N,App,12369.39
+CUS-00605,Private Individuals,35-44,Zuid-Holland,2017-10-22,Neutral,2022-02-28,Y,App,11175.03
+CUS-00606,Private Individuals,25-34,Zuid-Holland,2016-11-23,Moderately offensive,2025-06-12,Y,Branch/phone,7503.25
+CUS-00607,Business Banking,18-24,Zeeland,2024-02-26,Moderately defensive,2026-03-09,Y,App,21414.04
+CUS-00608,Private Individuals,55-64,Zeeland,2019-08-31,Offensive,2022-06-18,N,Branch/phone,11762.58
+CUS-00609,Business Banking,35-44,Friesland,2016-03-12,Moderately offensive,2022-06-22,Y,Web,32842.46
+CUS-00610,Private Individuals,35-44,Noord-Holland,2016-02-03,Neutral,2018-01-01,Y,App,3059.91
+CUS-00611,Private Individuals,55-64,Flevoland,2021-03-16,EXPIRED,,N,Web,20022.57
+CUS-00612,Private Individuals,55-64,Gelderland,2023-05-09,Offensive,2025-02-09,Y,Web,17001.89
+CUS-00613,Private Individuals,35-44,Noord-Holland,2020-07-09,Neutral,2020-11-16,Y,Web,4695.77
+CUS-00614,Private Individuals,18-24,Utrecht,2016-07-17,Offensive,2023-09-09,N,App,15823.48
+CUS-00615,Private Individuals,45-54,Drenthe,2022-07-25,Moderately offensive,2023-03-17,Y,Advisor,171396.53
+CUS-00616,Private Individuals,55-64,Flevoland,2022-10-23,Neutral,2026-06-24,Y,App,7267.79
+CUS-00617,Private Individuals,65+,Noord-Brabant,2016-10-28,Moderately offensive,2023-01-10,Y,Web,22393.86
+CUS-00618,Private Individuals,35-44,Noord-Brabant,2019-07-08,Offensive,2025-06-29,N,Web,5700.48
+CUS-00619,Private Individuals,45-54,Zuid-Holland,2014-10-09,Offensive,2023-09-30,Y,App,13153.53
+CUS-00620,Private Individuals,55-64,Drenthe,2022-03-06,Neutral,2022-10-29,N,Web,4971.72
+CUS-00621,PB,55-64,Groningen,2026-08-23,Offensive,2026-10-30,Y,Web,151358.59
+CUS-00622,Private Individuals,65+,Drenthe,2023-01-13,Offensive,2025-05-06,Y,App,109126.02
+CUS-00623,Private Individuals,18-24,Groningen,2017-03-31,Defensive,2017-05-11,Y,Web,34782.6
+CUS-00624,Business Banking,65+,Noord-Holland,2020-07-26,Moderately defensive,2026-06-15,N,Branch/phone,28797.61
+CUS-00625,Private Individuals,55-64,Groningen,2017-07-06,Moderately offensive,2021-01-27,Y,App,7957.31
+CUS-00626,Business Banking,18-24,Overijssel,2021-01-22,Moderately defensive,2021-08-18,N,Web,51705.91
+CUS-00627,Private Individuals,55-64,Drenthe,2020-07-16,Moderately offensive,2024-02-01,Y,App,5545.36
+CUS-00628,Private Individuals,35-44,Noord-Brabant,2015-05-30,EXPIRED,,N,App,8423.0
+CUS-00629,Private Individuals,65+,Gelderland,2019-10-11,Offensive,2026-04-05,Y,Advisor,5583.59
+CUS-00630,Private Individuals,45-54,Zeeland,2022-07-06,Moderately offensive,2026-01-09,Y,Web,2230.66
+CUS-00631,Private Individuals,35-44,Friesland,2026-04-10,,,Y,Branch/phone,8505.58
+CUS-00632,Business Banking,45-54,Noord-Holland,2019-02-05,EXPIRED,,Y,Advisor,14723.15
+CUS-00633,Private Banking,65+,Drenthe,2014-04-01,Moderately defensive,2017-09-13,Y,App,133969.2
+CUS-00634,Private Individuals,35-44,Drenthe,2014-02-10,Moderately offensive,2015-08-03,N,App,7366.32
+CUS-00635,Business Banking,35-44,Zeeland,2014-06-24,Defensive,2017-01-14,Y,Advisor,30986.75
+CUS-00636,Private Individuals,65+,Drenthe,2022-02-01,Moderately defensive,2022-11-03,Y,Web,27493.97
+CUS-00637,Private Individuals,55-64,Gelderland,2025-05-14,Offensive,2025-05-22,Y,App,4654.68
+CUS-00638,Private Individuals,35-44,Gelderland,2017-10-29,Moderately offensive,2024-02-20,Y,Web,1894.84
+CUS-00639,Business Banking,65+,Drenthe,2026-08-29,Neutral,2026-10-03,N,App,231913.17
+CUS-00640,Private Individuals,35-44,Gelderland,2021-08-16,Moderately offensive,2025-09-16,N,App,8866.04
+CUS-00641,Business Banking,45-54,Gelderland,2018-01-12,Offensive,2018-02-25,Y,Advisor,8264.67
+CUS-00642,Private Individuals,55-64,Flevoland,2015-12-19,Defensive,2023-05-26,N,Web,5428.28
+CUS-00643,Private Individuals,45-54,Noord-Brabant,2026-09-23,Moderately offensive,2026-11-26,Y,Web,4671.8
+CUS-00644,Private Banking,55-64,Groningen,2020-02-14,Moderately offensive,2025-10-23,Y,Branch/phone,81818.62
+CUS-00645,Private Individuals,65+,Noord-Holland,2022-02-22,Offensive,2025-03-04,Y,App,3378.48
+CUS-00646,Private Individuals,35-44,Flevoland,2017-07-30,Neutral,2022-11-07,Y,App,3181.73
+CUS-00647,Private Individuals,45-54,Zeeland,2016-04-15,Offensive,2026-11-10,Y,Web,3707.66
+CUS-00648,Business Banking,18-24,Groningen,2015-07-25,Moderately offensive,2025-02-14,N,App,51496.35
+CUS-00649,Private Individuals,35-44,Drenthe,2017-07-19,Defensive,2021-06-05,Y,App,10650.6
+CUS-00650,Private Banking,65+,Overijssel,2015-09-06,Moderately defensive,2024-10-04,Y,App,103920.94
+CUS-00651,Private Individuals,25-34,Zeeland,2022-11-27,Moderately offensive,2024-10-30,N,App,5784.74
+CUS-00652,Business Banking,55-64,Overijssel,2019-08-03,Defensive,2023-12-03,N,App,77869.07
+CUS-00653,Business Banking,35-44,Groningen,2022-04-14,Moderately defensive,2022-04-30,N,Web,15551.33
+CUS-00654,Private Individuals,65+,Flevoland,2020-11-08,Moderately defensive,2023-07-04,Y,Branch/phone,57027.63
+CUS-00655,Private Individuals,45-54,Flevoland,2019-03-20,Moderately defensive,2023-08-29,Y,App,8491.82
+CUS-00656,Private Individuals,45-54,Zuid-Holland,2022-08-21,Neutral,2024-05-17,Y,App,7359.09
+CUS-00657,Private Individuals,18-24,Zuid-Holland,2016-06-25,Moderately offensive,2019-02-14,Y,Advisor,5965.7
+CUS-00658,Private Individuals,45-54,Flevoland,2014-08-28,Moderately defensive,2024-10-08,N,Web,6561.61
+CUS-00659,Private Individuals,65+,Limburg,2022-05-13,Defensive,2023-07-12,Y,App,9104.15
+CUS-00660,Private Individuals,65+,Zuid-Holland,2024-01-19,Moderately offensive,2026-11-20,N,App,2900.02
+CUS-00661,Private Individuals,65+,Gelderland,2016-01-31,Moderately offensive,2020-05-22,N,App,149551.73
+CUS-00662,Private Banking,55-64,Gelderland,2026-05-27,Moderately offensive,2026-06-26,N,App,347603.55
+CUS-00663,Private Individuals,65+,Friesland,2014-05-31,Defensive,2019-08-06,Y,Advisor,8942.27
+CUS-00664,Private Individuals,35-44,Noord-Brabant,2017-02-08,Moderately offensive,2023-07-26,Y,App,12513.64
+CUS-00665,Private Individuals,35-44,Limburg,2021-03-05,Offensive,2025-02-14,Y,Web,15127.33
+CUS-00666,Private Individuals,35-44,Friesland,2020-12-20,Moderately offensive,2021-06-02,Y,Web,11390.77
+CUS-00667,Business Banking,25-34,Groningen,2024-03-18,Offensive,2024-04-25,N,Advisor,15828.67
+CUS-00668,Private Individuals,65+,Limburg,2020-02-13,Defensive,2020-02-16,Y,Advisor,43324.07
+CUS-00669,Private Individuals,25-34,Overijssel,2016-03-13,Neutral,2022-11-20,N,Advisor,13893.58
+CUS-00670,Private Individuals,18-24,Noord-Brabant,2015-03-29,EXPIRED,,Y,App,32819.88
+CUS-00671,Private Individuals,55-64,Friesland,2014-12-15,Moderately offensive,2015-08-22,N,Advisor,19079.25
+CUS-00672,Private Individuals,25-34,Noord-Brabant,2025-08-11,Moderately defensive,2026-06-27,Y,Web,29824.9
+CUS-00673,Private Individuals,18-24,Friesland,2014-07-21,Moderately offensive,2024-05-10,Y,Branch/phone,5542.36
+CUS-00674,Business Banking,55-64,Zuid-Holland,2017-01-18,Neutral,2026-01-31,Y,App,43527.23
+CUS-00675,Private Individuals,65+,Groningen,2015-06-25,EXPIRED,,N,App,4864.57
+CUS-00676,PB,45-54,Friesland,2024-04-13,Moderately defensive,2024-07-01,N,Advisor,17935.97
+CUS-00677,Private Individuals,55-64,Noord-Holland,2019-04-16,Moderately offensive,2024-02-28,Y,Advisor,87685.49
+CUS-00678,Private Individuals,45-54,Overijssel,2026-05-03,Offensive,2026-08-19,Y,Web,8776.3
+CUS-00679,Private Individuals,35-44,Flevoland,2018-04-16,Moderately defensive,2020-07-27,Y,App,30877.31
+CUS-00680,Private Individuals,55-64,Friesland,2017-07-18,Moderately defensive,2019-07-18,N,App,18879.61
+CUS-00681,Private Banking,65+,Drenthe,2014-05-01,Neutral,2024-09-05,Y,App,115360.4
+CUS-00682,Business Banking,55-64,Limburg,2016-08-03,,,Y,App,48695.3
+CUS-00683,Business Banking,25-34,Friesland,2021-03-15,Moderately offensive,2022-02-16,Y,App,70394.88
+CUS-00684,Private Individuals,18-24,Zuid-Holland,2025-12-04,Moderately offensive,2026-11-24,Y,App,18500.42
+CUS-00685,Private Individuals,65+,Noord-Holland,2024-05-08,Offensive,2025-07-17,N,Web,16652.81
+CUS-00686,Private Individuals,18-24,Overijssel,2023-01-18,Offensive,2024-09-18,Y,Web,6418.0
+CUS-00687,Private Individuals,25-34,Drenthe,2020-07-23,EXPIRED,,Y,App,4919.62
+CUS-00688,Private Individuals,25-34,Zeeland,2026-08-06,Moderately defensive,2026-09-28,Y,App,3805.17
+CUS-00689,Private Individuals,65+,Noord-Brabant,2019-11-10,Neutral,2022-06-25,Y,App,6081.94
+CUS-00690,Private Individuals,35-44,Gelderland,2015-07-25,Moderately defensive,2022-06-28,Y,Advisor,6216.51
+CUS-00691,Business Banking,25-34,Noord-Holland,2025-12-14,Defensive,2025-12-16,N,Advisor,38861.28
+CUS-00692,Private Individuals,18-24,Zeeland,2022-06-04,Moderately defensive,2024-08-01,Y,App,16258.05
+CUS-00693,Private Individuals,65+,Overijssel,2019-09-08,Offensive,2021-11-30,Y,Advisor,8048.96
+CUS-00694,PRIVATE_BANKING,45-54,Limburg,2015-03-10,Neutral,2024-08-29,Y,App,816150.74
+CUS-00695,Private Individuals,55-64,Limburg,2020-08-04,Moderately defensive,2024-01-25,Y,App,5475.21
+CUS-00696,PRIVATE_BANKING,65+,Zuid-Holland,2026-04-26,Neutral,2026-07-12,Y,App,192718.71
+CUS-00697,Private Banking,35-44,Utrecht,2015-07-20,Moderately defensive,2024-10-17,Y,Web,106881.72
+CUS-00698,PB,45-54,Utrecht,2021-10-06,Moderately offensive,2025-02-08,N,Branch/phone,432454.84
+CUS-00699,PRIVATE_BANKING,45-54,Zeeland,2021-05-17,Neutral,2022-03-19,N,App,70223.8
+CUS-00700,Private Individuals,35-44,Noord-Brabant,2025-06-13,Moderately offensive,2026-06-04,Y,App,6082.23
+CUS-00701,Private Individuals,18-24,Limburg,2024-12-28,Neutral,2025-08-29,Y,App,13696.87
+CUS-00702,Private Individuals,65+,Zeeland,2014-12-27,Offensive,2026-09-24,N,App,5921.27
+CUS-00703,Private Individuals,35-44,Flevoland,2023-07-28,Moderately offensive,2025-09-02,Y,App,15506.81
+CUS-00704,Private Individuals,25-34,Utrecht,2014-05-17,Offensive,2021-07-01,Y,Web,5287.31
+CUS-00705,Private Individuals,25-34,Zuid-Holland,2025-12-17,Offensive,2026-02-06,Y,App,9010.3
+CUS-00706,Private Individuals,55-64,Drenthe,2016-01-29,,,N,App,2133.44
+CUS-00707,Business Banking,45-54,Flevoland,2023-05-07,Moderately offensive,2026-09-29,N,App,121466.51
+CUS-00708,Private Individuals,35-44,Zeeland,2025-08-04,Neutral,2025-08-30,N,App,9760.77
+CUS-00709,Private Individuals,35-44,Groningen,2024-07-14,Moderately offensive,2026-10-29,Y,Web,7209.53
+CUS-00710,Private Individuals,65+,Noord-Holland,2020-07-22,,,Y,Branch/phone,36623.47
+CUS-00711,Private Individuals,55-64,Zeeland,2026-03-15,Defensive,2026-05-29,N,App,12939.14
+CUS-00712,Private Individuals,25-34,Friesland,2022-10-12,Moderately offensive,2026-10-16,N,App,5960.01
+CUS-00713,Private Banking,25-34,Flevoland,2021-12-27,Neutral,2023-07-02,Y,Branch/phone,769057.44
+CUS-00714,Private Individuals,35-44,Noord-Brabant,2017-12-27,Offensive,2019-03-02,Y,Web,14506.64
+CUS-00715,Private Individuals,25-34,Drenthe,2023-06-21,Moderately offensive,2025-04-08,Y,App,11236.52
+CUS-00716,PB,55-64,Drenthe,2023-05-23,Moderately offensive,2024-09-13,Y,App,64760.33
+CUS-00717,Business Banking,25-34,Gelderland,2014-12-29,Moderately defensive,2018-06-20,Y,Advisor,30992.0
+CUS-00718,Private Individuals,55-64,Friesland,2014-01-20,Defensive,2018-05-08,Y,App,18100.01
+CUS-00719,Business Banking,55-64,Groningen,2020-06-23,Defensive,2026-04-07,N,App,94356.26
+CUS-00720,Private Individuals,55-64,Drenthe,2017-12-19,Moderately defensive,2022-03-28,Y,App,22390.5
+CUS-00721,Private Individuals,45-54,Friesland,2020-02-27,Moderately offensive,2023-04-11,N,App,103010.49
+CUS-00722,Private Banking,25-34,Flevoland,2026-02-04,Neutral,2026-09-21,N,Advisor,365015.25
+CUS-00723,Business Banking,35-44,Friesland,2020-07-18,Offensive,2025-09-04,Y,App,23786.87
+CUS-00724,Private Individuals,25-34,Utrecht,2016-02-06,Offensive,2017-11-16,N,App,24172.49
+CUS-00725,Private Individuals,55-64,Friesland,2022-09-18,Neutral,2026-04-12,Y,App,21915.13
+CUS-00726,Private Individuals,55-64,Drenthe,2016-08-25,Neutral,2026-08-01,Y,Web,4964.66
+CUS-00727,Private Individuals,45-54,Noord-Brabant,2023-10-18,Moderately defensive,2026-01-05,Y,Web,2236.47
+CUS-00728,Private Individuals,25-34,Flevoland,2016-06-24,Moderately offensive,2017-12-11,N,Web,2704.28
+CUS-00729,Private Individuals,65+,Drenthe,2022-04-01,Defensive,2026-03-05,N,Web,19330.63
+CUS-00730,Private Individuals,35-44,Noord-Brabant,2018-01-08,Moderately offensive,2026-06-18,Y,App,147048.08
+CUS-00731,Private Individuals,18-24,Flevoland,2022-06-18,Moderately defensive,2023-06-19,Y,Web,11916.23
+CUS-00732,Private Individuals,25-34,Limburg,2019-03-27,Moderately defensive,2022-07-06,N,Web,6813.27
+CUS-00733,Private Individuals,65+,Groningen,2016-01-07,Defensive,2019-09-15,Y,App,14791.79
+CUS-00734,Private Individuals,35-44,Noord-Holland,2018-05-20,Moderately defensive,2024-12-01,N,Advisor,3569.62
+CUS-00735,Private Individuals,55-64,Zuid-Holland,2022-04-15,Offensive,2026-08-13,N,App,12986.2
+CUS-00736,Private Individuals,35-44,Gelderland,2016-06-13,Moderately offensive,2023-12-09,Y,Branch/phone,4099.31
+CUS-00737,Private Individuals,35-44,Groningen,2017-03-03,,,Y,App,8429.29
+CUS-00738,Business Banking,18-24,Friesland,2025-03-08,Moderately defensive,2025-10-03,Y,App,20382.0
+CUS-00739,Private Banking,45-54,Limburg,2023-03-02,Defensive,2024-11-03,Y,App,87811.23
+CUS-00740,Private Individuals,45-54,Gelderland,2014-02-15,Moderately defensive,2020-05-16,N,Branch/phone,1752.31
+CUS-00741,Private Individuals,25-34,Limburg,2014-08-12,Offensive,2025-07-13,Y,App,3178.72
+CUS-00742,Private Individuals,35-44,Limburg,2021-11-11,Moderately defensive,2022-07-09,Y,Web,15654.55
+CUS-00743,Private Individuals,45-54,Groningen,2020-03-15,Offensive,2023-06-27,Y,App,3496.97
+CUS-00744,Private Individuals,35-44,Drenthe,2020-02-10,Moderately defensive,2020-03-29,Y,App,39529.62
+CUS-00745,Private Individuals,65+,Limburg,2024-07-02,Moderately offensive,2025-11-10,Y,Branch/phone,3722.95
+CUS-00746,Private Individuals,55-64,Drenthe,2015-12-10,Moderately defensive,2018-07-03,N,App,914.69
+CUS-00747,Private Individuals,45-54,Groningen,2022-12-11,,,Y,App,18868.88
+CUS-00748,Private Banking,25-34,Overijssel,2025-10-10,Moderately offensive,2026-08-05,N,App,40976.39
+CUS-00749,Private Individuals,45-54,Overijssel,2017-11-29,,,Y,App,16330.27
+CUS-00750,Private Banking,25-34,Noord-Holland,2018-05-17,Defensive,2018-08-13,N,App,264610.13
+CUS-00751,Private Individuals,55-64,Flevoland,2017-06-21,Moderately defensive,2017-11-29,Y,App,17506.09
+CUS-00752,Private Individuals,35-44,Drenthe,2017-06-30,Moderately defensive,2018-08-31,N,App,218868.34
+CUS-00753,Private Individuals,35-44,Friesland,2019-08-03,Offensive,2021-11-16,N,Advisor,9556.24
+CUS-00754,Private Individuals,25-34,Limburg,2015-06-09,Offensive,2021-01-26,N,Advisor,4815.53
+CUS-00755,Private Individuals,35-44,Zuid-Holland,2021-06-02,Moderately defensive,2026-06-07,Y,Web,12886.42
+CUS-00756,Private Individuals,35-44,Limburg,2014-01-30,Defensive,2024-09-07,N,App,1927.92
+CUS-00757,Business Banking,55-64,Noord-Holland,2024-05-04,Moderately defensive,2025-03-21,Y,Web,45433.53
+CUS-00758,Business Banking,65+,Noord-Brabant,2025-10-07,Moderately offensive,2026-01-07,Y,App,50769.38
+CUS-00759,Private Individuals,55-64,Drenthe,2021-02-23,Offensive,2025-08-31,Y,App,2008.87
+CUS-00760,Private Individuals,45-54,Noord-Holland,2021-06-29,Defensive,2023-06-08,Y,App,31867.47
+CUS-00761,Business Banking,18-24,Flevoland,2021-05-26,Defensive,2023-11-20,N,App,45074.76
+CUS-00762,Business Banking,55-64,Gelderland,2017-03-25,,,N,App,22329.61
+CUS-00763,Private Individuals,25-34,Zuid-Holland,2024-05-08,Defensive,2026-10-23,N,Web,8236.33
+CUS-00764,Private Individuals,65+,Noord-Holland,2022-11-17,Defensive,2022-11-26,N,Web,4046.17
+CUS-00765,Private Individuals,65+,Zeeland,2017-05-07,Moderately defensive,2017-08-16,Y,Web,9216.46
+CUS-00766,Private Individuals,35-44,Limburg,2024-05-05,Moderately defensive,2025-11-02,N,Branch/phone,13902.36
+CUS-00767,Private Individuals,65+,Noord-Holland,2025-05-18,Moderately offensive,2026-09-12,Y,Branch/phone,16425.29
+CUS-00768,Private Individuals,65+,Zeeland,2017-04-19,Moderately defensive,2026-07-07,N,App,14747.44
+CUS-00769,Private Individuals,45-54,Zeeland,2026-07-13,Offensive,2026-07-28,Y,App,3240.73
+CUS-00770,Private Individuals,25-34,Noord-Brabant,2018-01-07,Moderately offensive,2023-06-10,Y,Branch/phone,11636.76
+CUS-00771,Private Individuals,55-64,Noord-Brabant,2025-06-20,Neutral,2025-11-06,Y,Advisor,8567.75
+CUS-00772,Private Individuals,35-44,Flevoland,2016-05-01,Defensive,2024-11-23,N,App,6443.46
+CUS-00773,Business Banking,18-24,Flevoland,2020-09-07,Moderately offensive,2022-12-27,Y,Advisor,76203.31
+CUS-00774,Private Individuals,18-24,Groningen,2020-04-30,Offensive,2024-09-09,Y,Web,1406.85
+CUS-00775,Private Individuals,45-54,Limburg,2018-11-28,Neutral,2020-02-09,Y,App,5225.11
+CUS-00776,Private Banking,35-44,Noord-Brabant,2015-05-17,Moderately offensive,2022-12-21,N,Web,72237.87
+CUS-00777,Private Individuals,25-34,Noord-Brabant,2020-11-25,Neutral,2026-04-18,Y,App,7803.19
+CUS-00778,Private Banking,65+,Friesland,2020-12-05,Defensive,2025-06-15,N,App,179059.5
+CUS-00779,Private Individuals,55-64,Zuid-Holland,2023-10-20,Defensive,2024-10-20,Y,App,15891.14
+CUS-00780,Private Banking,55-64,Zeeland,2021-02-12,Moderately offensive,2026-10-05,Y,App,153201.33
+CUS-00781,Private Individuals,65+,Overijssel,2025-04-17,Neutral,2026-07-30,N,App,2867.91
+CUS-00782,Private Individuals,35-44,Overijssel,2025-02-05,Moderately offensive,2026-04-05,Y,App,6019.92
+CUS-00783,Private Individuals,18-24,Noord-Brabant,2019-08-09,Moderately defensive,2022-08-04,Y,App,12711.26
+CUS-00784,Business Banking,65+,Limburg,2021-02-04,Offensive,2021-08-18,N,Web,141684.27
+CUS-00785,Private Individuals,35-44,Drenthe,2014-08-21,Neutral,2021-03-22,N,App,3422.77
+CUS-00786,Private Individuals,25-34,Zuid-Holland,2018-11-13,Defensive,2026-04-20,Y,App,3967.57
+CUS-00787,Private Individuals,25-34,Limburg,2023-12-07,EXPIRED,,Y,App,13534.35
+CUS-00788,Business Banking,45-54,Noord-Brabant,2017-01-15,Moderately offensive,2026-02-12,Y,App,101726.29
+CUS-00789,Private Individuals,25-34,Gelderland,2018-02-02,Neutral,2021-03-15,Y,App,5313.62
+CUS-00790,Private Individuals,45-54,Limburg,2020-08-16,Moderately offensive,2024-04-05,Y,App,24382.97
+CUS-00791,Business Banking,18-24,Drenthe,2022-10-04,Moderately defensive,2025-12-27,Y,App,8644.91
+CUS-00792,Private Individuals,45-54,Friesland,2020-10-31,Moderately offensive,2026-06-15,Y,Web,10436.44
+CUS-00793,Private Individuals,45-54,Zeeland,2017-12-28,Neutral,2020-05-21,N,Web,9378.47
+CUS-00794,Private Individuals,35-44,Utrecht,2016-10-11,Moderately offensive,2024-12-15,Y,App,8950.75
+CUS-00795,Private Individuals,65+,Friesland,2026-06-04,Offensive,2026-08-05,Y,Branch/phone,36891.74
+CUS-00796,Private Individuals,55-64,Zeeland,2017-02-14,Offensive,2018-03-27,N,Web,12503.77
+CUS-00797,Private Individuals,35-44,Zuid-Holland,2019-11-25,Neutral,2024-10-02,Y,App,3654.03
+CUS-00798,Private Individuals,55-64,Noord-Holland,2015-10-05,Moderately defensive,2019-12-19,Y,App,11941.25
+CUS-00799,Private Individuals,35-44,Friesland,2019-09-18,Neutral,2026-09-27,Y,Web,8438.2
+CUS-00800,Private Individuals,55-64,Overijssel,2015-05-09,Offensive,2020-04-16,N,App,27925.27
+CUS-00801,Private Individuals,45-54,Utrecht,2014-09-23,Moderately offensive,2024-06-16,N,Web,57742.98
+CUS-00802,Private Individuals,25-34,Zuid-Holland,2025-08-25,Neutral,2025-09-13,Y,App,19581.4
+CUS-00803,Private Individuals,25-34,Flevoland,2024-01-17,Neutral,2026-11-27,Y,Web,12715.68
+CUS-00804,Private Individuals,35-44,Noord-Brabant,2022-08-16,Offensive,2025-10-14,Y,Advisor,19422.57
+CUS-00805,Private Individuals,25-34,Limburg,2016-01-03,Offensive,2020-05-24,Y,App,2142.08
+CUS-00806,PRIVATE_BANKING,65+,Groningen,2019-07-01,Defensive,2024-11-17,N,App,506503.36
+CUS-00807,Private Individuals,35-44,Friesland,2014-03-08,Defensive,2020-03-26,Y,Web,2269.96
+CUS-00808,Private Individuals,45-54,Noord-Brabant,2017-04-15,Neutral,2022-12-22,Y,Advisor,1731.23
+CUS-00809,Private Individuals,65+,Friesland,2020-01-26,Defensive,2023-12-21,N,Advisor,991.94
+CUS-00810,Private Individuals,55-64,Friesland,2016-02-16,Moderately offensive,2019-02-13,N,App,7149.73
+CUS-00811,Business Banking,55-64,Zuid-Holland,2022-06-26,,,Y,App,70920.4
+CUS-00812,Private Individuals,35-44,Noord-Brabant,2023-12-01,Moderately offensive,2024-09-13,N,App,14627.15
+CUS-00813,Private Individuals,25-34,Overijssel,2014-01-09,Moderately offensive,2018-02-18,N,Web,4903.24
+CUS-00814,Private Individuals,35-44,Noord-Brabant,2021-07-03,Offensive,2023-12-14,N,App,28941.22
+CUS-00815,Business Banking,25-34,Zuid-Holland,2022-09-11,Neutral,2024-10-20,Y,App,21099.05
+CUS-00816,Private Banking,65+,Zeeland,2026-10-10,Moderately offensive,2026-10-12,N,Advisor,404966.16
+CUS-00817,Private Individuals,35-44,Friesland,2016-05-25,Moderately defensive,2020-04-11,Y,App,28673.72
+CUS-00818,Private Individuals,45-54,Friesland,2014-01-09,Offensive,2020-03-16,Y,App,2901.73
+CUS-00819,Private Individuals,45-54,Overijssel,2026-07-03,Offensive,2026-09-14,Y,App,18371.84
+CUS-00820,Private Individuals,45-54,Flevoland,2022-01-11,Moderately defensive,2023-09-04,N,App,13669.62
+CUS-00821,Private Individuals,65+,Friesland,2016-12-20,Moderately offensive,2020-03-14,N,App,8513.52
+CUS-00822,Private Individuals,55-64,Flevoland,2024-09-26,Defensive,2024-10-15,N,App,12652.44
+CUS-00823,Private Individuals,45-54,Gelderland,2018-11-26,Neutral,2022-07-16,Y,Branch/phone,16560.46
+CUS-00824,Private Individuals,25-34,Groningen,2016-09-27,Offensive,2016-12-22,Y,Branch/phone,4370.7
+CUS-00825,Business Banking,55-64,Flevoland,2024-06-12,Neutral,2026-08-04,Y,Web,53629.11
+CUS-00826,Private Individuals,35-44,Limburg,2024-08-08,Moderately offensive,2025-09-24,Y,App,13442.14
+CUS-00827,Private Individuals,35-44,Noord-Brabant,2023-03-18,Moderately defensive,2025-12-27,Y,Branch/phone,6488.32
+CUS-00828,Private Individuals,45-54,Utrecht,2023-10-26,Moderately offensive,2024-05-18,Y,Web,41901.54
+CUS-00829,Private Individuals,25-34,Friesland,2023-02-21,Neutral,2024-01-11,N,Web,11089.21
+CUS-00830,Private Individuals,55-64,Gelderland,2020-02-17,Moderately defensive,2021-04-23,N,Web,16902.96
+CUS-00831,Private Individuals,35-44,Noord-Brabant,2018-01-04,Moderately offensive,2024-10-22,Y,App,8851.52
+CUS-00832,Private Individuals,65+,Noord-Holland,2025-01-04,EXPIRED,,Y,App,1296.09
+CUS-00833,Business Banking,45-54,Noord-Brabant,2014-08-08,Defensive,2016-02-06,N,App,33113.66
+CUS-00834,Private Banking,35-44,Friesland,2018-09-20,Moderately offensive,2024-12-15,Y,Web,240595.21
+CUS-00835,Private Individuals,45-54,Noord-Brabant,2020-03-26,Defensive,2026-02-02,N,Advisor,13591.03
+CUS-00836,Private Individuals,18-24,Groningen,2017-11-24,Moderately offensive,2020-05-16,Y,Web,8507.34
+CUS-00837,Private Individuals,25-34,Overijssel,2015-05-22,Defensive,2019-02-22,N,App,6893.07
+CUS-00838,Private Individuals,35-44,Noord-Brabant,2019-07-16,Defensive,2025-11-19,Y,Web,35516.72
+CUS-00839,Private Individuals,55-64,Utrecht,2023-04-09,Offensive,2024-09-15,Y,App,85663.51
+CUS-00840,Private Individuals,35-44,Overijssel,2018-02-13,Moderately defensive,2024-06-02,Y,App,20179.08
+CUS-00841,Business Banking,45-54,Utrecht,2025-12-01,,,N,App,15838.28
+CUS-00842,Private Individuals,45-54,Utrecht,2024-10-11,Moderately defensive,2025-08-30,Y,Web,4803.42
+CUS-00843,Private Individuals,25-34,Noord-Holland,2024-08-09,Moderately offensive,2025-06-18,N,Advisor,7335.3
+CUS-00844,Business Banking,35-44,Drenthe,2019-04-11,Moderately offensive,2021-12-06,N,App,210223.19
+CUS-00845,Private Individuals,25-34,Noord-Brabant,2016-03-05,Moderately defensive,2026-01-10,Y,App,84166.85
+CUS-00846,Private Individuals,55-64,Groningen,2020-10-10,Defensive,2026-02-11,Y,App,5986.97
+CUS-00847,Private Individuals,45-54,Groningen,2024-09-19,Moderately offensive,2025-04-17,N,Advisor,16136.43
+CUS-00848,Business Banking,35-44,Gelderland,2015-02-24,Moderately offensive,2018-12-03,Y,App,25234.85
+CUS-00849,Private Individuals,65+,Utrecht,2017-07-27,Moderately offensive,2019-02-28,N,Web,5212.17
+CUS-00850,Private Individuals,65+,Flevoland,2026-06-30,Moderately defensive,2026-07-15,Y,App,4008.77
+CUS-00851,Private Individuals,35-44,Zeeland,2021-02-11,Moderately defensive,2022-10-27,N,App,4249.11
+CUS-00852,Private Individuals,25-34,Gelderland,2026-01-30,Moderately defensive,2026-09-27,Y,App,5087.27
+CUS-00853,Private Individuals,25-34,Noord-Holland,2015-12-24,Offensive,2026-08-08,N,Advisor,1921.61
+CUS-00854,Private Individuals,35-44,Friesland,2024-11-20,Moderately defensive,2025-02-11,Y,App,61395.22
+CUS-00855,Private Individuals,45-54,Flevoland,2014-07-31,Moderately offensive,2022-06-30,Y,App,12789.26
+CUS-00856,Private Individuals,35-44,Noord-Brabant,2017-09-11,Offensive,2022-07-03,Y,App,2751.5
+CUS-00857,Private Individuals,35-44,Noord-Brabant,2015-04-28,EXPIRED,,N,App,18833.25
+CUS-00858,Private Individuals,35-44,Zeeland,2014-03-13,Moderately defensive,2021-05-25,N,Web,6699.62
+CUS-00859,Private Banking,35-44,Noord-Brabant,2022-04-11,Defensive,2025-08-29,Y,Web,507170.88
+CUS-00860,Private Individuals,25-34,Utrecht,2020-09-08,Moderately offensive,2026-04-12,N,App,49711.5
+CUS-00861,Private Individuals,35-44,Zeeland,2026-02-03,Moderately defensive,2026-06-03,Y,App,16481.07
+CUS-00862,Private Individuals,25-34,Zuid-Holland,2014-11-10,Offensive,2021-08-08,Y,App,1048.1
+CUS-00863,Private Individuals,45-54,Flevoland,2016-11-24,Moderately offensive,2023-01-15,Y,Branch/phone,16401.97
+CUS-00864,Private Individuals,45-54,Zeeland,2026-10-18,Neutral,2026-11-01,Y,App,15360.16
+CUS-00865,Private Individuals,25-34,Noord-Holland,2022-02-04,Neutral,2024-04-20,Y,App,11702.47
+CUS-00866,Private Individuals,55-64,Overijssel,2015-10-14,Offensive,2026-10-03,Y,App,11437.76
+CUS-00867,Business Banking,25-34,Friesland,2016-03-31,Moderately offensive,2025-03-02,Y,App,89498.87
+CUS-00868,Private Individuals,65+,Utrecht,2019-06-04,EXPIRED,,Y,App,17386.15
+CUS-00869,Private Individuals,65+,Overijssel,2018-03-06,Moderately offensive,2026-03-30,Y,App,2364.78
+CUS-00870,Private Individuals,55-64,Zeeland,2016-12-28,EXPIRED,,Y,App,7101.17
+CUS-00871,Private Individuals,25-34,Flevoland,2024-01-15,Neutral,2025-05-03,Y,App,14649.33
+CUS-00872,Private Individuals,55-64,Gelderland,2016-09-17,Neutral,2023-04-27,N,App,8138.98
+CUS-00873,Private Individuals,55-64,Drenthe,2014-03-24,Defensive,2025-07-03,N,Web,6833.5
+CUS-00874,Business Banking,45-54,Drenthe,2022-09-03,Moderately offensive,2025-06-13,Y,App,23153.22
+CUS-00875,Private Individuals,35-44,Zuid-Holland,2018-04-24,Moderately offensive,2025-05-09,N,Web,218746.88
+CUS-00876,Private Individuals,35-44,Friesland,2017-09-04,Moderately defensive,2022-10-05,N,Web,17848.06
+CUS-00877,Private Individuals,65+,Noord-Holland,2018-09-10,Moderately offensive,2024-01-14,Y,App,23154.89
+CUS-00878,Private Individuals,45-54,Noord-Brabant,2019-11-05,Defensive,2022-09-04,Y,App,6229.64
+CUS-00879,Private Individuals,45-54,Zeeland,2021-01-27,Offensive,2021-09-08,Y,App,2306.08
+CUS-00880,Private Individuals,55-64,Gelderland,2025-05-11,Moderately offensive,2025-10-07,Y,Advisor,7833.6
+CUS-00881,Private Individuals,35-44,Noord-Holland,2021-07-14,Offensive,2022-07-03,N,Web,14337.26
+CUS-00882,Private Individuals,35-44,Noord-Brabant,2015-08-31,Neutral,2017-03-11,Y,Web,12241.15
+CUS-00883,Private Individuals,25-34,Groningen,2020-01-22,Moderately defensive,2021-04-11,Y,Web,2807.63
+CUS-00884,Private Individuals,45-54,Zeeland,2024-08-18,Moderately offensive,2025-01-29,Y,Branch/phone,9142.83
+CUS-00885,Private Banking,55-64,Flevoland,2024-04-22,Moderately offensive,2024-05-26,Y,App,99323.52
+CUS-00886,Private Individuals,55-64,Overijssel,2019-02-15,Moderately offensive,2019-09-05,N,Web,30990.99
+CUS-00887,Private Individuals,35-44,Gelderland,2024-08-10,Moderately offensive,2025-11-22,N,App,8872.5
+CUS-00888,Private Individuals,55-64,Utrecht,2024-08-12,Neutral,2024-12-27,Y,App,203089.67
+CUS-00889,Business Banking,65+,Overijssel,2025-07-11,Moderately offensive,2026-02-05,N,Advisor,38514.14
+CUS-00890,Private Individuals,25-34,Noord-Holland,2023-01-11,Offensive,2024-02-09,Y,App,10841.62
+CUS-00891,Private Individuals,45-54,Friesland,2024-03-04,Offensive,2024-03-24,N,App,11400.79
+CUS-00892,Private Individuals,55-64,Flevoland,2018-12-31,Neutral,2020-01-27,N,App,3914.02
+CUS-00893,Private Individuals,65+,Flevoland,2015-07-09,Moderately defensive,2019-04-08,Y,Advisor,9460.98
+CUS-00894,Private Individuals,45-54,Zeeland,2020-02-27,,,Y,Web,153127.97
+CUS-00895,Private Individuals,45-54,Groningen,2021-06-22,Defensive,2023-11-05,Y,App,5456.58
+CUS-00896,Private Individuals,18-24,Friesland,2016-05-17,Neutral,2023-06-17,N,Branch/phone,6248.35
+CUS-00897,Private Individuals,45-54,Gelderland,2016-04-28,Defensive,2016-12-15,Y,Web,7451.73
+CUS-00898,Private Individuals,55-64,Utrecht,2020-04-18,Neutral,2024-01-17,N,Web,14666.86
+CUS-00899,Private Individuals,45-54,Friesland,2015-03-27,Defensive,2019-12-18,Y,App,109263.86
+CUS-00900,Private Individuals,25-34,Groningen,2024-02-06,Moderately offensive,2026-01-29,N,Web,16314.18
+CUS-00901,Private Individuals,35-44,Zuid-Holland,2022-07-20,Neutral,2023-09-25,Y,App,1406.82
+CUS-00902,Private Individuals,25-34,Overijssel,2016-05-07,Offensive,2024-12-08,Y,Advisor,17760.34
+CUS-00903,Business Banking,55-64,Drenthe,2019-09-23,Offensive,2019-11-29,N,App,18439.19
+CUS-00904,Private Individuals,35-44,Limburg,2022-02-19,Defensive,2025-10-29,Y,App,14316.68
+CUS-00905,Private Individuals,45-54,Noord-Brabant,2014-12-04,Moderately offensive,2023-05-16,N,App,11576.49
+CUS-00906,Private Individuals,25-34,Friesland,2021-12-10,Moderately offensive,2026-08-21,Y,App,984.66
+CUS-00907,Business Banking,65+,Utrecht,2015-03-31,Moderately defensive,2026-01-13,N,App,14356.82
+CUS-00908,Private Individuals,18-24,Gelderland,2016-03-02,Moderately defensive,2021-03-24,Y,Advisor,16220.99
+CUS-00909,Private Individuals,18-24,Zuid-Holland,2017-04-30,Neutral,2024-10-06,Y,Advisor,39561.89
+CUS-00910,Private Individuals,18-24,Noord-Brabant,2019-01-21,Moderately offensive,2022-07-01,Y,App,11552.3
+CUS-00911,Private Individuals,25-34,Zeeland,2015-10-28,Moderately offensive,2019-12-05,N,Advisor,5108.57
+CUS-00912,Private Individuals,55-64,Zeeland,2019-12-25,Defensive,2025-03-11,Y,App,25665.43
+CUS-00913,Private Banking,65+,Zuid-Holland,2025-04-17,Moderately defensive,2026-05-16,N,App,308882.13
+CUS-00914,Private Individuals,65+,Utrecht,2019-09-24,Moderately offensive,2026-03-04,N,App,5608.59
+CUS-00915,Private Individuals,35-44,Zuid-Holland,2018-05-05,Defensive,2024-09-26,Y,App,9328.59
+CUS-00916,PRIVATE_BANKING,35-44,Noord-Brabant,2019-12-27,Defensive,2022-08-23,Y,Web,132874.03
+CUS-00917,Private Individuals,35-44,Noord-Brabant,2021-01-06,Moderately defensive,2021-05-19,Y,App,18707.15
+CUS-00918,Private Individuals,65+,Utrecht,2018-03-09,Moderately offensive,2026-07-29,Y,Web,18263.78
+CUS-00919,Business Banking,25-34,Flevoland,2016-05-25,Offensive,2023-10-06,Y,Advisor,23906.87
+CUS-00920,Private Individuals,65+,Flevoland,2019-08-28,Moderately defensive,2026-04-21,N,App,92499.0
+CUS-00921,Business Banking,25-34,Limburg,2024-08-04,Neutral,2025-11-28,N,App,21387.2
+CUS-00922,Private Individuals,18-24,Noord-Brabant,2015-03-03,Offensive,2026-04-18,Y,App,37660.08
+CUS-00923,Private Individuals,35-44,Flevoland,2018-05-09,Neutral,2020-03-16,N,Advisor,7523.62
+CUS-00924,Private Individuals,55-64,Drenthe,2020-03-20,Neutral,2026-08-25,N,Advisor,31425.85
+CUS-00925,Private Individuals,35-44,Noord-Brabant,2016-07-25,Moderately offensive,2023-08-06,N,App,191227.0
+CUS-00926,Private Individuals,35-44,Overijssel,2016-03-31,Moderately offensive,2025-08-22,Y,App,10445.58
+CUS-00927,Private Individuals,45-54,Limburg,2019-12-19,Neutral,2025-02-20,Y,App,4773.92
+CUS-00928,PRIVATE_BANKING,55-64,Zeeland,2023-04-01,Offensive,2024-04-17,N,Advisor,28735.72
+CUS-00929,Private Individuals,55-64,Flevoland,2023-02-17,Defensive,2026-09-30,Y,App,16614.81
+CUS-00930,Private Individuals,35-44,Friesland,2026-06-17,Neutral,2026-08-31,N,App,9161.35
+CUS-00931,Private Individuals,65+,Zeeland,2017-07-12,Neutral,2025-11-07,N,Advisor,14229.85
+CUS-00932,Private Individuals,45-54,Limburg,2017-02-16,Moderately defensive,2026-10-09,N,Web,11968.83
+CUS-00933,Private Individuals,35-44,Zuid-Holland,2020-12-26,Neutral,2025-08-27,N,App,7449.02
+CUS-00934,PB,45-54,Zeeland,2022-04-16,Defensive,2023-11-06,Y,App,104518.89
+CUS-00935,Private Individuals,18-24,Noord-Brabant,2020-01-25,Neutral,2024-05-31,N,Advisor,8686.78
+CUS-00936,Private Banking,55-64,Utrecht,2026-04-21,Moderately defensive,2026-07-15,N,App,339883.62
+CUS-00937,Private Individuals,65+,Noord-Brabant,2022-12-01,Moderately offensive,2026-09-06,N,App,12165.59
+CUS-00938,Private Individuals,35-44,Drenthe,2023-11-23,Neutral,2025-03-20,N,App,13084.31
+CUS-00939,Private Individuals,25-34,Groningen,2026-10-21,Defensive,2026-11-17,Y,Web,8326.75
+CUS-00940,Private Individuals,65+,Utrecht,2018-08-06,Offensive,2020-09-21,N,App,60381.19
+CUS-00941,Private Individuals,55-64,Groningen,2025-05-04,Defensive,2026-10-11,N,App,102022.0
+CUS-00942,Private Individuals,25-34,Flevoland,2024-10-13,Defensive,2026-11-18,Y,Web,11236.76
+CUS-00943,Private Individuals,18-24,Zuid-Holland,2018-07-01,Offensive,2024-12-22,Y,Advisor,26222.74
+CUS-00944,Private Individuals,65+,Zeeland,2020-04-24,Moderately defensive,2020-11-23,N,Web,21341.49
+CUS-00945,Private Individuals,45-54,Zeeland,2019-01-20,Neutral,2022-04-15,Y,Web,3142.24
+CUS-00946,Private Individuals,55-64,Gelderland,2025-03-21,Offensive,2025-04-13,N,Advisor,11808.72
+CUS-00947,Private Individuals,25-34,Groningen,2016-01-10,Neutral,2020-08-20,Y,App,3274.93
+CUS-00948,Private Individuals,65+,Drenthe,2021-05-24,Offensive,2026-07-13,N,App,9762.19
+CUS-00949,Business Banking,45-54,Overijssel,2019-12-11,Moderately offensive,2022-08-13,Y,App,19431.95
+CUS-00950,Private Individuals,45-54,Zuid-Holland,2024-03-20,Defensive,2025-03-19,Y,App,18167.36
+CUS-00951,Private Individuals,25-34,Limburg,2020-10-30,Moderately defensive,2025-02-23,Y,App,7996.03
+CUS-00952,Private Individuals,45-54,Noord-Brabant,2018-01-29,Moderately defensive,2020-09-24,Y,App,20968.32
+CUS-00953,Private Individuals,65+,Drenthe,2021-12-10,Moderately defensive,2026-05-11,Y,App,10866.42
+CUS-00954,Private Individuals,45-54,Flevoland,2016-06-21,Offensive,2019-05-24,Y,Advisor,7980.64
+CUS-00955,Private Individuals,35-44,Zeeland,2022-07-21,Moderately offensive,2026-09-22,Y,App,2976.78
+CUS-00956,Private Individuals,65+,Groningen,2014-08-12,Moderately defensive,2025-07-03,N,App,6443.89
+CUS-00957,Private Individuals,18-24,Drenthe,2024-11-20,Neutral,2026-01-04,Y,App,27321.73
+CUS-00958,Private Individuals,45-54,Drenthe,2025-03-09,Offensive,2026-02-26,N,Web,14587.5
+CUS-00959,Private Individuals,65+,Drenthe,2023-01-14,Neutral,2025-03-22,N,App,7494.82
+CUS-00960,Private Banking,18-24,Utrecht,2022-02-19,Defensive,2023-01-24,Y,Web,27716.73
+CUS-00961,Private Individuals,45-54,Gelderland,2014-10-15,Offensive,2017-04-20,N,Advisor,4048.21
+CUS-00962,Private Individuals,35-44,Zuid-Holland,2015-06-12,Neutral,2017-07-24,Y,App,2939.12
+CUS-00963,Private Individuals,35-44,Groningen,2018-11-01,,,Y,App,5069.57
+CUS-00964,Private Individuals,35-44,Zeeland,2018-01-10,Offensive,2024-05-13,Y,App,103178.36
+CUS-00965,Private Banking,35-44,Utrecht,2023-10-26,Moderately defensive,2025-01-02,Y,App,279772.3
+CUS-00966,Private Individuals,35-44,Noord-Holland,2016-10-05,Neutral,2022-07-04,N,App,941.69
+CUS-00967,Private Individuals,35-44,Flevoland,2020-02-14,Defensive,2026-08-04,N,Web,5019.86
+CUS-00968,Private Individuals,65+,Friesland,2014-01-01,Defensive,2019-01-23,Y,App,11315.86
+CUS-00969,Private Banking,35-44,Drenthe,2026-02-22,Neutral,2026-09-24,Y,App,79413.25
+CUS-00970,Private Individuals,25-34,Flevoland,2017-03-25,Moderately offensive,2023-06-06,N,Web,13976.47
+CUS-00971,Private Individuals,65+,Noord-Brabant,2018-08-21,Moderately defensive,2026-07-22,Y,App,5360.95
+CUS-00972,Private Individuals,65+,Utrecht,2016-08-19,Neutral,2016-10-08,Y,App,16083.68
+CUS-00973,Private Individuals,65+,Flevoland,2025-01-27,Moderately offensive,2025-03-09,N,Web,5920.74
+CUS-00974,Business Banking,45-54,Zuid-Holland,2022-01-12,Offensive,2022-01-13,N,App,116258.82
+CUS-00975,Private Individuals,45-54,Overijssel,2016-04-01,Moderately offensive,2022-07-18,Y,Web,7285.81
+CUS-00976,Private Individuals,35-44,Gelderland,2017-05-17,Defensive,2018-03-16,N,Web,55276.71
+CUS-00977,Private Individuals,55-64,Noord-Brabant,2026-05-14,Moderately offensive,2026-05-30,N,App,7272.42
+CUS-00978,Private Individuals,35-44,Gelderland,2023-07-12,Neutral,2026-07-26,Y,Web,27622.56
+CUS-00979,Business Banking,65+,Noord-Brabant,2019-10-07,Moderately offensive,2020-11-20,N,Web,17443.19
+CUS-00980,Private Individuals,25-34,Friesland,2017-06-28,Defensive,2022-04-10,Y,App,1313.31
+CUS-00981,Private Banking,35-44,Flevoland,2019-01-06,Moderately defensive,2021-03-17,N,Branch/phone,202488.18
+CUS-00982,Private Individuals,45-54,Friesland,2014-03-04,Defensive,2019-02-16,Y,App,3865.21
+CUS-00983,Private Individuals,35-44,Limburg,2022-09-06,Offensive,2024-05-22,Y,Web,3852.25
+CUS-00984,Private Banking,25-34,Noord-Holland,2024-06-14,Moderately defensive,2025-05-13,Y,App,385161.14
+CUS-00985,Private Banking,45-54,Utrecht,2023-07-05,Moderately offensive,2024-06-15,N,App,77081.48
+CUS-00986,Private Individuals,65+,Zeeland,2026-03-16,Moderately defensive,2026-09-01,Y,App,167353.24
+CUS-00987,Private Individuals,45-54,Friesland,2024-07-11,Offensive,2025-03-14,Y,App,3090.51
+CUS-00988,Private Individuals,25-34,Drenthe,2017-12-31,Neutral,2019-01-23,N,Web,4640.81
+CUS-00989,Private Individuals,45-54,Flevoland,2014-01-29,Defensive,2019-04-09,N,Advisor,21477.03
+CUS-00990,Business Banking,35-44,Zeeland,2018-12-17,Defensive,2021-03-24,Y,Advisor,17385.45
+CUS-00991,Business Banking,45-54,Zuid-Holland,2017-09-09,Defensive,2026-06-18,Y,Advisor,39455.03
+CUS-00992,Business Banking,55-64,Utrecht,2026-02-02,Moderately defensive,2026-09-12,Y,App,57953.24
+CUS-00993,Private Individuals,55-64,Overijssel,2020-08-02,Neutral,2021-02-17,Y,Advisor,5600.56
+CUS-00994,Private Individuals,45-54,Friesland,2026-07-05,Moderately defensive,2026-09-02,Y,Web,208797.11
+CUS-00995,Private Individuals,65+,Flevoland,2014-12-13,Moderately offensive,2023-11-07,Y,App,23052.46
+CUS-00996,Private Individuals,18-24,Groningen,2020-08-09,Offensive,2026-11-15,Y,App,20864.22
+CUS-00997,Private Individuals,55-64,Noord-Holland,2017-11-30,Neutral,2025-12-25,N,App,4281.76
+CUS-00998,PRIVATE_BANKING,45-54,Flevoland,2018-11-09,Moderately defensive,2022-02-14,Y,App,122702.89
+CUS-00999,Private Individuals,45-54,Noord-Brabant,2026-05-04,Offensive,2026-06-15,Y,App,24256.78
+CUS-01000,Private Individuals,18-24,Groningen,2016-01-24,Neutral,2021-07-13,N,Web,2433.71
+CUS-01001,Business Banking,45-54,Gelderland,2026-06-26,Neutral,2026-10-28,Y,App,40079.04
+CUS-01002,Business Banking,45-54,Utrecht,2016-04-23,Neutral,2025-04-19,Y,App,75944.7
+CUS-01003,Private Individuals,25-34,Flevoland,2023-08-02,Defensive,2023-08-25,N,Advisor,1717.07
+CUS-01004,Private Individuals,25-34,Noord-Holland,2023-06-23,Moderately offensive,2024-12-01,N,Branch/phone,13572.43
+CUS-01005,Private Individuals,55-64,Overijssel,2014-06-09,,,N,App,102976.24
+CUS-01006,Private Individuals,35-44,Groningen,2019-11-07,Moderately offensive,2021-01-18,N,App,10749.0
+CUS-01007,Private Individuals,35-44,Limburg,2023-08-13,Moderately defensive,2026-10-16,Y,Advisor,49558.0
+CUS-01008,Private Individuals,35-44,Noord-Brabant,2015-04-30,Moderately offensive,2016-10-02,Y,Web,12398.3
+CUS-01009,Private Individuals,55-64,Zeeland,2019-12-16,Moderately defensive,2026-10-23,N,App,21888.59
+CUS-01010,Private Individuals,45-54,Limburg,2014-10-31,Moderately defensive,2021-05-19,N,Web,22252.44
+CUS-01011,Business Banking,25-34,Noord-Holland,2019-05-12,,,Y,App,16557.05
+CUS-01012,Private Individuals,45-54,Flevoland,2016-11-05,Defensive,2017-07-31,N,App,15383.06
+CUS-01013,Private Individuals,25-34,Utrecht,2015-05-26,Offensive,2022-07-22,N,Advisor,10667.37
+CUS-01014,Private Individuals,18-24,Overijssel,2016-07-22,Defensive,2017-10-22,Y,Web,14310.83
+CUS-01015,PRIVATE_BANKING,25-34,Zuid-Holland,2019-04-29,Moderately offensive,2022-09-22,Y,App,130706.99
+CUS-01016,Private Individuals,25-34,Zeeland,2014-10-17,Neutral,2026-08-16,Y,App,5057.95
+CUS-01017,Private Individuals,18-24,Flevoland,2026-09-05,Moderately defensive,2026-10-18,Y,Web,35981.76
+CUS-01018,Private Individuals,45-54,Noord-Brabant,2019-05-15,Neutral,2019-10-20,Y,Advisor,6451.36
+CUS-01019,Private Individuals,65+,Noord-Brabant,2018-10-06,Defensive,2023-11-25,N,App,8996.19
+CUS-01020,Private Individuals,45-54,Noord-Brabant,2021-05-14,Moderately offensive,2021-06-01,N,App,42745.23
+CUS-01021,Private Individuals,18-24,Zuid-Holland,2025-08-23,Offensive,2026-02-27,Y,App,33644.45
+CUS-01022,Private Individuals,35-44,Friesland,2014-03-20,Moderately defensive,2020-06-08,Y,Web,12607.64
+CUS-01023,Private Individuals,35-44,Noord-Holland,2015-12-02,Moderately offensive,2026-04-27,N,App,2663.26
+CUS-01024,Private Individuals,25-34,Noord-Brabant,2020-06-05,Moderately defensive,2023-04-19,N,App,5961.55
+CUS-01025,Private Individuals,45-54,Overijssel,2026-01-22,Offensive,2026-10-06,Y,App,200632.79
+CUS-01026,Private Individuals,65+,Zuid-Holland,2015-12-03,Offensive,2024-10-18,Y,App,15294.44
+CUS-01027,Private Individuals,25-34,Overijssel,2015-08-19,Moderately offensive,2026-01-28,Y,App,14419.78
+CUS-01028,Business Banking,45-54,Flevoland,2017-08-13,Defensive,2023-04-18,N,App,115258.58
+CUS-01029,Private Individuals,55-64,Zuid-Holland,2025-08-08,Offensive,2026-05-08,Y,Web,7329.49
+CUS-01030,Business Banking,35-44,Zuid-Holland,2025-10-07,Offensive,2026-01-02,Y,App,37507.16
+CUS-01031,PB,55-64,Overijssel,2019-03-21,Moderately offensive,2026-06-04,Y,App,280197.57
+CUS-01032,Private Individuals,35-44,Drenthe,2025-06-01,Neutral,2026-05-02,Y,Web,2935.05
+CUS-01033,Private Individuals,25-34,Zuid-Holland,2021-03-10,Offensive,2025-01-03,Y,App,8929.13
+CUS-01034,Private Individuals,25-34,Noord-Holland,2018-06-07,Offensive,2018-10-27,N,Web,15008.67
+CUS-01035,Business Banking,65+,Friesland,2017-12-08,Defensive,2019-07-01,N,App,43396.05
+CUS-01036,Private Individuals,18-24,Utrecht,2018-01-21,Moderately defensive,2023-06-03,N,Web,6862.87
+CUS-01037,Private Banking,25-34,Gelderland,2021-03-28,Moderately defensive,2026-10-01,N,App,84961.66
+CUS-01038,Private Individuals,35-44,Zuid-Holland,2019-10-12,,,N,App,3065.52
+CUS-01039,Private Individuals,35-44,Utrecht,2021-03-15,Defensive,2025-11-21,N,Branch/phone,60889.5
+CUS-01040,Private Individuals,65+,Noord-Brabant,2022-08-14,Neutral,2025-06-04,Y,App,24339.8
+CUS-01041,Private Individuals,45-54,Limburg,2017-04-22,Moderately offensive,2025-03-09,Y,App,18508.81
+CUS-01042,Private Individuals,65+,Utrecht,2026-05-27,Moderately defensive,2026-06-09,Y,Web,8834.05
+CUS-01043,Private Individuals,35-44,Limburg,2021-02-17,Neutral,2021-09-29,N,Web,15960.92
+CUS-01044,Business Banking,35-44,Friesland,2023-09-12,Moderately offensive,2026-06-23,Y,App,12055.22
+CUS-01045,Private Individuals,65+,Drenthe,2023-09-10,Offensive,2025-02-17,Y,Web,3794.85
+CUS-01046,Private Individuals,18-24,Noord-Holland,2016-06-06,Moderately defensive,2025-05-19,N,App,3369.12
+CUS-01047,Private Individuals,45-54,Limburg,2014-09-01,Moderately offensive,2023-07-19,N,App,8381.26
+CUS-01048,Private Individuals,35-44,Noord-Brabant,2025-05-10,Moderately offensive,2025-05-30,Y,Branch/phone,3514.0
+CUS-01049,Private Individuals,18-24,Flevoland,2021-07-18,Defensive,2026-09-08,Y,App,4574.42
+CUS-01050,Private Individuals,35-44,Utrecht,2017-03-28,Moderately offensive,2025-05-17,Y,Web,21609.14
+CUS-01051,Business Banking,45-54,Flevoland,2019-05-28,Moderately defensive,2020-08-01,N,Web,28933.16
+CUS-01052,Private Individuals,65+,Noord-Brabant,2019-09-19,Moderately offensive,2022-04-11,N,Web,6811.42
+CUS-01053,Business Banking,55-64,Drenthe,2023-03-29,Moderately offensive,2025-02-26,Y,Web,52716.04
+CUS-01054,PRIVATE_BANKING,65+,Overijssel,2025-04-27,Neutral,2025-05-11,N,App,66713.65
+CUS-01055,Private Individuals,25-34,Gelderland,2021-09-16,Moderately defensive,2025-03-08,Y,Web,4109.1
+CUS-01056,Private Individuals,35-44,Zuid-Holland,2025-10-03,Moderately offensive,2025-11-22,Y,Web,236366.57
+CUS-01057,Business Banking,55-64,Groningen,2025-11-08,Moderately defensive,2026-08-06,N,App,66677.47
+CUS-01058,Private Individuals,45-54,Noord-Brabant,2025-02-19,Moderately defensive,2025-03-24,Y,Web,198096.76
+CUS-01059,Business Banking,18-24,Gelderland,2025-01-23,Defensive,2025-09-07,Y,App,59485.91
+CUS-01060,Private Individuals,45-54,Utrecht,2017-06-19,Neutral,2022-11-02,N,Web,9307.0
+CUS-01061,Private Individuals,25-34,Zuid-Holland,2023-11-13,Offensive,2025-05-06,Y,Advisor,53212.72
+CUS-01062,Private Individuals,55-64,Gelderland,2017-10-19,Offensive,2025-09-24,N,Web,10565.66
+CUS-01063,Private Individuals,25-34,Zuid-Holland,2020-08-06,Neutral,2021-08-06,Y,App,3615.01
+CUS-01064,Private Individuals,25-34,Noord-Brabant,2018-07-26,Moderately offensive,2019-04-27,Y,App,10115.95
+CUS-01065,Private Individuals,45-54,Groningen,2023-11-03,Moderately defensive,2026-07-08,N,Web,23846.54
+CUS-01066,Private Individuals,55-64,Groningen,2017-01-17,Defensive,2017-08-16,N,Branch/phone,6261.07
+CUS-01067,Private Individuals,45-54,Zuid-Holland,2020-01-01,Defensive,2020-08-07,Y,App,29878.97
+CUS-01068,Private Individuals,25-34,Groningen,2014-11-20,Defensive,2021-11-10,Y,Web,4099.81
+CUS-01069,Private Individuals,18-24,Zeeland,2020-01-16,Moderately offensive,2026-07-21,Y,App,4856.54
+CUS-01070,Private Individuals,55-64,Noord-Brabant,2026-09-12,Defensive,2026-10-05,Y,App,4268.53
+CUS-01071,Private Banking,45-54,Drenthe,2017-03-29,Defensive,2017-08-09,N,Web,97696.73
+CUS-01072,Private Individuals,55-64,Zuid-Holland,2015-05-17,Defensive,2025-11-07,N,App,2016.99
+CUS-01073,Business Banking,65+,Limburg,2020-09-11,Neutral,2025-10-17,Y,App,64054.03
+CUS-01074,Private Individuals,45-54,Friesland,2022-02-17,Offensive,2026-05-15,N,App,9192.53
+CUS-01075,Private Individuals,55-64,Overijssel,2022-01-27,Moderately offensive,2026-05-25,Y,Web,24563.66
+CUS-01076,Private Individuals,45-54,Drenthe,2019-08-02,Moderately defensive,2025-08-28,Y,Advisor,2477.19
+CUS-01077,Business Banking,45-54,Noord-Brabant,2026-06-11,Neutral,2026-08-05,N,App,222832.51
+CUS-01078,Business Banking,65+,Zeeland,2020-01-20,Moderately defensive,2021-11-10,N,App,11213.12
+CUS-01079,Private Individuals,55-64,Zuid-Holland,2022-11-25,Moderately defensive,2023-11-03,Y,App,27063.31
+CUS-01080,Private Individuals,35-44,Zeeland,2018-11-30,Offensive,2023-03-25,Y,App,16797.59
+CUS-01081,PRIVATE_BANKING,55-64,Utrecht,2022-04-11,Defensive,2024-03-22,Y,App,288382.83
+CUS-01082,Private Individuals,65+,Zuid-Holland,2019-11-22,Defensive,2026-03-23,Y,App,53635.47
+CUS-01083,Private Individuals,55-64,Noord-Brabant,2020-03-18,Moderately defensive,2020-05-08,Y,App,10272.67
+CUS-01084,Private Individuals,25-34,Drenthe,2020-06-26,,,Y,Web,3711.58
+CUS-01085,Private Banking,45-54,Utrecht,2018-02-02,,,Y,App,299723.63
+CUS-01086,Private Individuals,55-64,Utrecht,2025-09-27,Moderately offensive,2026-01-02,N,Web,6681.67
+CUS-01087,Private Individuals,55-64,Utrecht,2015-03-14,Moderately defensive,2023-06-05,Y,App,7744.97
+CUS-01088,Private Individuals,25-34,Zuid-Holland,2021-07-22,Moderately offensive,2026-09-19,N,App,9504.36
+CUS-01089,Business Banking,65+,Noord-Holland,2021-01-24,Offensive,2021-05-04,Y,App,52395.28
+CUS-01090,Business Banking,18-24,Limburg,2020-09-07,Defensive,2023-05-14,N,Branch/phone,33141.65
+CUS-01091,Private Individuals,55-64,Overijssel,2019-06-23,Moderately offensive,2026-03-06,N,Web,2704.15
+CUS-01092,Private Individuals,45-54,Groningen,2015-06-26,Defensive,2022-07-22,Y,App,1994.16
+CUS-01093,Private Individuals,35-44,Overijssel,2025-10-02,Defensive,2026-07-27,N,Advisor,3419.17
+CUS-01094,Business Banking,65+,Utrecht,2025-01-12,Moderately offensive,2025-03-06,Y,Advisor,121336.83
+CUS-01095,Private Individuals,45-54,Noord-Holland,2014-06-04,Offensive,2022-06-09,Y,App,14270.55
+CUS-01096,Business Banking,25-34,Groningen,2019-01-25,Moderately defensive,2020-09-08,N,Web,43650.7
+CUS-01097,PB,35-44,Friesland,2016-08-01,Moderately defensive,2020-01-26,Y,App,56730.36
+CUS-01098,Business Banking,18-24,Groningen,2023-07-02,Defensive,2024-11-23,N,App,111961.47
+CUS-01099,Private Individuals,25-34,Noord-Holland,2014-03-01,Neutral,2023-01-10,Y,Web,5434.58
+CUS-01100,Private Individuals,35-44,Noord-Holland,2024-09-03,Neutral,2025-07-25,Y,App,4763.37
+CUS-01101,Private Individuals,25-34,Noord-Holland,2014-09-05,Offensive,2023-10-10,Y,Advisor,11834.35
+CUS-01102,Private Individuals,35-44,Utrecht,2018-11-09,Moderately offensive,2020-10-10,Y,App,17571.7
+CUS-01103,Private Individuals,45-54,Gelderland,2020-11-18,Neutral,2025-02-14,Y,App,12021.44
+CUS-01104,Private Individuals,45-54,Limburg,2014-04-23,Neutral,2018-02-20,N,App,10116.29
+CUS-01105,Private Individuals,25-34,Noord-Holland,2022-03-03,Moderately offensive,2024-03-01,N,Web,39570.45
+CUS-01106,Business Banking,65+,Drenthe,2018-10-20,Offensive,2026-08-28,Y,Web,62036.74
+CUS-01107,Private Individuals,25-34,Overijssel,2023-02-27,Defensive,2023-06-28,Y,App,20750.01
+CUS-01108,PRIVATE_BANKING,65+,Zuid-Holland,2018-08-18,Moderately offensive,2019-01-17,N,App,249227.43
+CUS-01109,Private Individuals,35-44,Zeeland,2016-10-26,Defensive,2017-08-22,Y,App,38601.15
+CUS-01110,Private Individuals,35-44,Noord-Brabant,2025-03-09,Moderately offensive,2025-12-02,Y,App,7433.28
+CUS-01111,Private Individuals,65+,Drenthe,2021-03-12,Moderately offensive,2023-05-24,Y,App,9382.59
+CUS-01112,PB,35-44,Noord-Brabant,2022-04-09,Neutral,2025-12-26,Y,App,162499.26
+CUS-01113,Private Individuals,65+,Drenthe,2016-05-01,Neutral,2025-03-14,Y,App,232971.15
+CUS-01114,Private Individuals,65+,Groningen,2014-06-27,Moderately offensive,2025-08-04,N,Web,74482.86
+CUS-01115,Business Banking,35-44,Drenthe,2016-02-13,Offensive,2023-07-05,N,App,36410.83
+CUS-01116,Private Individuals,45-54,Gelderland,2015-09-19,Defensive,2023-04-17,N,App,6651.06
+CUS-01117,Private Individuals,25-34,Gelderland,2022-01-24,Defensive,2024-05-28,Y,App,2764.13
+CUS-01118,Private Banking,25-34,Friesland,2021-01-22,Moderately offensive,2024-09-27,Y,App,83592.55
+CUS-01119,Business Banking,55-64,Drenthe,2023-06-02,Offensive,2026-05-03,Y,Web,18312.79
+CUS-01120,Private Individuals,65+,Friesland,2017-03-24,Moderately defensive,2017-08-13,N,App,13684.91
+CUS-01121,Private Individuals,25-34,Groningen,2017-08-18,Defensive,2018-04-25,Y,App,4518.48
+CUS-01122,Private Individuals,55-64,Limburg,2019-05-26,Offensive,2026-07-17,Y,App,10464.58
+CUS-01123,Private Individuals,55-64,Groningen,2025-09-08,Defensive,2026-03-29,Y,Web,2631.7
+CUS-01124,Private Individuals,25-34,Flevoland,2024-09-21,Neutral,2024-12-13,Y,Advisor,9162.08
+CUS-01125,Private Individuals,35-44,Noord-Holland,2022-05-06,Moderately defensive,2023-01-14,N,App,10346.5
+CUS-01126,PRIVATE_BANKING,55-64,Groningen,2026-05-12,Neutral,2026-08-23,Y,App,66798.74
+CUS-01127,Private Individuals,45-54,Friesland,2025-03-09,Neutral,2025-08-17,Y,Advisor,155663.23
+CUS-01128,Private Banking,35-44,Noord-Brabant,2026-01-19,Moderately defensive,2026-11-09,Y,App,239824.91
+CUS-01129,Private Individuals,45-54,Groningen,2019-03-19,Neutral,2023-12-18,N,App,62422.29
+CUS-01130,Private Individuals,35-44,Limburg,2023-05-06,Moderately offensive,2023-10-10,N,App,14004.77
+CUS-01131,Private Banking,18-24,Zeeland,2024-06-18,Moderately defensive,2026-09-27,N,App,92271.17
+CUS-01132,Private Individuals,45-54,Flevoland,2022-05-30,Defensive,2026-08-03,N,Web,18257.57
+CUS-01133,Private Individuals,45-54,Drenthe,2026-08-15,Defensive,2026-10-28,Y,Web,72959.76
+CUS-01134,Private Individuals,35-44,Zeeland,2019-08-23,Moderately defensive,2025-07-10,Y,Branch/phone,8318.4
+CUS-01135,Private Individuals,65+,Drenthe,2015-07-19,Moderately offensive,2026-06-05,N,Web,3525.08
+CUS-01136,Private Individuals,25-34,Zeeland,2023-04-15,Offensive,2024-07-07,N,Web,11292.94
+CUS-01137,Business Banking,18-24,Flevoland,2015-08-03,Offensive,2020-12-09,Y,App,45984.84
+CUS-01138,Private Individuals,55-64,Friesland,2017-01-29,Neutral,2019-03-14,Y,Branch/phone,47846.26
+CUS-01139,Private Individuals,65+,Flevoland,2015-01-29,Neutral,2016-06-07,Y,Advisor,3478.81
+CUS-01140,Private Individuals,65+,Drenthe,2022-10-25,Offensive,2025-11-28,Y,Advisor,3491.58
+CUS-01141,Private Individuals,18-24,Limburg,2024-12-17,Neutral,2026-01-24,Y,Web,6478.86
+CUS-01142,Private Individuals,55-64,Overijssel,2019-04-01,,,Y,App,7131.69
+CUS-01143,Private Individuals,18-24,Limburg,2015-07-09,Neutral,2022-04-23,N,App,2568.39
+CUS-01144,Private Individuals,45-54,Utrecht,2026-07-30,Offensive,2026-10-21,Y,Advisor,15031.08
+CUS-01145,Private Individuals,25-34,Noord-Holland,2023-12-01,Defensive,2026-11-10,Y,App,5681.79
+CUS-01146,Private Individuals,25-34,Limburg,2016-08-03,Defensive,2018-09-27,N,Web,17143.78
+CUS-01147,Business Banking,55-64,Overijssel,2019-10-22,Defensive,2024-03-16,N,Advisor,41817.93
+CUS-01148,Private Individuals,65+,Groningen,2024-11-24,Moderately offensive,2025-09-17,Y,App,2488.56
+CUS-01149,Private Individuals,35-44,Utrecht,2014-12-05,Offensive,2020-04-08,Y,App,11392.0
+CUS-01150,Private Individuals,65+,Zuid-Holland,2025-07-11,Neutral,2026-08-21,Y,Advisor,11616.9
+CUS-01151,Private Individuals,18-24,Limburg,2026-08-25,Moderately defensive,2026-11-24,N,Web,9808.47
+CUS-01152,Private Individuals,65+,Overijssel,2024-11-20,Defensive,2025-07-31,Y,Advisor,7682.07
+CUS-01153,Private Individuals,65+,Limburg,2015-10-17,Moderately defensive,2022-07-23,Y,App,9800.43
+CUS-01154,Private Individuals,35-44,Groningen,2025-04-17,,,Y,App,2585.89
+CUS-01155,Private Individuals,55-64,Utrecht,2022-06-04,Defensive,2024-11-06,Y,Advisor,28281.33
+CUS-01156,Private Individuals,35-44,Zuid-Holland,2020-04-24,Neutral,2024-07-24,Y,Web,7369.51
+CUS-01157,Private Individuals,55-64,Zuid-Holland,2014-02-12,Moderately defensive,2016-06-16,Y,App,4972.78
+CUS-01158,Private Individuals,45-54,Limburg,2019-10-12,Moderately defensive,2023-04-26,N,Advisor,15726.22
+CUS-01159,Private Individuals,35-44,Noord-Holland,2017-01-10,Neutral,2019-07-27,N,Web,3978.67
+CUS-01160,Business Banking,65+,Utrecht,2021-06-07,Neutral,2021-09-26,N,App,25657.64
+CUS-01161,Private Individuals,35-44,Friesland,2017-05-31,Moderately offensive,2020-06-19,Y,Web,8481.81
+CUS-01162,Private Individuals,35-44,Limburg,2017-07-07,Moderately offensive,2019-06-24,N,App,200583.9
+CUS-01163,Private Individuals,45-54,Utrecht,2023-04-13,Offensive,2025-05-24,Y,Advisor,26212.68
+CUS-01164,Private Individuals,35-44,Drenthe,2018-04-18,Moderately defensive,2019-02-20,N,Advisor,4424.81
+CUS-01165,Private Individuals,55-64,Utrecht,2014-02-02,Defensive,2026-04-13,Y,Advisor,10360.48
+CUS-01166,Private Individuals,35-44,Utrecht,2017-08-13,Neutral,2025-09-23,Y,App,16469.11
+CUS-01167,Private Banking,35-44,Groningen,2015-04-23,Offensive,2018-11-16,N,App,500049.65
+CUS-01168,Private Individuals,65+,Flevoland,2014-04-01,Offensive,2023-02-03,Y,App,10676.72
+CUS-01169,Private Individuals,45-54,Groningen,2021-10-15,Moderately offensive,2023-07-20,Y,App,9675.52
+CUS-01170,Private Individuals,25-34,Friesland,2018-11-13,Defensive,2025-12-28,Y,Branch/phone,4305.79
+CUS-01171,Private Individuals,65+,Gelderland,2021-09-07,Neutral,2024-01-25,Y,App,135676.01
+CUS-01172,Private Individuals,45-54,Noord-Brabant,2018-09-28,Defensive,2026-06-12,Y,Branch/phone,7990.26
+CUS-01173,Business Banking,25-34,Noord-Holland,2017-01-04,Defensive,2025-01-12,Y,Advisor,61478.84
+CUS-01174,Private Individuals,18-24,Drenthe,2019-08-21,Offensive,2020-01-25,Y,App,9951.09
+CUS-01175,Private Individuals,65+,Zuid-Holland,2020-12-31,Offensive,2024-07-24,Y,Web,6549.63
+CUS-01176,Private Individuals,55-64,Flevoland,2016-03-03,,,N,App,7442.25
+CUS-01177,Private Banking,35-44,Limburg,2019-09-15,Moderately offensive,2021-12-01,N,App,288308.79
+CUS-01178,Private Individuals,18-24,Zeeland,2017-12-24,Offensive,2022-09-28,Y,App,12181.77
+CUS-01179,Private Individuals,25-34,Friesland,2023-06-05,,,Y,Advisor,42801.18
+CUS-01180,Business Banking,55-64,Utrecht,2021-06-11,Moderately offensive,2026-03-03,Y,App,259837.51
+CUS-01181,Private Individuals,18-24,Drenthe,2024-02-06,Defensive,2024-09-18,Y,Advisor,16377.12
+CUS-01182,Private Individuals,25-34,Noord-Holland,2015-01-02,Moderately defensive,2018-11-05,Y,App,7385.06
+CUS-01183,Private Individuals,25-34,Noord-Brabant,2014-05-03,Moderately defensive,2025-08-01,N,Web,11261.66
+CUS-01184,Private Individuals,45-54,Groningen,2023-07-20,Moderately offensive,2023-11-16,N,Advisor,7214.71
+CUS-01185,Private Individuals,35-44,Noord-Holland,2026-09-26,Offensive,2026-11-21,Y,Web,16693.46
+CUS-01186,Private Individuals,55-64,Noord-Brabant,2021-05-19,Moderately offensive,2025-09-28,N,App,24453.54
+CUS-01187,Private Individuals,45-54,Drenthe,2017-09-26,Moderately defensive,2018-11-17,Y,Web,202331.61
+CUS-01188,Private Individuals,45-54,Utrecht,2017-03-20,Neutral,2020-12-11,Y,App,8446.67
+CUS-01189,Private Individuals,55-64,Overijssel,2016-03-06,Offensive,2022-10-25,Y,Advisor,3782.13
+CUS-01190,Private Individuals,35-44,Noord-Brabant,2021-04-26,Moderately defensive,2022-11-13,Y,App,4438.19
+CUS-01191,Private Individuals,35-44,Overijssel,2015-04-14,Defensive,2025-11-15,N,App,78976.36
+CUS-01192,Private Individuals,45-54,Overijssel,2024-06-06,Neutral,2026-10-25,N,App,4027.75
+CUS-01193,Business Banking,55-64,Zuid-Holland,2019-05-11,Neutral,2019-08-14,Y,Advisor,196789.6
+CUS-01194,Business Banking,45-54,Drenthe,2017-03-18,Moderately offensive,2021-11-13,Y,App,87185.94
+CUS-01195,Private Individuals,35-44,Noord-Holland,2015-03-25,Offensive,2015-11-03,N,App,11642.66
+CUS-01196,Private Individuals,55-64,Groningen,2014-01-16,Defensive,2021-03-04,N,App,20650.1
+CUS-01197,Private Individuals,45-54,Utrecht,2019-09-30,Moderately defensive,2022-12-03,Y,App,36054.3
+CUS-01198,PRIVATE_BANKING,25-34,Zeeland,2023-06-06,Moderately offensive,2024-06-28,N,App,84380.49
+CUS-01199,Private Individuals,45-54,Limburg,2021-11-12,Moderately defensive,2023-10-15,Y,App,5164.26
+CUS-01200,Private Individuals,65+,Drenthe,2020-09-13,Defensive,2024-04-28,Y,Web,1675.11
+CUS-01201,Private Individuals,65+,Noord-Holland,2015-05-03,Neutral,2019-08-21,N,Web,22182.31
+CUS-01202,Private Individuals,55-64,Utrecht,2018-05-18,Neutral,2023-07-06,Y,App,9502.65
+CUS-01203,Private Individuals,45-54,Friesland,2016-05-13,Moderately offensive,2020-09-29,N,Web,8925.36
+CUS-01204,Private Individuals,55-64,Noord-Brabant,2017-07-23,Moderately offensive,2019-01-10,N,App,19460.89
+CUS-01205,Private Individuals,55-64,Drenthe,2021-11-12,Moderately defensive,2024-12-16,N,Web,13692.66
+CUS-01206,Business Banking,25-34,Zuid-Holland,2026-10-03,Moderately defensive,2026-10-05,N,App,13475.87
+CUS-01207,Private Individuals,25-34,Overijssel,2024-11-26,Moderately offensive,2026-09-20,Y,Web,16588.99
+CUS-01208,Private Individuals,45-54,Zuid-Holland,2026-02-09,Offensive,2026-03-14,Y,App,2263.27
+CUS-01209,Private Individuals,55-64,Friesland,2014-06-21,Moderately defensive,2022-09-20,Y,Web,69197.83
+CUS-01210,Private Individuals,45-54,Drenthe,2019-11-12,Neutral,2025-06-27,Y,App,3182.9
+CUS-01211,Private Individuals,25-34,Friesland,2020-07-15,Neutral,2020-09-23,Y,Web,7082.45
+CUS-01212,Private Individuals,35-44,Friesland,2026-07-29,Moderately defensive,2026-09-22,N,App,6579.93
+CUS-01213,PB,25-34,Zeeland,2021-10-24,Defensive,2022-06-25,Y,App,191824.13
+CUS-01214,Private Individuals,55-64,Noord-Brabant,2026-02-20,Defensive,2026-08-15,Y,App,43346.84
+CUS-01215,Private Individuals,35-44,Drenthe,2024-05-29,Defensive,2026-11-25,N,Web,5196.57
+CUS-01216,Private Individuals,45-54,Zuid-Holland,2015-02-27,Neutral,2026-05-16,N,Web,2435.06
+CUS-01217,Private Individuals,55-64,Noord-Holland,2022-02-28,Neutral,2024-09-23,Y,App,5061.6
+CUS-01218,Private Individuals,45-54,Noord-Holland,2021-09-05,EXPIRED,,N,Web,4340.66
+CUS-01219,Private Individuals,55-64,Flevoland,2016-01-23,Moderately offensive,2025-09-07,Y,App,10573.19
+CUS-01220,Private Individuals,45-54,Zuid-Holland,2016-01-05,Offensive,2017-05-23,N,App,31394.52
+CUS-01221,Private Individuals,55-64,Flevoland,2018-03-03,Defensive,2024-06-11,N,App,22421.41
+CUS-01222,Private Individuals,55-64,Limburg,2024-10-05,Offensive,2026-07-05,Y,Advisor,15997.94
+CUS-01223,Business Banking,65+,Utrecht,2017-01-22,Moderately defensive,2019-12-20,N,App,29749.02
+CUS-01224,Business Banking,45-54,Noord-Brabant,2015-08-02,Moderately defensive,2016-09-03,N,Advisor,43820.36
+CUS-01225,Private Individuals,45-54,Noord-Holland,2020-01-12,Moderately defensive,2021-06-11,Y,App,24880.34
+CUS-01226,Private Individuals,55-64,Limburg,2015-06-08,Neutral,2023-09-22,N,App,14854.05
+CUS-01227,Private Individuals,55-64,Noord-Holland,2015-06-24,Neutral,2019-09-28,Y,Web,8552.31
+CUS-01228,Business Banking,55-64,Limburg,2018-02-09,Moderately defensive,2020-02-07,Y,App,66110.7
+CUS-01229,Private Individuals,35-44,Noord-Brabant,2023-10-23,Defensive,2025-12-12,Y,App,129394.58
+CUS-01230,Business Banking,55-64,Flevoland,2019-04-21,Defensive,2023-08-31,Y,Web,45179.95
+CUS-01231,Business Banking,45-54,Flevoland,2023-06-04,Neutral,2026-10-06,N,App,27751.27
+CUS-01232,Private Individuals,25-34,Limburg,2015-12-03,Offensive,2019-04-28,Y,Advisor,4227.83
+CUS-01233,Private Individuals,55-64,Groningen,2025-05-01,Moderately offensive,2025-05-26,Y,App,1564.65
+CUS-01234,Private Individuals,55-64,Gelderland,2015-10-28,Defensive,2016-12-28,N,Web,8189.66
+CUS-01235,Private Banking,35-44,Gelderland,2017-01-10,Moderately defensive,2023-01-20,N,Web,161717.09
+CUS-01236,Private Banking,35-44,Zuid-Holland,2023-09-09,Moderately offensive,2025-05-13,N,App,553176.81
+CUS-01237,Business Banking,35-44,Gelderland,2014-12-21,Offensive,2025-11-27,N,Web,13420.95
+CUS-01238,Private Individuals,35-44,Limburg,2025-12-24,EXPIRED,,Y,App,6795.77
+CUS-01239,Private Individuals,25-34,Zeeland,2025-05-25,Offensive,2026-03-19,Y,Branch/phone,4423.41
+CUS-01240,Private Individuals,55-64,Noord-Brabant,2020-10-08,Neutral,2023-02-16,Y,Web,16373.28
+CUS-01241,Private Individuals,65+,Friesland,2015-01-13,EXPIRED,,Y,App,8498.66
+CUS-01242,Private Individuals,45-54,Noord-Brabant,2014-06-07,Neutral,2020-03-06,Y,App,4824.9
+CUS-01243,Private Individuals,35-44,Zuid-Holland,2017-07-02,Moderately defensive,2021-01-31,N,Advisor,5332.55
+CUS-01244,Private Individuals,18-24,Zuid-Holland,2017-10-26,Moderately offensive,2023-04-27,N,App,8522.35
+CUS-01245,Private Individuals,18-24,Utrecht,2020-08-20,Neutral,2023-12-21,Y,App,20614.77
+CUS-01246,Private Individuals,18-24,Groningen,2016-09-28,Offensive,2021-08-20,N,App,14483.27
+CUS-01247,Private Individuals,18-24,Zuid-Holland,2025-12-07,Offensive,2026-04-11,Y,Web,2111.15
+CUS-01248,Private Individuals,55-64,Groningen,2026-09-07,Moderately offensive,2026-09-20,N,App,1426.32
+CUS-01249,Business Banking,65+,Noord-Brabant,2023-07-18,Offensive,2026-10-03,Y,Advisor,22247.55
+CUS-01250,Private Individuals,25-34,Zeeland,2014-03-17,Neutral,2024-11-13,Y,Advisor,68050.22
+CUS-01251,Private Individuals,18-24,Zuid-Holland,2026-04-17,Moderately offensive,2026-10-15,N,App,7280.18
+CUS-01252,Private Individuals,55-64,Zuid-Holland,2024-12-08,Offensive,2026-07-16,Y,App,3275.68
+CUS-01253,Private Individuals,35-44,Limburg,2015-07-04,Offensive,2019-08-17,Y,Advisor,111794.1
+CUS-01254,Private Individuals,45-54,Noord-Holland,2018-04-06,Defensive,2025-11-29,Y,App,7650.97
+CUS-01255,Private Individuals,65+,Gelderland,2017-03-22,Defensive,2019-12-12,N,Web,8710.21
+CUS-01256,Private Individuals,55-64,Groningen,2023-03-17,Moderately defensive,2025-12-14,N,Web,16612.85
+CUS-01257,Private Banking,25-34,Utrecht,2015-06-04,Moderately defensive,2019-12-15,Y,App,80575.85
+CUS-01258,Private Individuals,55-64,Drenthe,2025-02-25,Moderately offensive,2026-06-08,Y,App,4297.97
+CUS-01259,Private Individuals,45-54,Noord-Brabant,2016-10-21,,,N,App,39452.25
+CUS-01260,Private Individuals,35-44,Limburg,2023-04-17,Defensive,2025-02-26,N,Web,2569.92
+CUS-01261,Private Individuals,55-64,Noord-Holland,2015-08-19,Neutral,2018-06-28,N,App,223091.31
+CUS-01262,Private Individuals,45-54,Friesland,2014-03-29,Moderately offensive,2020-05-18,Y,Web,8003.25
+CUS-01263,Private Individuals,65+,Groningen,2025-03-14,Offensive,2026-08-08,Y,Advisor,5696.47
+CUS-01264,Business Banking,35-44,Groningen,2019-01-03,Moderately defensive,2022-06-14,Y,App,25107.5
+CUS-01265,Private Individuals,45-54,Flevoland,2026-08-27,Defensive,2026-09-25,N,App,7288.3
+CUS-01266,Private Individuals,25-34,Flevoland,2021-10-08,Defensive,2026-09-12,Y,App,3304.26
+CUS-01267,Business Banking,65+,Noord-Holland,2022-02-25,Defensive,2025-10-08,Y,App,93369.3
+CUS-01268,Private Individuals,45-54,Groningen,2020-08-24,Defensive,2020-12-08,Y,Web,6202.17
+CUS-01269,Private Individuals,18-24,Zeeland,2019-06-02,Moderately defensive,2025-12-12,Y,App,10500.18
+CUS-01270,Private Individuals,65+,Gelderland,2018-05-22,Defensive,2025-04-18,N,App,2959.35
+CUS-01271,Private Individuals,35-44,Noord-Brabant,2016-12-29,Neutral,2020-03-14,Y,Advisor,7348.02
+CUS-01272,Private Individuals,35-44,Noord-Brabant,2019-09-23,Moderately offensive,2025-03-17,N,Web,3689.08
+CUS-01273,Private Individuals,35-44,Utrecht,2016-08-08,Defensive,2025-09-02,N,App,70365.04
+CUS-01274,Private Individuals,45-54,Utrecht,2015-05-05,Neutral,2017-09-07,Y,Web,41429.62
+CUS-01275,Private Individuals,55-64,Noord-Brabant,2016-09-04,Moderately defensive,2023-12-21,N,App,214777.84
+CUS-01276,Private Individuals,55-64,Drenthe,2022-06-13,Defensive,2022-09-14,Y,Advisor,33153.14
+CUS-01277,Private Individuals,45-54,Friesland,2026-06-22,Defensive,2026-10-16,N,Advisor,7893.73
+CUS-01278,Private Individuals,45-54,Limburg,2018-11-30,Moderately offensive,2023-12-28,N,App,19971.63
+CUS-01279,Private Individuals,25-34,Zuid-Holland,2021-08-01,Defensive,2024-08-05,Y,Web,9219.98
+CUS-01280,Private Individuals,35-44,Groningen,2025-12-09,Offensive,2026-04-20,Y,App,6401.67
+CUS-01281,Business Banking,35-44,Overijssel,2025-07-18,Defensive,2026-10-29,Y,App,112716.65
+CUS-01282,Private Individuals,25-34,Drenthe,2023-10-06,Offensive,2023-11-08,Y,Branch/phone,4699.9
+CUS-01283,Business Banking,25-34,Gelderland,2023-09-08,Moderately defensive,2025-02-05,Y,Advisor,20568.48
+CUS-01284,Private Individuals,25-34,Groningen,2016-04-24,Neutral,2024-01-26,Y,Web,6690.12
+CUS-01285,Private Banking,35-44,Zuid-Holland,2023-05-20,Moderately offensive,2024-01-19,Y,Advisor,137571.44
+CUS-01286,Private Individuals,35-44,Friesland,2019-01-09,Offensive,2020-03-17,Y,App,11818.8
+CUS-01287,Private Individuals,45-54,Friesland,2017-07-07,EXPIRED,,N,Branch/phone,15538.55
+CUS-01288,Private Banking,25-34,Groningen,2016-01-09,Moderately offensive,2024-06-08,Y,Web,154189.51
+CUS-01289,Private Individuals,65+,Friesland,2016-10-23,Neutral,2025-04-18,N,Web,3307.72
+CUS-01290,Private Individuals,65+,Zuid-Holland,2023-01-03,Neutral,2025-08-10,Y,App,11833.47
+CUS-01291,Private Individuals,25-34,Zuid-Holland,2022-02-09,Defensive,2026-04-19,N,Advisor,11095.82
+CUS-01292,Private Individuals,35-44,Groningen,2020-04-26,Neutral,2025-12-02,N,Web,2909.88
+CUS-01293,Private Individuals,45-54,Limburg,2019-02-06,Offensive,2022-07-30,Y,Web,10783.37
+CUS-01294,Private Individuals,65+,Drenthe,2020-10-06,Neutral,2026-03-03,Y,App,8955.79
+CUS-01295,Private Individuals,25-34,Noord-Holland,2019-08-23,Offensive,2023-10-02,Y,App,8464.02
+CUS-01296,Private Individuals,65+,Gelderland,2016-10-30,Moderately defensive,2021-01-01,Y,Advisor,97070.97
+CUS-01297,Private Individuals,55-64,Noord-Holland,2023-12-07,Moderately defensive,2026-01-13,Y,Web,7384.62
+CUS-01298,Private Individuals,35-44,Friesland,2024-04-17,Defensive,2026-05-05,Y,App,1341.84
+CUS-01299,Private Individuals,25-34,Utrecht,2015-12-16,Offensive,2021-05-31,Y,App,19627.53
+CUS-01300,Private Individuals,35-44,Zuid-Holland,2014-10-07,Neutral,2024-01-30,N,App,7469.23
+CUS-01301,Business Banking,45-54,Overijssel,2015-08-08,Offensive,2023-11-29,N,App,120309.1
+CUS-01302,Private Individuals,65+,Zeeland,2024-12-22,Moderately offensive,2025-10-27,Y,Web,2934.01
+CUS-01303,Private Individuals,65+,Gelderland,2017-12-13,Offensive,2025-05-29,Y,Web,2878.58
+CUS-01304,Private Individuals,45-54,Noord-Brabant,2016-12-15,EXPIRED,,N,App,4407.77
+CUS-01305,Private Individuals,55-64,Zeeland,2026-02-04,Neutral,2026-05-04,N,Web,17576.03
+CUS-01306,PB,65+,Utrecht,2020-09-23,Offensive,2023-03-21,Y,Web,114814.07
+CUS-01307,Private Individuals,55-64,Noord-Brabant,2018-01-24,Moderately defensive,2020-09-16,Y,App,19595.48
+CUS-01308,Private Individuals,65+,Utrecht,2023-03-10,Moderately defensive,2026-02-07,Y,App,4664.46
+CUS-01309,Private Individuals,25-34,Zuid-Holland,2018-05-20,Neutral,2023-12-13,Y,Web,15306.8
+CUS-01310,Private Individuals,45-54,Friesland,2024-06-24,Offensive,2025-07-22,Y,Advisor,23551.26
+CUS-01311,Private Individuals,18-24,Overijssel,2021-08-25,Offensive,2024-04-15,Y,App,16401.78
+CUS-01312,Private Individuals,65+,Utrecht,2022-11-25,Moderately defensive,2024-08-18,N,Web,3068.97
+CUS-01313,Private Individuals,25-34,Limburg,2023-03-24,Moderately defensive,2026-11-22,N,App,22127.43
+CUS-01314,Private Individuals,18-24,Noord-Holland,2024-01-13,Moderately offensive,2025-09-11,Y,Advisor,26755.15
+CUS-01315,Private Individuals,45-54,Drenthe,2023-10-09,Neutral,2024-02-01,N,Branch/phone,9467.05
+CUS-01316,Business Banking,45-54,Noord-Brabant,2019-02-07,Offensive,2023-05-05,N,Advisor,41628.62
+CUS-01317,Private Individuals,45-54,Utrecht,2026-08-17,Moderately offensive,2026-10-22,N,Web,13820.47
+CUS-01318,Business Banking,65+,Utrecht,2020-06-27,Moderately defensive,2023-05-25,Y,App,224889.62
+CUS-01319,PB,25-34,Drenthe,2015-03-22,Moderately defensive,2023-12-17,Y,App,193818.82
+CUS-01320,Business Banking,35-44,Groningen,2020-01-08,Neutral,2022-03-16,N,App,399996.69
+CUS-01321,Private Banking,45-54,Utrecht,2024-03-01,Moderately defensive,2025-09-22,Y,App,22588.07
+CUS-01322,Private Individuals,45-54,Noord-Holland,2016-03-13,Moderately offensive,2020-08-09,Y,Web,12172.22
+CUS-01323,Private Banking,45-54,Overijssel,2019-07-12,Neutral,2020-10-27,Y,Web,197559.8
+CUS-01324,Private Individuals,18-24,Drenthe,2018-05-04,Moderately offensive,2025-03-19,N,Web,3233.27
+CUS-01325,Business Banking,65+,Flevoland,2022-06-18,Offensive,2023-07-11,Y,App,23920.62
+CUS-01326,Business Banking,45-54,Flevoland,2015-08-05,Neutral,2019-03-04,Y,App,35221.24
+CUS-01327,Private Individuals,25-34,Noord-Holland,2026-04-02,Neutral,2026-04-28,Y,App,1782.21
+CUS-01328,Business Banking,45-54,Drenthe,2019-08-26,Moderately defensive,2020-01-19,Y,Web,18293.63
+CUS-01329,Private Banking,35-44,Flevoland,2015-02-04,Offensive,2025-11-10,N,App,244279.37
+CUS-01330,Private Individuals,18-24,Flevoland,2019-09-02,Moderately defensive,2020-05-23,Y,App,11081.56
+CUS-01331,Private Individuals,35-44,Overijssel,2020-01-24,Moderately offensive,2020-06-12,Y,App,8416.97
+CUS-01332,Private Individuals,25-34,Noord-Brabant,2018-12-24,Offensive,2022-05-27,Y,Branch/phone,13741.48
+CUS-01333,Private Individuals,35-44,Drenthe,2023-03-03,Moderately offensive,2025-09-22,Y,App,4804.37
+CUS-01334,Private Individuals,25-34,Friesland,2023-12-19,Moderately offensive,2026-06-13,Y,Web,54626.18
+CUS-01335,Private Individuals,35-44,Limburg,2026-08-12,Defensive,2026-11-21,N,Web,14796.21
+CUS-01336,Private Individuals,45-54,Zeeland,2016-05-28,Defensive,2018-08-23,N,Web,6335.81
+CUS-01337,Private Individuals,45-54,Zeeland,2023-11-01,Moderately offensive,2023-11-29,N,App,4352.88
+CUS-01338,Private Individuals,45-54,Zuid-Holland,2018-05-01,Moderately offensive,2022-11-12,Y,App,26819.76
+CUS-01339,Private Individuals,35-44,Noord-Brabant,2021-06-17,Neutral,2022-11-07,Y,App,3087.87
+CUS-01340,Private Individuals,35-44,Friesland,2024-05-16,Moderately defensive,2025-05-12,Y,App,19363.28
+CUS-01341,Private Individuals,18-24,Drenthe,2020-09-15,Moderately defensive,2024-05-05,N,App,14648.5
+CUS-01342,Private Individuals,18-24,Zuid-Holland,2019-01-18,Defensive,2020-04-10,N,Advisor,70079.36
+CUS-01343,Private Individuals,65+,Friesland,2020-03-02,Moderately defensive,2022-04-15,Y,Web,73265.65
+CUS-01344,Business Banking,45-54,Noord-Brabant,2018-11-06,Defensive,2023-02-02,Y,Web,105626.36
+CUS-01345,Private Individuals,55-64,Zeeland,2019-10-08,Moderately offensive,2021-02-15,Y,Branch/phone,3188.36
+CUS-01346,Private Individuals,65+,Groningen,2026-04-27,Moderately offensive,2026-11-26,Y,Web,12135.66
+CUS-01347,Private Individuals,45-54,Noord-Holland,2026-09-08,Moderately defensive,2026-11-28,Y,Branch/phone,72709.9
+CUS-01348,Private Individuals,55-64,Overijssel,2018-11-28,Defensive,2021-08-02,N,App,15031.72
+CUS-01349,Private Individuals,55-64,Flevoland,2025-12-09,Defensive,2026-07-11,N,Web,12175.89
+CUS-01350,Private Individuals,65+,Groningen,2017-01-18,Neutral,2019-11-09,N,App,24565.19
+CUS-01351,Business Banking,25-34,Drenthe,2023-11-01,Neutral,2024-12-10,N,App,205900.95
+CUS-01352,Private Individuals,45-54,Overijssel,2019-08-17,Offensive,2025-03-18,Y,Web,173126.68
+CUS-01353,Business Banking,45-54,Drenthe,2025-09-22,Defensive,2026-07-24,Y,Advisor,48059.11
+CUS-01354,Business Banking,45-54,Gelderland,2024-06-07,Defensive,2026-05-29,Y,App,167266.66
+CUS-01355,Private Individuals,65+,Noord-Brabant,2016-02-28,Moderately defensive,2021-11-28,Y,Web,3387.64
+CUS-01356,Private Individuals,55-64,Zuid-Holland,2022-04-01,Offensive,2026-02-06,N,Branch/phone,16294.95
+CUS-01357,Private Individuals,25-34,Flevoland,2022-01-07,Moderately defensive,2026-01-21,Y,App,14802.91
+CUS-01358,Private Individuals,55-64,Zeeland,2015-12-31,Moderately defensive,2022-04-21,Y,App,6179.51
+CUS-01359,Private Individuals,18-24,Utrecht,2024-09-08,Moderately defensive,2024-11-06,Y,App,29733.75
+CUS-01360,Private Individuals,25-34,Overijssel,2018-05-13,Defensive,2020-08-06,Y,App,6103.23
+CUS-01361,Private Individuals,35-44,Friesland,2020-08-15,Neutral,2021-10-01,N,App,1210.57
+CUS-01362,Private Banking,35-44,Flevoland,2014-07-16,Moderately defensive,2026-03-28,N,App,87596.76
+CUS-01363,Private Individuals,55-64,Overijssel,2015-09-04,Offensive,2016-12-06,Y,Web,1521.4
+CUS-01364,Private Individuals,45-54,Zeeland,2024-08-16,Moderately offensive,2025-08-15,N,Advisor,3497.91
+CUS-01365,Private Individuals,25-34,Utrecht,2017-01-08,Offensive,2018-11-29,N,App,17235.5
+CUS-01366,Private Individuals,25-34,Flevoland,2025-10-06,Moderately defensive,2026-05-14,Y,Advisor,11454.16
+CUS-01367,Private Individuals,65+,Drenthe,2016-01-29,Offensive,2022-04-06,Y,Web,1663.15
+CUS-01368,Private Individuals,45-54,Flevoland,2014-09-03,Defensive,2020-10-22,N,App,168200.49
+CUS-01369,Private Individuals,25-34,Zuid-Holland,2014-11-09,Moderately defensive,2019-01-27,Y,Web,1997.31
+CUS-01370,Business Banking,35-44,Friesland,2014-05-22,Moderately defensive,2018-06-01,Y,App,15443.4
+CUS-01371,Private Individuals,45-54,Flevoland,2014-11-02,Defensive,2023-10-20,Y,App,6837.2
+CUS-01372,Private Individuals,65+,Groningen,2017-01-27,Moderately offensive,2018-09-01,Y,Web,5775.05
+CUS-01373,Private Individuals,55-64,Friesland,2016-09-23,Moderately offensive,2024-12-17,Y,Web,9757.54
+CUS-01374,Private Individuals,25-34,Overijssel,2019-04-06,Moderately defensive,2020-05-03,Y,Web,5049.63
+CUS-01375,Private Individuals,18-24,Noord-Holland,2019-04-16,Neutral,2025-11-29,Y,Web,4636.6
+CUS-01376,Private Individuals,35-44,Limburg,2020-12-28,EXPIRED,,Y,App,29100.12
+CUS-01377,Business Banking,65+,Drenthe,2021-03-28,Moderately defensive,2022-01-26,Y,App,80101.86
+CUS-01378,Private Individuals,45-54,Groningen,2020-02-26,Offensive,2026-09-03,Y,Branch/phone,5377.07
+CUS-01379,Private Individuals,55-64,Zuid-Holland,2026-08-15,Neutral,2026-10-13,N,Advisor,5371.77
+CUS-01380,Private Banking,35-44,Overijssel,2022-06-03,Defensive,2025-08-22,N,App,131578.7
+CUS-01381,Private Individuals,35-44,Groningen,2015-08-31,Neutral,2018-01-02,Y,App,3871.35
+CUS-01382,Private Individuals,35-44,Overijssel,2021-12-22,Defensive,2025-06-29,Y,App,6856.0
+CUS-01383,Private Individuals,45-54,Groningen,2018-10-25,Moderately defensive,2020-11-12,Y,Web,10151.57
+CUS-01384,Private Individuals,25-34,Drenthe,2016-02-29,Neutral,2016-09-13,Y,Web,656.0
+CUS-01385,Private Banking,65+,Zuid-Holland,2015-03-09,Defensive,2025-06-25,Y,App,272675.74
+CUS-01386,Private Individuals,25-34,Flevoland,2018-04-02,Neutral,2024-01-05,N,App,6155.02
+CUS-01387,Private Individuals,35-44,Noord-Brabant,2019-09-27,Defensive,2023-07-01,Y,App,14758.13
+CUS-01388,Private Individuals,45-54,Groningen,2017-11-23,Moderately defensive,2023-03-18,N,Advisor,19006.03
+CUS-01389,Private Individuals,25-34,Flevoland,2026-09-19,Neutral,2026-11-22,Y,App,6929.63
+CUS-01390,Private Individuals,55-64,Zeeland,2021-04-17,Moderately defensive,2024-01-23,N,App,2623.38
+CUS-01391,Private Individuals,45-54,Flevoland,2015-10-02,Defensive,2026-11-30,N,App,39105.54
+CUS-01392,PB,45-54,Overijssel,2014-03-02,Offensive,2022-11-02,Y,Web,62875.02
+CUS-01393,Private Individuals,25-34,Drenthe,2018-08-21,Neutral,2019-12-10,Y,App,16947.27
+CUS-01394,Private Individuals,25-34,Limburg,2021-02-22,Offensive,2026-06-02,Y,App,36596.58
+CUS-01395,Private Individuals,55-64,Limburg,2022-02-14,Defensive,2024-11-18,Y,App,5654.82
+CUS-01396,Business Banking,55-64,Groningen,2025-11-12,Moderately offensive,2026-10-06,Y,App,27076.94
+CUS-01397,Private Individuals,45-54,Limburg,2019-06-11,Defensive,2024-03-16,Y,App,20136.67
+CUS-01398,Private Individuals,45-54,Groningen,2021-12-18,Neutral,2026-02-16,Y,App,2875.38
+CUS-01399,Private Individuals,25-34,Drenthe,2022-04-13,Moderately offensive,2026-11-16,Y,Branch/phone,1389.1
+CUS-01400,Private Individuals,55-64,Drenthe,2017-04-12,Defensive,2020-06-29,Y,Branch/phone,4108.03
+CUS-01401,Business Banking,25-34,Utrecht,2022-08-30,Defensive,2023-05-17,Y,Web,315455.48
+CUS-01402,Business Banking,45-54,Gelderland,2024-08-30,Neutral,2026-07-11,N,App,215568.98
+CUS-01403,Private Individuals,45-54,Gelderland,2014-10-29,Offensive,2021-10-19,N,Web,19544.63
+CUS-01404,Private Banking,45-54,Utrecht,2024-02-16,Defensive,2026-10-09,N,Web,189961.37
+CUS-01405,Private Individuals,55-64,Noord-Brabant,2020-06-28,Moderately defensive,2021-11-09,Y,App,31974.05
+CUS-01406,Private Individuals,18-24,Limburg,2017-06-20,EXPIRED,,N,App,19580.88
+CUS-01407,Business Banking,65+,Noord-Brabant,2014-10-02,Defensive,2026-05-08,Y,App,46419.94
+CUS-01408,Private Individuals,18-24,Noord-Holland,2022-10-18,Offensive,2023-07-20,Y,App,3893.93
+CUS-01409,Private Banking,65+,Drenthe,2017-08-11,Offensive,2024-04-29,N,Advisor,1272015.66
+CUS-01410,Private Individuals,35-44,Zuid-Holland,2015-04-20,Offensive,2018-03-24,Y,App,1317.48
+CUS-01411,Private Individuals,65+,Gelderland,2024-05-15,Neutral,2026-10-20,Y,App,13688.9
+CUS-01412,Private Individuals,45-54,Noord-Brabant,2026-06-16,Defensive,2026-08-14,N,Web,8184.66
+CUS-01413,Private Individuals,35-44,Utrecht,2017-01-25,Neutral,2025-04-12,N,Web,20413.24
+CUS-01414,Private Individuals,55-64,Drenthe,2014-03-27,Defensive,2014-11-22,N,App,1194.76
+CUS-01415,Private Individuals,25-34,Zeeland,2025-11-10,Moderately defensive,2026-06-22,N,App,26185.48
+CUS-01416,Private Individuals,35-44,Noord-Holland,2017-06-10,Moderately defensive,2018-11-30,Y,App,60440.46
+CUS-01417,Private Individuals,25-34,Gelderland,2018-10-26,Offensive,2020-06-29,Y,App,3564.88
+CUS-01418,Private Individuals,45-54,Flevoland,2023-03-24,Defensive,2024-09-09,N,App,10459.72
+CUS-01419,Private Banking,45-54,Gelderland,2025-04-09,Moderately offensive,2025-07-08,Y,Web,103707.53
+CUS-01420,PRIVATE_BANKING,55-64,Noord-Holland,2016-09-06,Offensive,2021-07-28,Y,App,109627.76
+CUS-01421,Private Individuals,35-44,Friesland,2022-01-03,Moderately offensive,2025-04-02,N,App,36808.73
+CUS-01422,Private Individuals,55-64,Noord-Holland,2014-05-09,Moderately defensive,2021-04-26,N,App,15535.83
+CUS-01423,Private Individuals,45-54,Flevoland,2016-10-23,Offensive,2017-10-24,N,Advisor,5407.11
+CUS-01424,Private Banking,18-24,Overijssel,2026-02-01,Neutral,2026-03-10,N,App,274832.22
+CUS-01425,Private Banking,25-34,Drenthe,2022-02-15,Moderately defensive,2025-03-13,Y,App,242592.04
+CUS-01426,Private Individuals,25-34,Flevoland,2019-04-28,Neutral,2025-01-06,N,App,9321.76
+CUS-01427,PB,25-34,Noord-Brabant,2019-12-18,Moderately offensive,2020-05-18,Y,Web,289855.16
+CUS-01428,Private Individuals,35-44,Zeeland,2019-08-29,Neutral,2025-01-25,N,Web,45881.32
+CUS-01429,Private Individuals,65+,Drenthe,2015-10-06,Moderately offensive,2017-10-23,N,Web,4049.36
+CUS-01430,Private Individuals,55-64,Drenthe,2015-02-08,Moderately offensive,2022-08-12,Y,App,74314.98
+CUS-01431,Private Individuals,45-54,Noord-Holland,2020-02-19,Offensive,2024-09-30,Y,Web,620.79
+CUS-01432,Private Individuals,18-24,Limburg,2021-07-07,Moderately offensive,2024-05-26,N,App,11547.32
+CUS-01433,Private Individuals,25-34,Flevoland,2019-08-11,EXPIRED,,Y,App,18320.58
+CUS-01434,Private Individuals,35-44,Zeeland,2025-04-10,Neutral,2026-03-20,Y,Web,3638.2
+CUS-01435,Private Individuals,25-34,Drenthe,2021-12-30,Moderately offensive,2022-12-26,Y,Web,17139.39
+CUS-01436,Private Individuals,55-64,Noord-Brabant,2020-10-14,Moderately defensive,2025-05-11,Y,App,2247.36
+CUS-01437,Private Individuals,35-44,Noord-Holland,2024-10-02,Offensive,2026-07-11,N,App,37747.89
+CUS-01438,Private Individuals,35-44,Friesland,2026-03-27,Neutral,2026-09-13,Y,Web,29548.2
+CUS-01439,Private Individuals,65+,Utrecht,2025-08-12,Moderately offensive,2025-08-26,Y,App,3459.46
+CUS-01440,Private Individuals,65+,Groningen,2019-02-01,Defensive,2019-03-23,N,App,21682.4
+CUS-01441,Private Individuals,55-64,Zuid-Holland,2025-11-21,Offensive,2026-11-06,Y,App,19521.4
+CUS-01442,Private Individuals,55-64,Noord-Brabant,2025-03-28,Moderately offensive,2025-08-15,Y,App,22913.93
+CUS-01443,Private Individuals,55-64,Noord-Holland,2017-08-13,Moderately defensive,2023-02-25,N,App,5760.68
+CUS-01444,Private Individuals,55-64,Noord-Holland,2022-08-01,Offensive,2024-07-31,Y,Web,5102.82
+CUS-01445,Private Individuals,18-24,Groningen,2022-12-31,Moderately defensive,2026-10-24,Y,Branch/phone,3953.31
+CUS-01446,Private Individuals,35-44,Drenthe,2018-04-05,Moderately offensive,2021-11-05,Y,App,18666.38
+CUS-01447,Private Individuals,45-54,Flevoland,2020-07-24,Offensive,2022-01-30,N,Web,4385.31
+CUS-01448,Private Individuals,25-34,Zeeland,2018-02-19,Offensive,2026-03-15,N,App,4760.21
+CUS-01449,Private Individuals,35-44,Gelderland,2025-01-16,Offensive,2026-02-01,Y,App,24245.09
+CUS-01450,Private Individuals,65+,Zeeland,2019-04-06,Offensive,2021-04-27,Y,App,9538.07
+CUS-01451,Private Individuals,25-34,Flevoland,2015-09-28,Moderately defensive,2017-07-24,Y,App,38264.29
+CUS-01452,Private Individuals,45-54,Flevoland,2015-12-14,Moderately defensive,2017-12-19,Y,App,230402.19
+CUS-01453,Private Individuals,55-64,Noord-Holland,2017-07-30,Moderately defensive,2017-10-01,N,Advisor,4801.1
+CUS-01454,Private Individuals,45-54,Utrecht,2016-03-27,Moderately defensive,2016-06-08,Y,Web,2667.19
+CUS-01455,Private Individuals,35-44,Noord-Brabant,2019-04-26,Offensive,2020-05-17,Y,Advisor,106696.66
+CUS-01456,Private Individuals,35-44,Flevoland,2023-05-13,Defensive,2024-01-05,Y,Branch/phone,11581.92
+CUS-01457,Private Individuals,25-34,Groningen,2014-12-07,Defensive,2016-12-07,Y,App,18421.54
+CUS-01458,Private Individuals,25-34,Drenthe,2015-11-08,Defensive,2021-06-22,Y,App,7728.32
+CUS-01459,Private Individuals,65+,Noord-Holland,2022-08-15,Moderately offensive,2022-10-17,Y,Web,9010.56
+CUS-01460,Private Individuals,45-54,Gelderland,2015-07-18,Defensive,2026-10-21,Y,Web,20358.65
+CUS-01461,Private Individuals,18-24,Friesland,2016-12-15,Moderately defensive,2023-06-13,Y,App,5712.03
+CUS-01462,Business Banking,35-44,Drenthe,2015-07-10,Offensive,2020-08-16,N,Advisor,94808.87
+CUS-01463,Private Individuals,25-34,Limburg,2020-09-27,Offensive,2024-01-08,N,App,9247.81
+CUS-01464,Private Banking,45-54,Noord-Holland,2015-10-29,Defensive,2024-04-16,Y,Branch/phone,232385.36
+CUS-01465,Business Banking,35-44,Zuid-Holland,2016-03-17,Defensive,2017-05-16,Y,App,4355.69
+CUS-01466,Private Individuals,55-64,Groningen,2019-03-26,Moderately offensive,2022-03-04,Y,Web,14772.69
+CUS-01467,Business Banking,25-34,Flevoland,2021-05-14,Moderately defensive,2025-12-19,N,Advisor,104508.19
+CUS-01468,Private Individuals,45-54,Noord-Brabant,2016-03-08,Moderately defensive,2025-09-27,N,App,1440.43
+CUS-01469,Business Banking,55-64,Limburg,2015-08-26,Offensive,2024-07-08,N,App,19621.39
+CUS-01470,Private Individuals,65+,Utrecht,2016-09-08,Neutral,2021-09-21,Y,Advisor,127658.1
+CUS-01471,Private Individuals,18-24,Flevoland,2015-10-24,Moderately offensive,2023-09-05,Y,App,2502.03
+CUS-01472,Private Individuals,45-54,Zuid-Holland,2022-11-25,Moderately defensive,2024-08-23,Y,App,217652.49
+CUS-01473,Private Individuals,55-64,Flevoland,2026-08-03,Moderately defensive,2026-10-02,Y,Web,16981.81
+CUS-01474,Private Individuals,55-64,Gelderland,2023-01-22,Moderately defensive,2024-11-12,Y,App,2986.41
+CUS-01475,Private Individuals,25-34,Drenthe,2018-04-15,Offensive,2025-09-07,Y,Web,65017.18
+CUS-01476,Private Individuals,55-64,Zeeland,2020-09-26,Neutral,2022-07-07,Y,App,4166.91
+CUS-01477,Private Individuals,45-54,Noord-Holland,2023-08-06,Moderately offensive,2025-11-29,N,App,87900.01
+CUS-01478,Private Individuals,45-54,Gelderland,2025-09-24,Neutral,2025-12-25,Y,Advisor,11054.64
+CUS-01479,Private Individuals,65+,Zeeland,2020-04-08,EXPIRED,,N,App,12688.32
+CUS-01480,Private Individuals,25-34,Noord-Holland,2015-01-28,Neutral,2025-12-31,N,Web,3805.22
+CUS-01481,Private Individuals,18-24,Noord-Brabant,2019-01-26,Moderately defensive,2023-01-14,N,Web,4471.7
+CUS-01482,Private Individuals,35-44,Overijssel,2015-08-25,Neutral,2022-01-27,Y,Branch/phone,4315.1
+CUS-01483,Private Individuals,55-64,Zeeland,2024-06-07,Moderately defensive,2026-03-12,N,Branch/phone,3347.25
+CUS-01484,Private Individuals,35-44,Flevoland,2021-11-03,Moderately defensive,2026-06-26,N,App,6739.38
+CUS-01485,PB,25-34,Overijssel,2026-10-11,Neutral,2026-11-05,Y,Advisor,535481.85
+CUS-01486,Business Banking,35-44,Drenthe,2015-03-12,Defensive,2016-04-13,Y,App,23017.77
+CUS-01487,Private Individuals,45-54,Overijssel,2023-06-01,Moderately defensive,2025-04-26,Y,App,6049.79
+CUS-01488,Business Banking,25-34,Gelderland,2021-12-28,Defensive,2024-06-09,N,App,98678.78
+CUS-01489,Private Individuals,25-34,Groningen,2026-05-03,Offensive,2026-08-10,Y,App,18447.76
+CUS-01490,Private Individuals,45-54,Friesland,2019-07-24,Defensive,2024-02-10,N,App,2987.4
+CUS-01491,Private Individuals,25-34,Overijssel,2017-06-10,Moderately defensive,2024-05-16,Y,App,11998.76
+CUS-01492,Private Individuals,65+,Groningen,2017-12-22,Moderately offensive,2024-12-13,Y,App,9403.14
+CUS-01493,Private Individuals,35-44,Groningen,2022-06-03,,,N,Advisor,40358.28
+CUS-01494,Private Individuals,55-64,Zuid-Holland,2016-05-27,Moderately offensive,2019-06-16,Y,Branch/phone,3208.32
+CUS-01495,Private Individuals,45-54,Groningen,2014-10-04,Moderately offensive,2017-05-22,Y,App,18172.57
+CUS-01496,Private Individuals,25-34,Drenthe,2016-12-02,Moderately offensive,2021-01-14,N,Web,6402.81
+CUS-01497,Private Individuals,45-54,Flevoland,2016-09-06,Defensive,2019-09-18,Y,App,4148.09
+CUS-01498,Private Individuals,35-44,Utrecht,2025-09-07,Defensive,2025-10-05,Y,Web,6423.18
+CUS-01499,Private Individuals,35-44,Limburg,2014-06-01,Moderately defensive,2026-02-10,Y,App,8272.79
+CUS-01500,Business Banking,18-24,Noord-Brabant,2018-01-06,Moderately offensive,2026-01-31,N,App,25523.49
+CUS-01501,Private Individuals,45-54,Overijssel,2026-06-22,Moderately offensive,2026-10-04,Y,App,3586.38
+CUS-01502,Private Individuals,35-44,Zeeland,2014-02-27,Moderately defensive,2019-08-21,N,App,4143.52
+CUS-01503,Private Individuals,55-64,Flevoland,2019-11-26,Defensive,2020-11-09,N,App,10205.53
+CUS-01504,Private Individuals,25-34,Noord-Brabant,2015-04-26,Offensive,2023-05-03,Y,App,11594.22
+CUS-01505,Private Individuals,35-44,Friesland,2015-12-09,Defensive,2026-09-21,Y,App,13300.04
+CUS-01506,Private Individuals,45-54,Flevoland,2014-09-30,Moderately defensive,2026-11-06,Y,App,33025.43
+CUS-01507,Private Individuals,35-44,Gelderland,2024-08-16,Moderately offensive,2026-02-23,N,App,11655.16
+CUS-01508,Private Individuals,25-34,Groningen,2016-05-31,Moderately defensive,2025-12-01,Y,Advisor,1236.87
+CUS-01509,Business Banking,45-54,Zuid-Holland,2022-08-11,Offensive,2025-10-26,N,App,215181.05
+CUS-01510,Private Individuals,35-44,Friesland,2018-06-26,Offensive,2025-03-16,N,Advisor,31432.3
+CUS-01511,Private Individuals,45-54,Zuid-Holland,2018-02-15,Offensive,2022-09-11,Y,Advisor,24066.79
+CUS-01512,Private Individuals,35-44,Gelderland,2015-03-05,Moderately defensive,2022-12-27,Y,App,2607.42
+CUS-01513,Private Individuals,35-44,Zuid-Holland,2023-10-03,Defensive,2024-05-27,N,App,99882.82
+CUS-01514,PRIVATE_BANKING,25-34,Drenthe,2016-10-12,Moderately defensive,2023-06-21,Y,App,20758.96
+CUS-01515,Private Individuals,55-64,Noord-Holland,2026-08-31,Offensive,2026-09-17,N,App,1813.63
+CUS-01516,Private Individuals,65+,Friesland,2014-07-30,Moderately offensive,2023-11-17,N,App,6171.81
+CUS-01517,Private Individuals,25-34,Zuid-Holland,2020-04-22,EXPIRED,,Y,Advisor,4535.84
+CUS-01518,Private Individuals,45-54,Zeeland,2018-11-27,Neutral,2020-05-26,Y,App,16638.21
+CUS-01519,Private Individuals,25-34,Gelderland,2018-01-20,Neutral,2022-05-13,Y,Web,3012.73
+CUS-01520,Private Individuals,45-54,Drenthe,2017-11-12,Moderately defensive,2018-01-08,N,Advisor,16449.65
+CUS-01521,Private Individuals,25-34,Friesland,2020-07-19,Offensive,2020-09-28,Y,App,47059.7
+CUS-01522,Business Banking,55-64,Flevoland,2021-09-20,Defensive,2022-04-04,Y,App,14448.83
+CUS-01523,Private Individuals,55-64,Noord-Holland,2022-12-25,Offensive,2026-11-25,N,Advisor,14596.63
+CUS-01524,Business Banking,25-34,Utrecht,2020-02-20,Moderately defensive,2024-05-31,N,Web,107481.4
+CUS-01525,Private Individuals,65+,Flevoland,2017-11-19,Defensive,2021-03-27,N,Advisor,16378.25
+CUS-01526,Private Individuals,65+,Groningen,2024-05-20,,,Y,Web,33252.48
+CUS-01527,Private Individuals,18-24,Zuid-Holland,2025-06-18,Moderately defensive,2025-11-11,N,App,7670.58
+CUS-01528,Private Individuals,45-54,Zuid-Holland,2026-04-24,Neutral,2026-11-23,Y,Advisor,16114.9
+CUS-01529,Private Individuals,55-64,Utrecht,2025-02-07,Offensive,2025-10-05,N,Advisor,9596.72
+CUS-01530,Private Individuals,65+,Flevoland,2014-10-08,Neutral,2017-07-11,Y,App,226282.59
+CUS-01531,Private Individuals,25-34,Groningen,2014-01-10,,,N,Web,25248.96
+CUS-01532,Private Individuals,18-24,Noord-Holland,2015-05-26,Moderately defensive,2015-11-18,Y,Web,10712.17
+CUS-01533,Private Individuals,18-24,Noord-Brabant,2024-08-13,Neutral,2026-08-26,Y,App,12908.74
+CUS-01534,Private Individuals,35-44,Noord-Holland,2019-04-18,Defensive,2024-07-20,Y,App,62512.78
+CUS-01535,Private Individuals,65+,Overijssel,2016-05-26,Moderately defensive,2023-09-09,Y,Web,1209.06
+CUS-01536,Private Individuals,55-64,Flevoland,2018-05-03,Offensive,2024-10-28,Y,Web,18802.83
+CUS-01537,Private Individuals,45-54,Drenthe,2014-03-22,Moderately offensive,2024-01-21,N,Advisor,3932.12
+CUS-01538,Private Individuals,55-64,Zeeland,2015-12-07,Moderately defensive,2019-04-03,Y,App,25496.15
+CUS-01539,Private Individuals,25-34,Zuid-Holland,2024-10-26,Moderately offensive,2026-02-04,N,App,17600.33
+CUS-01540,Private Individuals,55-64,Zuid-Holland,2026-04-12,Offensive,2026-09-19,N,Advisor,24987.9
+CUS-01541,Business Banking,25-34,Utrecht,2022-04-04,Offensive,2023-07-06,Y,App,54687.49
+CUS-01542,Private Individuals,25-34,Overijssel,2026-08-12,Moderately offensive,2026-11-07,Y,App,3270.24
+CUS-01543,Private Individuals,45-54,Utrecht,2019-08-24,Neutral,2021-03-15,Y,Advisor,4523.41
+CUS-01544,Private Individuals,35-44,Groningen,2022-11-22,Neutral,2023-02-08,N,App,16230.33
+CUS-01545,Private Individuals,18-24,Noord-Holland,2024-01-25,Defensive,2024-09-27,N,App,17480.61
+CUS-01546,Business Banking,55-64,Groningen,2016-05-28,Offensive,2025-10-12,N,Web,67173.27
+CUS-01547,Private Individuals,45-54,Zeeland,2022-08-23,Defensive,2025-06-10,Y,App,15348.15
+CUS-01548,Private Individuals,35-44,Zuid-Holland,2023-02-27,Moderately defensive,2025-12-19,N,Web,5134.03
+CUS-01549,Private Individuals,55-64,Zuid-Holland,2025-09-29,EXPIRED,,Y,Web,3614.67
+CUS-01550,PB,35-44,Zuid-Holland,2024-12-03,Defensive,2025-12-21,Y,Web,53373.15
+CUS-01551,Private Individuals,45-54,Noord-Holland,2015-12-13,Defensive,2020-04-29,N,App,39138.77
+CUS-01552,Private Individuals,25-34,Drenthe,2019-02-25,Offensive,2026-07-30,N,Advisor,4271.79
+CUS-01553,Private Individuals,45-54,Utrecht,2025-10-30,Offensive,2026-09-24,N,Web,5088.54
+CUS-01554,Business Banking,25-34,Zeeland,2016-08-25,EXPIRED,,Y,App,38905.46
+CUS-01555,Business Banking,45-54,Overijssel,2024-11-15,Neutral,2026-02-05,Y,App,90300.22
+CUS-01556,Private Individuals,55-64,Overijssel,2025-10-10,EXPIRED,,Y,App,17992.01
+CUS-01557,Private Individuals,35-44,Utrecht,2025-05-02,EXPIRED,,Y,Web,7147.45
+CUS-01558,PRIVATE_BANKING,18-24,Groningen,2017-10-06,Offensive,2022-06-09,Y,Web,63190.2
+CUS-01559,Private Individuals,35-44,Noord-Brabant,2024-12-24,Offensive,2025-08-20,Y,App,45317.87
+CUS-01560,Private Individuals,35-44,Limburg,2022-05-30,Defensive,2024-12-29,Y,App,5911.13
+CUS-01561,Private Individuals,18-24,Zeeland,2017-03-31,Defensive,2019-03-21,N,App,41126.51
+CUS-01562,Private Individuals,35-44,Friesland,2019-07-01,Neutral,2026-11-10,Y,Web,11061.56
+CUS-01563,Private Individuals,35-44,Gelderland,2017-09-10,Moderately offensive,2017-09-10,Y,Advisor,22897.31
+CUS-01564,Private Individuals,18-24,Friesland,2017-10-22,Moderately offensive,2023-04-11,Y,Web,15754.7
+CUS-01565,Private Individuals,65+,Overijssel,2026-10-16,Defensive,2026-11-29,N,Advisor,7609.92
+CUS-01566,PB,45-54,Flevoland,2017-07-25,Defensive,2023-09-01,Y,Web,446199.33
+CUS-01567,Private Individuals,45-54,Utrecht,2020-03-15,Offensive,2025-11-03,Y,App,9780.54
+CUS-01568,Private Individuals,45-54,Zeeland,2020-08-04,Neutral,2022-10-03,Y,Branch/phone,4312.37
+CUS-01569,Private Individuals,45-54,Utrecht,2014-12-05,Moderately offensive,2021-07-10,Y,App,6365.97
+CUS-01570,Business Banking,35-44,Noord-Holland,2024-12-31,Defensive,2026-05-08,N,Advisor,50158.51
+CUS-01571,Private Individuals,35-44,Groningen,2017-03-26,Neutral,2018-07-12,N,Web,35137.53
+CUS-01572,Private Individuals,18-24,Noord-Brabant,2020-01-29,Neutral,2025-12-23,N,Advisor,20885.94
+CUS-01573,Private Individuals,35-44,Groningen,2014-07-09,Defensive,2017-01-10,N,App,1537.68
+CUS-01574,Private Individuals,25-34,Noord-Brabant,2025-09-17,Moderately offensive,2026-04-12,N,App,24444.67
+CUS-01575,Private Individuals,25-34,Flevoland,2024-09-19,Moderately defensive,2024-12-14,Y,App,35383.51
+CUS-01576,Private Individuals,25-34,Limburg,2018-10-04,Defensive,2025-08-07,Y,Web,7525.47
+CUS-01577,Private Individuals,35-44,Friesland,2020-02-06,Defensive,2021-05-02,Y,App,4786.24
+CUS-01578,Private Individuals,45-54,Zuid-Holland,2017-04-20,Neutral,2021-06-22,N,App,6120.92
+CUS-01579,Private Individuals,65+,Groningen,2021-10-30,Offensive,2025-03-10,Y,App,6811.24
+CUS-01580,Private Individuals,65+,Noord-Holland,2020-11-11,Offensive,2022-09-15,N,Web,5206.31
+CUS-01581,Private Individuals,25-34,Limburg,2021-03-30,Neutral,2025-04-28,Y,App,13365.69
+CUS-01582,Business Banking,35-44,Zeeland,2023-09-12,Defensive,2026-11-30,Y,App,116316.66
+CUS-01583,Private Individuals,55-64,Utrecht,2021-05-31,Defensive,2025-10-11,N,App,7427.24
+CUS-01584,Business Banking,45-54,Utrecht,2016-04-13,Moderately offensive,2020-01-28,Y,Advisor,46157.23
+CUS-01585,Private Individuals,25-34,Drenthe,2015-03-10,Defensive,2023-01-07,N,App,8202.15
+CUS-01586,Private Individuals,35-44,Drenthe,2015-09-18,Defensive,2016-02-02,Y,Web,6321.52
+CUS-01587,Business Banking,65+,Overijssel,2023-01-25,Moderately defensive,2023-08-30,N,Branch/phone,290715.57
+CUS-01588,Private Individuals,55-64,Gelderland,2022-11-04,Offensive,2025-08-19,Y,Web,1671.77
+CUS-01589,Private Individuals,55-64,Flevoland,2017-07-21,Moderately offensive,2026-08-01,Y,Web,27930.16
+CUS-01590,Private Individuals,65+,Drenthe,2025-09-20,Defensive,2026-04-20,N,Advisor,8192.33
+CUS-01591,Private Banking,25-34,Zuid-Holland,2025-11-21,Neutral,2026-10-14,N,Web,165909.66
+CUS-01592,Private Individuals,65+,Groningen,2024-04-27,Neutral,2025-08-04,Y,App,15917.74
+CUS-01593,Private Individuals,55-64,Noord-Brabant,2015-09-04,Neutral,2025-11-19,Y,Web,3834.97
+CUS-01594,Private Individuals,45-54,Noord-Holland,2026-06-27,Offensive,2026-08-18,Y,Web,22531.81
+CUS-01595,Private Individuals,65+,Gelderland,2018-06-24,Offensive,2025-03-30,Y,App,2704.38
+CUS-01596,Private Individuals,45-54,Zuid-Holland,2022-08-11,Moderately defensive,2025-04-27,Y,Web,12709.96
+CUS-01597,Private Individuals,45-54,Limburg,2014-05-27,Moderately offensive,2022-12-05,N,Web,2843.49
+CUS-01598,Private Individuals,45-54,Limburg,2014-12-17,EXPIRED,,Y,Web,21096.45
+CUS-01599,Private Individuals,25-34,Overijssel,2022-02-21,Defensive,2026-08-13,Y,Web,7308.75
+CUS-01600,Private Individuals,55-64,Noord-Holland,2018-03-18,Defensive,2022-08-14,N,App,31194.41
+CUS-01601,Private Individuals,55-64,Zuid-Holland,2018-09-05,,,N,App,5255.0
+CUS-01602,Private Individuals,65+,Limburg,2020-12-03,Moderately defensive,2025-09-27,N,Branch/phone,3910.26
+CUS-01603,Private Individuals,35-44,Zuid-Holland,2014-05-24,Moderately defensive,2024-01-16,N,App,3250.0
+CUS-01604,Private Individuals,55-64,Zuid-Holland,2019-12-25,Neutral,2025-07-02,N,Web,10616.18
+CUS-01605,Private Individuals,35-44,Drenthe,2015-10-16,Neutral,2021-02-10,N,App,84495.99
+CUS-01606,Business Banking,25-34,Flevoland,2016-12-06,Offensive,2023-12-19,Y,Web,50414.64
+CUS-01607,Private Individuals,65+,Overijssel,2014-02-07,Moderately defensive,2024-08-01,Y,App,12904.26
+CUS-01608,Private Individuals,35-44,Groningen,2021-10-26,Defensive,2023-12-13,Y,Advisor,8178.07
+CUS-01609,Private Individuals,18-24,Zuid-Holland,2026-08-08,Neutral,2026-08-24,N,App,11921.57
+CUS-01610,Private Individuals,65+,Gelderland,2025-03-13,Neutral,2026-07-07,N,App,5909.52
+CUS-01611,Business Banking,35-44,Friesland,2016-10-03,Moderately offensive,2022-08-15,N,App,81420.8
+CUS-01612,Private Individuals,65+,Noord-Holland,2025-01-07,Defensive,2025-04-28,N,Web,173158.16
+CUS-01613,Business Banking,35-44,Drenthe,2022-05-06,Defensive,2025-08-01,N,Branch/phone,25756.41
+CUS-01614,Private Individuals,55-64,Zeeland,2020-02-14,Neutral,2022-12-13,Y,Web,7250.83
+CUS-01615,PB,55-64,Overijssel,2021-05-31,Offensive,2021-06-01,Y,Advisor,101676.38
+CUS-01616,Private Individuals,35-44,Limburg,2019-10-03,Moderately offensive,2025-08-17,Y,Advisor,19550.45
+CUS-01617,Private Individuals,55-64,Limburg,2018-11-24,Offensive,2023-11-06,N,Web,17999.57
+CUS-01618,Private Individuals,55-64,Groningen,2014-04-01,Defensive,2018-10-16,N,Web,11247.35
+CUS-01619,Private Individuals,45-54,Drenthe,2019-10-26,Defensive,2026-07-31,Y,Web,8644.89
+CUS-01620,Private Individuals,25-34,Limburg,2020-07-09,Moderately offensive,2026-02-09,Y,App,7313.72
+CUS-01621,Private Individuals,65+,Zeeland,2023-09-08,Moderately offensive,2025-07-02,Y,App,7304.02
+CUS-01622,Private Individuals,25-34,Noord-Holland,2026-06-30,Moderately offensive,2026-07-14,Y,Web,11505.54
+CUS-01623,Business Banking,55-64,Noord-Brabant,2015-10-24,Moderately offensive,2023-07-29,Y,App,6214.11
+CUS-01624,Private Individuals,35-44,Gelderland,2015-03-04,Neutral,2016-12-24,N,Web,4727.02
+CUS-01625,Private Individuals,55-64,Limburg,2015-12-06,Offensive,2018-11-06,N,Web,13793.22
+CUS-01626,Private Individuals,45-54,Zuid-Holland,2022-05-02,Moderately defensive,2024-12-24,Y,Advisor,7151.88
+CUS-01627,Private Individuals,55-64,Friesland,2019-03-18,Moderately offensive,2022-10-30,N,Web,13367.15
+CUS-01628,Private Individuals,45-54,Gelderland,2016-07-29,Defensive,2016-08-13,Y,App,1942.63
+CUS-01629,Private Individuals,25-34,Noord-Brabant,2015-11-19,Neutral,2024-09-14,Y,Web,6633.3
+CUS-01630,Private Individuals,55-64,Drenthe,2025-05-04,Defensive,2026-09-20,Y,Advisor,4438.1
+CUS-01631,Private Individuals,45-54,Utrecht,2025-06-10,Offensive,2026-01-19,Y,App,7581.91
+CUS-01632,Private Individuals,35-44,Groningen,2015-02-24,Moderately offensive,2024-10-20,N,Web,18705.33
+CUS-01633,Private Individuals,25-34,Limburg,2018-04-10,Offensive,2025-05-19,Y,App,1864.74
+CUS-01634,Private Individuals,25-34,Overijssel,2020-08-16,Moderately defensive,2022-12-07,N,App,6493.74
+CUS-01635,Private Individuals,35-44,Friesland,2025-06-01,Defensive,2026-07-29,Y,App,7160.12
+CUS-01636,Private Individuals,65+,Friesland,2024-10-20,Moderately offensive,2024-11-04,Y,App,8307.92
+CUS-01637,Business Banking,25-34,Limburg,2023-03-17,Moderately defensive,2024-05-19,Y,App,25435.09
+CUS-01638,Private Individuals,35-44,Zeeland,2017-09-07,Neutral,2021-12-26,N,Advisor,4409.29
+CUS-01639,Private Individuals,35-44,Zeeland,2017-03-22,,,N,Branch/phone,10164.5
+CUS-01640,Private Individuals,55-64,Utrecht,2023-07-07,Moderately defensive,2024-01-09,Y,App,134539.71
+CUS-01641,Private Individuals,55-64,Gelderland,2016-08-28,Moderately offensive,2025-11-09,Y,Web,11031.52
+CUS-01642,Private Individuals,45-54,Groningen,2021-03-25,Offensive,2025-11-10,Y,App,4308.19
+CUS-01643,Private Individuals,45-54,Noord-Brabant,2019-03-20,Defensive,2021-12-26,Y,App,36078.63
+CUS-01644,Private Individuals,65+,Zuid-Holland,2022-04-18,Moderately defensive,2026-01-07,N,Advisor,216195.7
+CUS-01645,Private Individuals,65+,Overijssel,2016-10-30,Moderately defensive,2021-01-12,N,App,9432.79
+CUS-01646,PRIVATE_BANKING,35-44,Noord-Holland,2016-12-19,Moderately defensive,2022-08-09,Y,App,472677.52
+CUS-01647,Private Individuals,55-64,Flevoland,2017-08-25,Neutral,2021-10-02,Y,Web,19868.79
+CUS-01648,Private Individuals,65+,Noord-Brabant,2020-06-21,Neutral,2021-01-19,Y,App,6632.61
+CUS-01649,PB,55-64,Noord-Holland,2016-05-03,Moderately defensive,2018-05-27,Y,App,456080.29
+CUS-01650,Private Individuals,55-64,Flevoland,2025-12-08,Neutral,2026-07-22,N,App,2976.45
+CUS-01651,Private Individuals,35-44,Gelderland,2017-07-27,Moderately offensive,2018-07-26,Y,App,98765.2
+CUS-01652,Private Individuals,25-34,Zuid-Holland,2017-08-22,Offensive,2020-04-27,Y,Web,21117.92
+CUS-01653,Private Individuals,25-34,Zeeland,2025-04-05,Defensive,2025-11-30,Y,App,575.55
+CUS-01654,Private Individuals,35-44,Utrecht,2019-08-29,Defensive,2020-01-10,Y,App,13603.58
+CUS-01655,Private Individuals,25-34,Drenthe,2020-07-18,Moderately offensive,2023-11-02,N,App,3419.74
+CUS-01656,Private Individuals,35-44,Friesland,2014-03-19,Offensive,2026-09-21,N,App,9797.22
+CUS-01657,Private Individuals,45-54,Flevoland,2025-09-18,Moderately defensive,2026-08-10,Y,App,31716.12
+CUS-01658,Business Banking,45-54,Groningen,2021-03-01,Defensive,2021-08-23,N,App,22871.48
+CUS-01659,Private Individuals,25-34,Noord-Holland,2024-06-14,Moderately offensive,2025-04-05,Y,App,2542.63
+CUS-01660,Private Individuals,18-24,Flevoland,2022-02-21,Offensive,2023-11-28,Y,App,22689.59
+CUS-01661,Private Individuals,35-44,Zeeland,2024-11-17,Moderately defensive,2026-02-09,Y,Web,5123.8
+CUS-01662,Private Individuals,25-34,Overijssel,2021-03-22,Neutral,2024-12-12,Y,App,12130.44
+CUS-01663,Private Individuals,35-44,Noord-Holland,2017-01-01,Defensive,2026-04-12,N,App,37815.39
+CUS-01664,Private Individuals,18-24,Overijssel,2019-11-15,Defensive,2026-09-27,Y,Web,9468.86
+CUS-01665,Business Banking,45-54,Noord-Brabant,2026-06-07,Defensive,2026-06-19,N,App,56174.3
+CUS-01666,Private Individuals,45-54,Overijssel,2021-06-10,Neutral,2024-04-18,Y,Advisor,4679.0
+CUS-01667,PRIVATE_BANKING,55-64,Overijssel,2022-09-29,Neutral,2024-09-16,N,Web,132373.67
+CUS-01668,Business Banking,25-34,Flevoland,2023-06-08,Offensive,2024-08-20,N,Web,173603.9
+CUS-01669,Private Individuals,55-64,Flevoland,2023-04-24,Offensive,2025-10-30,N,App,1786.05
+CUS-01670,Private Individuals,25-34,Gelderland,2020-02-06,Defensive,2026-11-05,Y,App,10825.66
+CUS-01671,Private Individuals,35-44,Zuid-Holland,2024-04-09,Moderately defensive,2024-10-30,Y,Branch/phone,3842.68
+CUS-01672,Private Individuals,18-24,Limburg,2015-11-11,Defensive,2025-06-16,N,App,46568.86
+CUS-01673,Business Banking,45-54,Noord-Holland,2022-02-13,Moderately defensive,2025-01-12,Y,App,36563.4
+CUS-01674,Private Individuals,35-44,Flevoland,2019-10-01,Moderately offensive,2023-05-20,Y,App,2546.77
+CUS-01675,Private Individuals,45-54,Gelderland,2021-12-16,Moderately offensive,2022-02-02,Y,App,30377.47
+CUS-01676,Private Individuals,55-64,Noord-Holland,2015-03-04,Offensive,2025-01-30,Y,Web,10255.42
+CUS-01677,Business Banking,55-64,Zeeland,2020-04-10,Moderately offensive,2024-11-14,N,App,123169.85
+CUS-01678,Private Individuals,35-44,Gelderland,2024-06-14,Moderately defensive,2026-02-05,N,App,14649.28
+CUS-01679,Private Individuals,18-24,Zuid-Holland,2016-07-09,EXPIRED,,Y,App,1124.48
+CUS-01680,Private Individuals,65+,Drenthe,2014-01-25,Defensive,2019-03-21,N,Web,35210.87
+CUS-01681,Private Individuals,65+,Flevoland,2017-03-13,Offensive,2024-08-06,Y,App,4767.03
+CUS-01682,Private Individuals,35-44,Zeeland,2016-10-01,Moderately offensive,2019-07-20,Y,Advisor,6692.74
+CUS-01683,Private Individuals,35-44,Flevoland,2014-11-10,Defensive,2022-02-25,Y,App,6365.69
+CUS-01684,Private Individuals,35-44,Zeeland,2025-07-12,Moderately defensive,2026-10-01,N,Web,3215.21
+CUS-01685,Private Individuals,55-64,Friesland,2016-04-05,Neutral,2020-01-13,Y,App,4648.1
+CUS-01686,Private Individuals,45-54,Flevoland,2024-05-20,Defensive,2024-09-06,N,Web,11195.66
+CUS-01687,Business Banking,18-24,Zeeland,2024-07-09,Moderately defensive,2025-07-07,N,App,45916.74
+CUS-01688,Private Individuals,18-24,Utrecht,2019-02-02,Defensive,2022-08-17,Y,App,7254.68
+CUS-01689,Private Individuals,35-44,Utrecht,2024-07-15,Moderately defensive,2026-11-05,Y,Web,26216.13
+CUS-01690,Private Individuals,25-34,Overijssel,2017-08-17,Defensive,2023-02-18,N,Web,24711.84
+CUS-01691,Private Individuals,65+,Utrecht,2019-11-28,Moderately offensive,2020-03-19,Y,App,17166.98
+CUS-01692,Private Individuals,45-54,Zeeland,2018-06-17,Offensive,2023-09-20,Y,Web,29496.34
+CUS-01693,Private Individuals,55-64,Drenthe,2026-09-14,Defensive,2026-11-07,Y,App,14926.97
+CUS-01694,Private Individuals,35-44,Gelderland,2026-09-09,Moderately defensive,2026-10-08,N,App,46303.08
+CUS-01695,Business Banking,35-44,Overijssel,2024-09-04,Moderately offensive,2024-09-09,N,App,59929.27
+CUS-01696,PB,55-64,Gelderland,2025-05-26,Neutral,2026-01-17,Y,Advisor,147252.95
+CUS-01697,Private Individuals,55-64,Overijssel,2025-05-11,Offensive,2026-06-13,Y,App,19865.61
+CUS-01698,Private Individuals,45-54,Zeeland,2018-09-01,Moderately defensive,2022-09-05,N,Web,13960.63
+CUS-01699,Private Individuals,35-44,Overijssel,2014-08-09,Defensive,2018-04-08,N,Branch/phone,18778.57
+CUS-01700,PB,65+,Drenthe,2025-07-21,Defensive,2026-06-24,Y,Web,42027.63
+CUS-01701,Private Individuals,55-64,Utrecht,2019-08-22,Neutral,2020-04-24,Y,Advisor,38709.87
+CUS-01702,Private Individuals,55-64,Utrecht,2016-05-27,Moderately offensive,2024-11-03,N,App,7070.36
+CUS-01703,Private Individuals,35-44,Gelderland,2025-09-23,EXPIRED,,N,App,3376.11
+CUS-01704,Business Banking,55-64,Friesland,2026-08-27,Neutral,2026-09-14,Y,App,50289.4
+CUS-01705,Private Individuals,65+,Noord-Holland,2020-03-15,,,N,App,4139.74
+CUS-01706,Private Individuals,55-64,Limburg,2025-10-29,Defensive,2026-10-18,Y,App,10893.13
+CUS-01707,Business Banking,55-64,Groningen,2021-05-28,Moderately defensive,2023-01-07,Y,Advisor,80567.33
+CUS-01708,Private Individuals,35-44,Drenthe,2019-12-31,Neutral,2020-01-07,Y,Advisor,15387.06
+CUS-01709,Business Banking,35-44,Drenthe,2025-11-08,Defensive,2025-11-19,Y,App,14867.26
+CUS-01710,Private Individuals,65+,Drenthe,2026-03-31,Neutral,2026-06-14,N,App,6862.82
+CUS-01711,Private Individuals,18-24,Friesland,2020-12-01,Neutral,2023-01-05,Y,App,1672.69
+CUS-01712,Private Individuals,45-54,Drenthe,2022-08-26,Defensive,2023-08-24,Y,App,14449.98
+CUS-01713,Private Individuals,18-24,Drenthe,2021-02-24,Neutral,2023-09-04,Y,App,16380.92
+CUS-01714,Private Individuals,35-44,Zeeland,2024-12-12,Moderately offensive,2025-04-24,Y,App,9695.16
+CUS-01715,PB,55-64,Flevoland,2026-08-26,Defensive,2026-11-04,Y,App,184273.43
+CUS-01716,Private Individuals,65+,Flevoland,2017-08-13,Moderately offensive,2018-02-10,Y,Web,8283.71
+CUS-01717,Private Banking,35-44,Noord-Holland,2017-04-18,Offensive,2023-08-14,N,App,187292.35
+CUS-01718,Private Individuals,35-44,Limburg,2022-03-29,Moderately defensive,2024-01-07,Y,App,27582.49
+CUS-01719,Private Individuals,45-54,Flevoland,2021-08-09,Moderately defensive,2022-12-22,Y,App,9444.85
+CUS-01720,Private Individuals,35-44,Drenthe,2014-10-24,Moderately defensive,2017-04-08,Y,Advisor,15419.77
+CUS-01721,Private Individuals,45-54,Groningen,2015-11-14,Moderately offensive,2022-08-24,N,Web,1887.71
+CUS-01722,Private Individuals,55-64,Overijssel,2022-05-29,Moderately offensive,2026-05-30,Y,App,1351.65
+CUS-01723,Private Individuals,25-34,Groningen,2016-05-27,Moderately defensive,2021-07-21,Y,Web,15946.11
+CUS-01724,Private Individuals,45-54,Noord-Holland,2020-02-08,Neutral,2022-03-13,N,App,5211.71
+CUS-01725,Business Banking,35-44,Drenthe,2020-04-14,Moderately defensive,2020-05-30,Y,Web,126236.38
+CUS-01726,Private Individuals,35-44,Noord-Holland,2026-08-15,Offensive,2026-11-19,Y,App,7365.0
+CUS-01727,Private Individuals,65+,Noord-Holland,2020-07-25,Offensive,2025-04-21,Y,Web,236971.65
+CUS-01728,Private Individuals,25-34,Friesland,2024-06-23,Neutral,2026-01-11,Y,App,4678.0
+CUS-01729,Private Individuals,45-54,Utrecht,2019-11-19,Offensive,2020-05-21,Y,Web,11531.5
+CUS-01730,Private Individuals,55-64,Limburg,2021-11-10,Defensive,2026-08-17,N,App,15497.69
+CUS-01731,Private Individuals,35-44,Zuid-Holland,2014-04-28,Offensive,2022-12-01,N,App,3495.68
+CUS-01732,Business Banking,45-54,Overijssel,2019-07-29,Offensive,2024-09-26,N,Web,119807.97
+CUS-01733,Private Individuals,45-54,Overijssel,2022-04-20,Moderately defensive,2026-06-11,Y,Web,3466.17
+CUS-01734,Business Banking,35-44,Overijssel,2021-02-28,Defensive,2023-09-13,N,Advisor,145308.83
+CUS-01735,Business Banking,65+,Friesland,2023-08-28,Moderately defensive,2025-07-22,N,Advisor,12966.02
+CUS-01736,Private Individuals,35-44,Utrecht,2014-04-25,Moderately offensive,2023-01-01,Y,App,9452.14
+CUS-01737,Business Banking,55-64,Utrecht,2021-11-24,Defensive,2025-01-29,N,Advisor,19223.12
+CUS-01738,Private Individuals,45-54,Limburg,2015-10-09,Moderately offensive,2018-08-18,Y,Web,972.21
+CUS-01739,Business Banking,35-44,Zuid-Holland,2023-12-24,Moderately defensive,2026-08-10,Y,App,7832.25
+CUS-01740,Private Individuals,45-54,Friesland,2017-03-20,Defensive,2026-11-13,Y,Advisor,4395.94
+CUS-01741,Private Individuals,18-24,Flevoland,2015-11-06,Defensive,2018-10-20,Y,Advisor,3802.7
+CUS-01742,Private Individuals,35-44,Noord-Holland,2019-04-15,Moderately defensive,2026-10-05,Y,App,11874.64
+CUS-01743,Private Individuals,25-34,Friesland,2014-12-21,Neutral,2020-06-03,Y,App,20546.08
+CUS-01744,Private Individuals,55-64,Utrecht,2026-08-21,Offensive,2026-11-11,N,Web,3394.68
+CUS-01745,Business Banking,55-64,Zuid-Holland,2020-06-29,Moderately offensive,2022-10-23,Y,App,51253.97
+CUS-01746,Business Banking,65+,Zuid-Holland,2024-10-08,EXPIRED,,Y,App,36941.69
+CUS-01747,Private Individuals,55-64,Gelderland,2015-07-03,Defensive,2023-04-13,N,App,5961.49
+CUS-01748,Private Individuals,35-44,Flevoland,2018-03-08,Moderately defensive,2024-10-19,Y,App,3720.8
+CUS-01749,Private Individuals,25-34,Flevoland,2019-06-20,Moderately offensive,2020-03-16,N,Web,15930.32
+CUS-01750,Business Banking,55-64,Drenthe,2023-12-06,Defensive,2025-01-01,Y,App,76846.69
+CUS-01751,Private Individuals,45-54,Friesland,2024-04-13,Moderately defensive,2026-05-13,N,Advisor,6998.52
+CUS-01752,Private Individuals,35-44,Friesland,2015-11-18,Moderately offensive,2019-10-23,N,App,8954.5
+CUS-01753,Private Individuals,65+,Flevoland,2015-10-07,Neutral,2021-02-05,N,Advisor,4068.68
+CUS-01754,Private Individuals,35-44,Noord-Holland,2014-08-19,Defensive,2020-02-17,Y,App,4861.42
+CUS-01755,Private Individuals,55-64,Overijssel,2017-05-26,Neutral,2024-11-26,N,App,41642.12
+CUS-01756,Private Individuals,25-34,Groningen,2026-05-29,Neutral,2026-06-28,Y,App,6505.69
+CUS-01757,Private Individuals,45-54,Noord-Holland,2015-11-12,,,N,App,18017.87
+CUS-01758,Private Individuals,55-64,Overijssel,2023-07-09,Neutral,2024-05-04,N,App,14075.53
+CUS-01759,Private Individuals,35-44,Gelderland,2016-10-06,Neutral,2019-09-08,N,App,9387.77
+CUS-01760,Private Individuals,18-24,Zeeland,2022-06-08,Moderately offensive,2025-06-04,Y,App,22989.24
+CUS-01761,Private Individuals,35-44,Noord-Brabant,2019-08-30,Moderately offensive,2019-11-25,N,App,14251.56
+CUS-01762,Private Individuals,25-34,Zeeland,2021-06-17,Neutral,2023-09-16,Y,App,37405.62
+CUS-01763,Business Banking,18-24,Groningen,2014-12-04,Neutral,2025-05-30,Y,App,87722.19
+CUS-01764,Private Individuals,45-54,Gelderland,2019-09-07,Moderately offensive,2024-03-19,Y,App,7444.1
+CUS-01765,Private Individuals,35-44,Overijssel,2025-03-03,Offensive,2026-05-08,N,Web,4865.29
+CUS-01766,Private Individuals,45-54,Utrecht,2025-07-20,Offensive,2025-08-16,Y,Web,2887.14
+CUS-01767,Private Individuals,55-64,Friesland,2024-05-09,Moderately defensive,2026-10-04,Y,App,5049.07
+CUS-01768,Private Individuals,25-34,Groningen,2018-04-01,Moderately offensive,2021-11-29,Y,App,19509.26
+CUS-01769,Private Individuals,18-24,Limburg,2020-11-18,Neutral,2024-06-25,N,Web,50875.31
+CUS-01770,Private Banking,35-44,Overijssel,2020-01-26,Defensive,2025-03-24,N,App,106969.12
+CUS-01771,Private Individuals,25-34,Overijssel,2024-04-29,Neutral,2026-09-15,Y,App,1481.67
+CUS-01772,Private Individuals,45-54,Zeeland,2021-09-26,EXPIRED,,Y,App,52645.31
+CUS-01773,Private Individuals,35-44,Limburg,2024-07-14,EXPIRED,,N,Web,32793.82
+CUS-01774,Business Banking,25-34,Drenthe,2014-02-11,Moderately offensive,2020-12-19,Y,App,41511.24
+CUS-01775,Business Banking,18-24,Overijssel,2026-09-28,Defensive,2026-10-09,Y,App,10557.5
+CUS-01776,Private Individuals,55-64,Limburg,2022-04-22,Defensive,2024-10-03,N,App,3495.26
+CUS-01777,Private Individuals,65+,Flevoland,2022-06-01,Offensive,2025-01-20,Y,App,5556.89
+CUS-01778,Private Individuals,55-64,Gelderland,2020-12-14,Moderately offensive,2026-07-09,Y,Web,27146.67
+CUS-01779,Private Individuals,35-44,Limburg,2015-07-08,Offensive,2024-11-22,Y,App,11397.56
+CUS-01780,Private Individuals,55-64,Friesland,2023-12-08,Offensive,2026-04-03,N,App,8783.68
+CUS-01781,Private Individuals,35-44,Zeeland,2022-07-23,Offensive,2024-10-11,N,App,3603.99
+CUS-01782,Private Individuals,25-34,Noord-Holland,2023-07-10,Moderately defensive,2026-07-24,Y,Web,1315.21
+CUS-01783,Private Individuals,35-44,Zeeland,2021-12-15,Moderately defensive,2026-05-29,Y,Web,12764.82
+CUS-01784,Private Individuals,65+,Gelderland,2024-12-31,Neutral,2025-10-20,N,Advisor,6903.55
+CUS-01785,Private Individuals,55-64,Overijssel,2024-08-01,Neutral,2025-05-25,Y,Advisor,97928.77
+CUS-01786,Private Individuals,45-54,Flevoland,2017-09-19,Moderately defensive,2018-01-23,N,App,25678.67
+CUS-01787,Private Individuals,65+,Zuid-Holland,2014-04-30,Moderately defensive,2022-10-24,Y,Web,12625.15
+CUS-01788,Private Individuals,35-44,Flevoland,2024-12-18,Offensive,2026-06-23,Y,App,14387.12
+CUS-01789,Business Banking,55-64,Noord-Brabant,2016-11-15,Offensive,2017-05-12,Y,App,15844.11
+CUS-01790,Private Individuals,45-54,Gelderland,2022-12-03,Defensive,2023-10-12,N,Web,17695.57
+CUS-01791,Private Individuals,65+,Zeeland,2015-07-15,Defensive,2024-05-29,Y,App,8133.65
+CUS-01792,Private Individuals,45-54,Gelderland,2015-11-02,Defensive,2018-04-02,Y,Web,7584.32
+CUS-01793,Private Individuals,45-54,Groningen,2025-03-18,Offensive,2025-12-06,Y,Web,4592.52
+CUS-01794,Private Individuals,65+,Limburg,2024-01-02,Neutral,2025-02-03,Y,App,6940.81
+CUS-01795,Private Individuals,65+,Flevoland,2025-03-03,Moderately defensive,2025-11-21,Y,Advisor,2765.87
+CUS-01796,Business Banking,45-54,Gelderland,2019-11-25,Defensive,2021-01-27,Y,Advisor,17537.18
+CUS-01797,Business Banking,45-54,Gelderland,2024-12-24,,,N,App,409584.86
+CUS-01798,Private Individuals,55-64,Zeeland,2024-10-18,Defensive,2026-02-27,N,App,63910.37
+CUS-01799,Private Individuals,65+,Noord-Holland,2017-10-11,Moderately defensive,2023-02-20,N,App,9560.59
+CUS-01800,Private Banking,25-34,Zuid-Holland,2018-03-05,Defensive,2022-09-17,N,Web,591197.61
+CUS-01801,Private Individuals,45-54,Friesland,2025-05-05,Neutral,2026-01-26,Y,Web,5360.29
+CUS-01802,Private Individuals,65+,Gelderland,2024-06-23,Offensive,2025-07-12,Y,Advisor,25783.51
+CUS-01803,Private Individuals,35-44,Noord-Holland,2025-03-13,Defensive,2025-11-19,Y,App,2773.04
+CUS-01804,Business Banking,55-64,Noord-Brabant,2025-05-18,Moderately offensive,2025-10-17,Y,Advisor,197210.67
+CUS-01805,Business Banking,35-44,Zeeland,2014-12-22,Neutral,2019-10-22,N,App,25774.1
+CUS-01806,Private Individuals,35-44,Zeeland,2016-02-25,Offensive,2023-11-04,Y,Advisor,16730.89
+CUS-01807,Private Individuals,25-34,Zeeland,2014-03-05,Defensive,2019-11-08,Y,App,7539.35
+CUS-01808,Private Individuals,65+,Zuid-Holland,2016-12-28,Moderately defensive,2024-10-30,N,App,9937.96
+CUS-01809,Private Individuals,65+,Gelderland,2022-11-29,Moderately defensive,2023-05-08,N,Advisor,10143.88
+CUS-01810,Private Individuals,35-44,Drenthe,2026-05-31,Offensive,2026-06-15,Y,Advisor,3764.55
+CUS-01811,Private Individuals,35-44,Friesland,2015-08-13,Offensive,2024-11-10,Y,Web,4063.79
+CUS-01812,Private Individuals,35-44,Utrecht,2026-07-16,Moderately offensive,2026-07-20,Y,App,3972.89
+CUS-01813,Private Banking,65+,Noord-Holland,2014-12-26,Moderately defensive,2024-12-11,N,App,1324031.18
+CUS-01814,Private Individuals,25-34,Zuid-Holland,2015-07-23,Defensive,2016-10-18,N,App,4394.85
+CUS-01815,Private Individuals,65+,Noord-Brabant,2025-12-11,Moderately defensive,2026-07-21,Y,App,245053.27
+CUS-01816,Private Individuals,45-54,Gelderland,2022-10-15,Defensive,2024-01-04,Y,App,6420.07
+CUS-01817,Private Individuals,35-44,Limburg,2020-05-13,Moderately offensive,2021-02-19,N,Web,1386.63
+CUS-01818,Private Individuals,35-44,Utrecht,2026-07-05,Neutral,2026-08-21,N,App,9472.23
+CUS-01819,Private Individuals,18-24,Friesland,2024-02-04,Offensive,2026-02-14,Y,App,10883.55
+CUS-01820,Private Individuals,35-44,Friesland,2020-02-23,Moderately defensive,2021-01-11,Y,App,10132.57
+CUS-01821,Private Individuals,25-34,Flevoland,2025-09-02,Neutral,2026-03-12,N,Web,18379.96
+CUS-01822,Private Individuals,35-44,Utrecht,2022-05-30,Offensive,2026-09-22,N,Advisor,133429.97
+CUS-01823,Private Individuals,65+,Utrecht,2022-07-02,Defensive,2024-10-24,Y,App,1818.08
+CUS-01824,Private Individuals,18-24,Friesland,2018-09-24,Moderately offensive,2025-12-04,Y,App,4544.92
+CUS-01825,Private Individuals,18-24,Drenthe,2023-01-08,Defensive,2024-03-17,N,Web,9888.32
+CUS-01826,Private Individuals,18-24,Drenthe,2015-03-15,Offensive,2023-05-30,Y,Advisor,6793.14
+CUS-01827,Private Individuals,35-44,Zeeland,2020-04-23,Moderately defensive,2023-06-28,Y,Web,5038.21
+CUS-01828,Private Individuals,25-34,Noord-Holland,2016-12-29,Moderately defensive,2019-02-17,Y,App,9096.28
+CUS-01829,PB,65+,Limburg,2026-07-21,Neutral,2026-10-09,N,Advisor,169407.38
+CUS-01830,Private Individuals,45-54,Noord-Holland,2016-07-19,Offensive,2023-04-09,Y,Advisor,5715.69
+CUS-01831,Business Banking,55-64,Overijssel,2025-11-07,Defensive,2026-06-10,N,Advisor,102671.91
+CUS-01832,Private Individuals,45-54,Zuid-Holland,2016-09-27,Neutral,2022-12-28,Y,Web,17477.44
+CUS-01833,Private Individuals,55-64,Limburg,2014-06-03,Moderately offensive,2024-04-14,N,App,10425.82
+CUS-01834,Private Individuals,65+,Groningen,2018-03-11,Moderately offensive,2024-01-28,N,App,13545.02
+CUS-01835,Private Individuals,65+,Overijssel,2023-06-26,Neutral,2026-06-21,Y,Web,11689.89
+CUS-01836,Private Individuals,35-44,Utrecht,2025-12-09,Moderately defensive,2026-01-19,N,App,104498.44
+CUS-01837,Private Individuals,55-64,Utrecht,2017-04-09,Offensive,2022-05-27,N,App,151592.26
+CUS-01838,Private Individuals,45-54,Friesland,2020-11-02,Neutral,2025-09-24,Y,Web,6147.62
+CUS-01839,Private Individuals,35-44,Noord-Brabant,2026-09-14,Moderately offensive,2026-11-30,N,Web,9839.08
+CUS-01840,Private Individuals,55-64,Flevoland,2017-03-14,Moderately defensive,2020-05-22,N,App,9437.68
+CUS-01841,Private Individuals,25-34,Overijssel,2026-05-02,Moderately offensive,2026-11-06,N,Advisor,31647.16
+CUS-01842,Private Individuals,25-34,Zeeland,2017-04-02,Neutral,2020-10-06,N,Web,24276.25
+CUS-01843,Private Individuals,45-54,Drenthe,2024-06-08,Offensive,2025-12-15,N,App,30957.44
+CUS-01844,Private Individuals,45-54,Zeeland,2024-12-18,Offensive,2025-12-29,N,Branch/phone,1082.74
+CUS-01845,Private Individuals,45-54,Noord-Holland,2020-05-23,Defensive,2026-08-01,Y,App,22594.0
+CUS-01846,Private Individuals,35-44,Zuid-Holland,2026-08-16,Defensive,2026-11-23,Y,App,549.92
+CUS-01847,Private Individuals,35-44,Friesland,2017-01-04,EXPIRED,,Y,Advisor,3340.28
+CUS-01848,Private Individuals,65+,Utrecht,2018-09-04,Offensive,2021-06-24,N,App,56998.99
+CUS-01849,Private Individuals,65+,Limburg,2025-12-27,Moderately offensive,2026-09-02,Y,App,4020.57
+CUS-01850,PB,65+,Zuid-Holland,2025-02-10,Offensive,2025-08-03,Y,App,1103672.3
+CUS-01851,Private Individuals,45-54,Utrecht,2023-04-03,Moderately offensive,2024-03-28,Y,App,23446.66
+CUS-01852,Private Individuals,55-64,Limburg,2017-06-14,Moderately defensive,2021-01-27,Y,App,22619.52
+CUS-01853,Private Individuals,65+,Zeeland,2023-05-20,Moderately offensive,2023-06-10,N,App,25958.41
+CUS-01854,Business Banking,45-54,Flevoland,2024-04-04,Moderately offensive,2025-07-28,N,App,252920.14
+CUS-01855,Private Individuals,55-64,Zuid-Holland,2015-11-26,Offensive,2023-07-01,N,Advisor,1650.46
+CUS-01856,Private Individuals,45-54,Overijssel,2020-03-01,Defensive,2025-07-30,Y,App,42929.72
+CUS-01857,Private Individuals,45-54,Noord-Holland,2019-07-29,Offensive,2021-04-29,Y,Web,10039.81
+CUS-01858,Business Banking,45-54,Zuid-Holland,2026-02-04,Moderately offensive,2026-06-23,Y,Advisor,44631.51
+CUS-01859,Private Individuals,55-64,Zeeland,2023-05-25,Moderately offensive,2026-02-16,N,App,38130.42
+CUS-01860,Private Individuals,45-54,Flevoland,2022-02-09,Defensive,2023-03-22,N,Web,18462.15
+CUS-01861,Private Individuals,35-44,Groningen,2020-07-21,Moderately defensive,2024-08-08,Y,App,7731.42
+CUS-01862,Business Banking,35-44,Drenthe,2019-05-06,Moderately offensive,2022-03-01,N,App,99502.37
+CUS-01863,Private Individuals,35-44,Utrecht,2015-01-28,Moderately offensive,2018-02-10,Y,Web,17216.39
+CUS-01864,Private Individuals,25-34,Friesland,2024-04-03,Offensive,2024-07-11,N,Web,2626.11
+CUS-01865,Private Individuals,45-54,Noord-Brabant,2023-05-06,Moderately defensive,2024-12-11,Y,Advisor,6895.93
+CUS-01866,Private Individuals,55-64,Zuid-Holland,2020-10-23,Defensive,2026-02-23,Y,Web,4482.35
+CUS-01867,Private Individuals,45-54,Gelderland,2025-01-15,Defensive,2026-11-19,Y,App,9168.09
+CUS-01868,Private Banking,25-34,Zeeland,2019-08-15,Defensive,2026-09-06,Y,App,482312.44
+CUS-01869,Private Individuals,35-44,Gelderland,2019-01-21,Defensive,2019-09-01,Y,Web,26374.22
+CUS-01870,Private Individuals,65+,Overijssel,2017-02-17,Defensive,2017-03-05,N,App,5698.98
+CUS-01871,Private Individuals,45-54,Limburg,2020-03-28,Defensive,2021-08-25,N,Branch/phone,26430.33
+CUS-01872,Private Individuals,45-54,Zeeland,2017-11-28,Moderately offensive,2019-02-20,Y,App,4375.67
+CUS-01873,Private Individuals,45-54,Overijssel,2020-12-27,Offensive,2022-06-11,Y,Web,2606.8
+CUS-01874,Private Individuals,65+,Flevoland,2020-04-30,Moderately offensive,2025-06-19,Y,Advisor,9039.39
+CUS-01875,Private Individuals,35-44,Groningen,2016-04-16,Moderately defensive,2023-09-28,N,Branch/phone,11248.88
+CUS-01876,Private Individuals,55-64,Drenthe,2023-05-17,Neutral,2023-11-28,N,App,14754.23
+CUS-01877,Private Individuals,45-54,Groningen,2023-12-20,Defensive,2026-06-18,N,Branch/phone,11513.04
+CUS-01878,Private Individuals,35-44,Utrecht,2016-08-28,Moderately offensive,2021-06-16,Y,App,17195.65
+CUS-01879,Private Individuals,65+,Flevoland,2026-01-02,Defensive,2026-02-20,Y,App,8060.9
+CUS-01880,Private Individuals,35-44,Utrecht,2021-02-13,Offensive,2025-11-10,Y,Advisor,1387.61
+CUS-01881,Private Individuals,25-34,Flevoland,2021-11-12,Moderately defensive,2023-06-02,Y,App,2701.17
+CUS-01882,Private Individuals,45-54,Utrecht,2025-05-12,Defensive,2026-05-16,Y,Web,1484.23
+CUS-01883,Business Banking,35-44,Friesland,2017-12-19,Defensive,2019-01-27,Y,Advisor,23425.38
+CUS-01884,Private Individuals,35-44,Noord-Holland,2022-07-06,Neutral,2022-11-04,Y,Web,2077.13
+CUS-01885,Private Individuals,45-54,Zeeland,2015-10-30,Neutral,2026-07-28,Y,Web,9288.51
+CUS-01886,Business Banking,45-54,Groningen,2021-09-29,,,Y,Advisor,65042.3
+CUS-01887,Private Individuals,35-44,Noord-Brabant,2016-12-04,Moderately defensive,2017-07-12,Y,App,248948.97
+CUS-01888,Private Individuals,35-44,Friesland,2018-12-27,Defensive,2020-01-30,Y,Web,42205.83
+CUS-01889,Private Individuals,65+,Zuid-Holland,2017-11-16,Moderately offensive,2025-03-21,Y,App,21113.77
+CUS-01890,Private Individuals,25-34,Utrecht,2019-04-17,Offensive,2021-06-18,Y,App,4721.49
+CUS-01891,Business Banking,65+,Flevoland,2018-02-24,Offensive,2022-12-10,Y,App,45249.75
+CUS-01892,Private Individuals,55-64,Limburg,2017-11-09,Neutral,2024-07-30,Y,App,3213.69
+CUS-01893,Private Individuals,45-54,Groningen,2023-11-03,Defensive,2024-02-10,Y,App,4232.92
+CUS-01894,Private Banking,35-44,Groningen,2024-11-29,Offensive,2025-02-15,Y,App,176335.91
+CUS-01895,Private Individuals,25-34,Zuid-Holland,2016-03-07,Neutral,2019-04-13,Y,Web,5077.95
+CUS-01896,Private Individuals,35-44,Flevoland,2021-04-11,Moderately offensive,2023-05-23,Y,Advisor,6567.63
+CUS-01897,Private Individuals,55-64,Zuid-Holland,2020-10-14,,,Y,App,27174.48
+CUS-01898,Private Banking,65+,Gelderland,2014-04-17,Offensive,2021-05-23,N,App,131151.03
+CUS-01899,Private Individuals,65+,Noord-Holland,2014-06-21,Defensive,2016-05-26,Y,Web,7253.11
+CUS-01900,Private Individuals,55-64,Limburg,2018-11-23,Offensive,2024-08-25,Y,App,159410.29
+CUS-01901,Business Banking,35-44,Noord-Holland,2019-07-12,Offensive,2024-11-05,Y,App,105530.6
+CUS-01902,Private Individuals,45-54,Gelderland,2022-12-04,Defensive,2023-06-24,Y,Web,89284.4
+CUS-01903,Private Individuals,65+,Flevoland,2016-09-08,Defensive,2022-12-15,Y,Web,2980.65
+CUS-01904,Private Individuals,25-34,Noord-Brabant,2024-07-10,Offensive,2025-01-18,Y,Web,18261.98
+CUS-01905,Private Individuals,55-64,Drenthe,2015-05-23,Neutral,2025-01-15,N,App,41778.67
+CUS-01906,Private Individuals,45-54,Flevoland,2016-02-19,Defensive,2017-06-20,Y,App,6916.12
+CUS-01907,Private Banking,35-44,Noord-Holland,2016-03-30,Offensive,2021-07-31,Y,Advisor,254593.84
+CUS-01908,Private Individuals,55-64,Drenthe,2016-12-08,Defensive,2018-08-19,N,App,22935.76
+CUS-01909,Private Individuals,35-44,Noord-Holland,2026-06-10,Moderately defensive,2026-06-10,Y,Web,6213.69
+CUS-01910,Private Banking,35-44,Overijssel,2026-05-04,Offensive,2026-09-10,Y,App,235509.55
+CUS-01911,Private Individuals,45-54,Noord-Brabant,2018-09-26,Neutral,2022-04-27,N,Web,11432.79
+CUS-01912,Private Individuals,45-54,Friesland,2017-03-20,Offensive,2020-11-17,N,App,24847.61
+CUS-01913,Private Individuals,55-64,Drenthe,2025-04-07,EXPIRED,,Y,App,4702.91
+CUS-01914,Private Individuals,65+,Gelderland,2024-06-13,Moderately offensive,2024-08-24,N,App,5163.35
+CUS-01915,Private Banking,65+,Zeeland,2018-05-20,Defensive,2025-12-17,Y,App,71777.94
+CUS-01916,Private Individuals,18-24,Noord-Holland,2021-10-26,Moderately defensive,2026-07-24,Y,App,2636.36
+CUS-01917,Private Individuals,55-64,Gelderland,2019-08-27,Offensive,2024-09-26,Y,Branch/phone,4749.82
+CUS-01918,Private Individuals,25-34,Overijssel,2025-02-01,Neutral,2026-10-11,Y,App,18004.72
+CUS-01919,Private Individuals,45-54,Zuid-Holland,2024-01-14,Moderately offensive,2025-08-09,Y,App,87000.53
+CUS-01920,Private Individuals,25-34,Flevoland,2018-05-18,Moderately offensive,2024-02-13,Y,App,8800.59
+CUS-01921,Business Banking,45-54,Friesland,2020-12-07,Defensive,2023-07-15,N,Advisor,139679.82
+CUS-01922,Private Individuals,55-64,Friesland,2015-06-23,Neutral,2023-01-20,Y,Web,6897.83
+CUS-01923,Private Individuals,45-54,Limburg,2024-01-26,Moderately defensive,2025-07-13,Y,Branch/phone,9697.44
+CUS-01924,Business Banking,18-24,Overijssel,2026-01-19,Moderately offensive,2026-02-16,N,Advisor,29897.08
+CUS-01925,Private Individuals,25-34,Zuid-Holland,2024-09-25,EXPIRED,,N,App,30666.28
+CUS-01926,Private Individuals,65+,Zeeland,2021-07-22,Moderately defensive,2022-11-27,N,App,9075.3
+CUS-01927,Private Banking,25-34,Gelderland,2021-10-01,Offensive,2024-10-16,N,App,143438.45
+CUS-01928,Private Individuals,45-54,Groningen,2015-01-30,Moderately defensive,2020-06-01,N,App,4424.1
+CUS-01929,Private Individuals,55-64,Noord-Brabant,2018-06-21,Defensive,2019-11-11,N,App,36514.18
+CUS-01930,Business Banking,35-44,Limburg,2026-02-28,Defensive,2026-04-12,N,Web,19682.14
+CUS-01931,Private Individuals,65+,Limburg,2018-07-20,Moderately offensive,2018-07-28,Y,App,21912.88
+CUS-01932,Private Banking,18-24,Noord-Brabant,2016-11-21,Offensive,2019-06-08,N,App,78582.43
+CUS-01933,Private Individuals,65+,Limburg,2024-08-12,Offensive,2026-08-26,N,Advisor,5733.31
+CUS-01934,Private Individuals,55-64,Noord-Brabant,2017-01-21,Neutral,2025-09-30,N,App,10574.28
+CUS-01935,Private Individuals,45-54,Flevoland,2023-07-25,Defensive,2026-09-06,N,App,17584.78
+CUS-01936,Private Banking,45-54,Limburg,2022-08-11,Moderately offensive,2023-01-17,Y,App,253177.6
+CUS-01937,Business Banking,18-24,Groningen,2026-09-01,Moderately offensive,2026-09-05,Y,Web,12542.99
+CUS-01938,Private Individuals,55-64,Utrecht,2019-11-22,Neutral,2022-12-26,Y,Branch/phone,5046.42
+CUS-01939,Business Banking,45-54,Flevoland,2025-01-03,Offensive,2026-01-19,Y,Web,84384.31
+CUS-01940,Business Banking,45-54,Zeeland,2020-06-14,Moderately offensive,2025-01-20,N,Web,47689.86
+CUS-01941,Private Individuals,55-64,Limburg,2017-07-07,Neutral,2022-11-18,N,App,9552.59
+CUS-01942,Private Individuals,18-24,Flevoland,2025-07-02,Defensive,2026-02-27,N,Web,2991.06
+CUS-01943,Private Individuals,55-64,Utrecht,2022-09-21,Neutral,2023-07-27,Y,Advisor,150312.94
+CUS-01944,Private Individuals,35-44,Noord-Brabant,2016-09-30,Defensive,2019-01-12,Y,Advisor,5357.22
+CUS-01945,Private Individuals,45-54,Drenthe,2022-09-10,Offensive,2026-09-26,N,App,20862.5
+CUS-01946,Private Individuals,35-44,Drenthe,2016-09-03,Offensive,2026-10-25,Y,Branch/phone,5567.75
+CUS-01947,Private Individuals,65+,Groningen,2017-12-01,Moderately offensive,2024-04-26,Y,App,2568.32
+CUS-01948,Private Individuals,65+,Utrecht,2015-07-27,EXPIRED,,N,Branch/phone,27189.11
+CUS-01949,Private Individuals,25-34,Overijssel,2026-02-26,Defensive,2026-10-10,Y,Web,8343.3
+CUS-01950,Private Individuals,35-44,Friesland,2018-08-07,Moderately defensive,2019-12-29,N,App,20616.99
+CUS-01951,Private Individuals,35-44,Noord-Holland,2014-09-20,Neutral,2019-05-14,N,Web,31803.02
+CUS-01952,Business Banking,25-34,Zeeland,2018-09-29,Defensive,2022-09-17,Y,Advisor,28698.0
+CUS-01953,Private Individuals,55-64,Noord-Holland,2025-01-01,EXPIRED,,Y,Advisor,12084.37
+CUS-01954,Business Banking,55-64,Zuid-Holland,2018-04-05,Neutral,2026-10-30,N,App,23978.46
+CUS-01955,Business Banking,18-24,Drenthe,2026-07-08,Defensive,2026-11-10,Y,Advisor,44661.1
+CUS-01956,Private Individuals,55-64,Drenthe,2019-07-26,Defensive,2023-01-07,Y,App,8052.83
+CUS-01957,Business Banking,25-34,Drenthe,2020-08-29,Offensive,2021-01-31,Y,App,61895.73
+CUS-01958,Private Individuals,25-34,Zuid-Holland,2026-04-13,Defensive,2026-08-31,Y,Web,16338.63
+CUS-01959,Private Individuals,55-64,Noord-Holland,2016-05-15,Moderately offensive,2020-03-21,Y,App,3816.35
+CUS-01960,Private Individuals,45-54,Overijssel,2017-04-30,Offensive,2018-07-09,Y,App,7779.83
+CUS-01961,Private Individuals,35-44,Noord-Holland,2024-01-01,Moderately offensive,2026-06-20,Y,App,5018.2
+CUS-01962,Private Individuals,55-64,Noord-Holland,2023-08-27,Moderately defensive,2025-11-21,Y,App,27806.43
+CUS-01963,Private Individuals,35-44,Friesland,2021-01-08,Moderately defensive,2023-02-12,Y,App,6194.76
+CUS-01964,Private Individuals,18-24,Flevoland,2014-02-05,Defensive,2022-08-11,N,Web,15727.05
+CUS-01965,Private Individuals,25-34,Noord-Brabant,2020-03-23,EXPIRED,,N,App,28183.1
+CUS-01966,Private Individuals,35-44,Limburg,2014-11-30,Neutral,2024-10-27,Y,Web,6785.73
+CUS-01967,PB,65+,Drenthe,2014-01-06,Moderately defensive,2017-01-26,Y,App,81712.94
+CUS-01968,Private Individuals,35-44,Noord-Holland,2023-12-29,Neutral,2026-04-22,Y,Web,26510.28
+CUS-01969,Private Individuals,55-64,Utrecht,2022-06-26,Neutral,2025-11-09,Y,App,8155.12
+CUS-01970,Business Banking,35-44,Limburg,2014-11-06,Defensive,2016-09-11,Y,App,13647.95
+CUS-01971,Private Individuals,65+,Limburg,2026-03-16,Moderately defensive,2026-04-11,Y,App,3022.48
+CUS-01972,Private Individuals,55-64,Drenthe,2014-02-09,Offensive,2016-03-08,Y,App,5309.83
+CUS-01973,Business Banking,18-24,Utrecht,2019-04-21,Neutral,2021-02-12,Y,App,165885.35
+CUS-01974,Private Individuals,35-44,Utrecht,2014-01-15,Moderately defensive,2014-11-23,Y,App,11675.85
+CUS-01975,Private Individuals,35-44,Noord-Brabant,2015-12-04,Neutral,2023-12-07,N,App,123131.38
+CUS-01976,Private Individuals,55-64,Friesland,2017-08-06,,,Y,App,8252.42
+CUS-01977,Private Individuals,18-24,Gelderland,2017-02-01,Neutral,2017-12-05,N,Web,21142.97
+CUS-01978,Business Banking,25-34,Noord-Brabant,2023-11-19,Moderately defensive,2024-12-07,N,App,75818.11
+CUS-01979,Private Individuals,45-54,Noord-Brabant,2021-07-10,Neutral,2023-10-01,N,Web,29230.09
+CUS-01980,Private Individuals,25-34,Noord-Brabant,2018-12-06,Moderately offensive,2021-12-27,Y,App,2217.72
+CUS-01981,Private Individuals,45-54,Limburg,2020-05-25,Defensive,2024-12-18,N,Web,45705.8
+CUS-01982,Private Individuals,18-24,Noord-Holland,2023-04-01,Defensive,2023-08-17,N,Web,3539.0
+CUS-01983,Private Individuals,35-44,Gelderland,2024-08-05,Defensive,2026-06-24,N,App,4967.28
+CUS-01984,Business Banking,25-34,Zuid-Holland,2016-08-02,Offensive,2022-06-21,Y,App,9087.15
+CUS-01985,Private Individuals,35-44,Utrecht,2026-10-08,Neutral,2026-10-10,Y,Web,6066.22
+CUS-01986,Private Individuals,55-64,Noord-Holland,2014-07-11,Defensive,2019-11-09,Y,App,3541.76
+CUS-01987,Private Individuals,55-64,Overijssel,2023-08-08,Moderately offensive,2026-03-12,Y,App,194746.57
+CUS-01988,Private Individuals,45-54,Gelderland,2020-09-25,Neutral,2025-02-01,N,App,51234.06
+CUS-01989,Private Individuals,65+,Noord-Holland,2017-02-14,Defensive,2018-07-06,Y,Advisor,7988.48
+CUS-01990,Private Individuals,45-54,Noord-Brabant,2026-04-18,Neutral,2026-05-01,Y,App,1466.99
+CUS-01991,Private Banking,35-44,Noord-Brabant,2020-03-07,Moderately offensive,2021-09-19,Y,Web,589933.89
+CUS-01992,Private Individuals,55-64,Drenthe,2021-07-11,Offensive,2024-04-18,Y,Advisor,7559.5
+CUS-01993,Private Banking,35-44,Limburg,2017-02-04,Offensive,2019-08-17,N,Advisor,64200.64
+CUS-01994,Private Banking,35-44,Noord-Holland,2015-03-12,Defensive,2015-11-08,Y,App,151691.93
+CUS-01995,Private Individuals,55-64,Groningen,2015-03-22,Neutral,2022-11-14,Y,Web,138207.18
+CUS-01996,Private Individuals,25-34,Zuid-Holland,2017-11-03,Neutral,2018-08-09,Y,Web,11235.68
+CUS-01997,Private Individuals,65+,Gelderland,2014-07-14,Neutral,2020-11-23,N,Advisor,177411.49
+CUS-01998,Private Individuals,55-64,Groningen,2025-08-07,Moderately offensive,2025-11-26,N,App,3129.67
+CUS-01999,Private Individuals,35-44,Friesland,2026-05-16,Neutral,2026-09-18,Y,Branch/phone,207924.93
+CUS-02000,Private Individuals,65+,Utrecht,2022-09-22,Moderately defensive,2025-12-01,Y,App,403.53

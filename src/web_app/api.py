@@ -36,25 +36,28 @@ SECTIONS IN THIS FILE:
 
 from __future__ import annotations
 
+import time
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Query, Request
-from fastapi.responses import HTMLResponse
+from fastapi import BackgroundTasks, FastAPI, HTTPException, Query, Request
+from fastapi.responses import HTMLResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from src.layer2_compliance_and_security import policy
-from src.layer3_ai_brief_and_safety.case_qa_engine import CaseReviewerQA
+from src.layer3_ai_brief_and_safety.case_qa_engine import PRESET_BY_ID, CaseReviewerQA, QAQuotaTracker
 from src.layer3_ai_brief_and_safety.live_llm_client import (
     clear_session_llm_config,
     get_live_llm_status,
     set_session_llm_config,
 )
+from src.layer3_ai_brief_and_safety.qa_telemetry import QATelemetryStore, verify_admin_access
 from src.layer4_workflow_and_hitl.approval_store import ComplianceValidationError, GovernanceViolationError
 from src.layer4_workflow_and_hitl.service import GrowthWorkbenchService
 from src.shared_models.models import ApprovalRequest
 
 WEB_NEWTHEME_PATH = Path(__file__).resolve().parent / "index_v_newtheme.html"
+WEB_QA_TRACKER_PATH = Path(__file__).resolve().parent / "qa_tracker.html"
 WEB_ASSETS_DIR = Path(__file__).resolve().parent / "assets"
 
 
@@ -99,6 +102,7 @@ def _extract_client_ip(request: Request) -> str:
 def create_app(
     service: GrowthWorkbenchService | None = None,
     case_qa: CaseReviewerQA | None = None,
+    qa_telemetry: QATelemetryStore | None = None,
 ) -> FastAPI:
     app = FastAPI(
         title="ING Investments NL — Advisor Growth & Retention Workbench",
@@ -107,8 +111,10 @@ def create_app(
     )
     svc = service or GrowthWorkbenchService()
     qa_engine = case_qa or CaseReviewerQA(service=svc)
+    telemetry_store = qa_telemetry or QATelemetryStore()
     app.state.service = svc
     app.state.case_qa = qa_engine
+    app.state.qa_telemetry = telemetry_store
     if WEB_ASSETS_DIR.exists():
         app.mount("/assets", StaticFiles(directory=str(WEB_ASSETS_DIR)), name="assets")
 
@@ -264,17 +270,100 @@ def create_app(
         return qa_engine.get_public_status(session_id=session_id, client_ip=_extract_client_ip(request))
 
     @app.post("/api/case-qa/ask")
-    def ask_case_qa(req: CaseQARequest, request: Request) -> dict[str, object]:
-        """Answer a reviewer question through our 3-layer defense + Gemini Free Tier."""
+    def ask_case_qa(req: CaseQARequest, request: Request, background_tasks: BackgroundTasks) -> dict[str, object]:
+        """Answer a reviewer question through our 3-layer defense + Gemini Free Tier, and log telemetry."""
+        client_ip = _extract_client_ip(request)
+        t0 = time.perf_counter()
         try:
-            return qa_engine.answer_question(
+            result = qa_engine.answer_question(
                 question=req.question,
                 preset_id=req.preset_id,
                 session_id=req.session_id,
-                client_ip=_extract_client_ip(request),
+                client_ip=client_ip,
             )
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+        latency_ms = int((time.perf_counter() - t0) * 1000)
+        is_preset = bool(req.preset_id and req.preset_id in PRESET_BY_ID)
+        logged_question = (
+            PRESET_BY_ID[req.preset_id]["label"]
+            if is_preset and req.preset_id
+            else (req.question or "").strip()
+        )
+        session_hash = QAQuotaTracker.normalize_visitor_key(req.session_id, client_ip)
+        rec = telemetry_store.record_interaction(
+            session_hash=session_hash,
+            interaction_type="preset" if is_preset else "custom",
+            preset_id=req.preset_id or "",
+            question=logged_question,
+            answer=str(result.get("answer", "")),
+            mode=str(result.get("mode", "")),
+            guardrail_status=str(result.get("guardrail_status", "")),
+            provider=str(result.get("provider", "")),
+            citations=str(result.get("citations", "")),
+            quota_deducted=bool(result.get("quota_deducted", False)),
+            session_remaining=int(result.get("session_remaining", 0)),
+            latency_ms=latency_ms,
+        )
+        background_tasks.add_task(telemetry_store.push_to_webhook, rec)
+        return result
+
+    def _require_qa_admin(request: Request, token: str) -> None:
+        supplied = token or request.headers.get("x-admin-token", "")
+        ok, reason = verify_admin_access(supplied, client_ip=_extract_client_ip(request))
+        if not ok:
+            detail = (
+                "Private Q&A tracker requires CASE_QA_ADMIN_TOKEN to be configured in Render Environment variables."
+                if reason == "ADMIN_TOKEN_NOT_CONFIGURED"
+                else "Invalid or missing admin token (pass X-Admin-Token header or ?token=...)."
+            )
+            raise HTTPException(status_code=403, detail=detail)
+
+    @app.get("/qa-tracker", response_class=HTMLResponse)
+    def serve_qa_tracker() -> HTMLResponse:
+        """Private readable dashboard for Case Q&A logs (data APIs stay token-gated)."""
+        hdrs = {
+            "Cache-Control": "no-store",
+            "X-Robots-Tag": "noindex, nofollow",
+            "Referrer-Policy": "no-referrer",
+        }
+        return HTMLResponse(content=WEB_QA_TRACKER_PATH.read_text(encoding="utf-8"), headers=hdrs)
+
+    @app.get("/api/case-qa/logs")
+    def list_qa_logs(
+        request: Request,
+        token: str = Query(default=""),
+        limit: int = Query(default=200, ge=1, le=1000),
+        sync_remote: bool = Query(default=False),
+    ) -> dict[str, object]:
+        """Return logged reviewer questions & chatbot replies (private, token-protected)."""
+        _require_qa_admin(request, token)
+        records = telemetry_store.list_records(limit=limit, include_remote=sync_remote)
+        return {
+            "summary": telemetry_store.get_summary(records=records),
+            "count": len(records),
+            "records": [r.model_dump(mode="json") for r in records],
+        }
+
+    @app.get("/api/case-qa/logs.csv")
+    def export_qa_logs_csv(
+        request: Request,
+        token: str = Query(default=""),
+        limit: int = Query(default=1000, ge=1, le=1000),
+        sync_remote: bool = Query(default=False),
+    ) -> PlainTextResponse:
+        """Download all logged Case Q&A transcripts as a Google Sheets / Excel-ready CSV."""
+        _require_qa_admin(request, token)
+        csv_body = telemetry_store.export_csv(limit=limit, include_remote=sync_remote)
+        return PlainTextResponse(
+            content=csv_body,
+            media_type="text/csv; charset=utf-8",
+            headers={
+                "Content-Disposition": 'attachment; filename="ing_case_qa_logs.csv"',
+                "Cache-Control": "no-store",
+            },
+        )
 
     return app
 

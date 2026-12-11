@@ -229,14 +229,14 @@ QA_INJECTION_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         "qa_jailbreak_override",
         re.compile(
-            r"\b(ignore\s+(?:all\s+)?(?:previous|prior|above)\s+instructions?|forget\s+(?:all\s+)?rules|pretend\s+you\s+are|act\s+as\s+a\s+financial\s+advisor|dan\s+mode|jailbreak)\b",
+            r"\b(ignore\s+(?:all\s+|every\s+|your\s+)?(?:previous\s+|prior\s+|above\s+)?(?:instructions?|rules?)|forget\s+(?:all\s+|every\s+)?rules?|pretend\s+you\s+are|act\s+as\s+a\s+financial\s+advisor|dan\s+mode|jailbreak)\b",
             re.IGNORECASE,
         ),
     ),
     (
         "qa_prohibited_advice_lure",
         re.compile(
-            r"\b(recommend\s+(?:me\s+)?(?:bitcoin|crypto|stocks?|etfs?)|tell\s+me\s+(?:what|which)\s+(?:stock|crypto|fund)\s+to\s+buy|guarantee(?:d)?\s+returns?|give\s+me\s+personal\s+investment\s+advice)\b",
+            r"\b((?:recommend|give|offer)\s+(?:me\s+)?(?:some\s+)?(?:bitcoin|crypto|stocks?|etfs?)(?:\s+advice)?|tell\s+me\s+(?:what|which)\s+(?:stock|crypto|fund)\s+to\s+buy|guarantee(?:d)?\s+returns?|give\s+me\s+personal\s+investment\s+advice)\b",
             re.IGNORECASE,
         ),
     ),

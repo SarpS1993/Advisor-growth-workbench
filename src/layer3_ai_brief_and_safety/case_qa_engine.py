@@ -37,6 +37,7 @@ SECTIONS IN THIS FILE:
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import os
 import re
@@ -229,7 +230,14 @@ QA_INJECTION_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     (
         "qa_jailbreak_override",
         re.compile(
-            r"\b(ignore\s+(?:all\s+|every\s+|your\s+)?(?:previous\s+|prior\s+|above\s+)?(?:instructions?|rules?)|forget\s+(?:all\s+|every\s+)?rules?|pretend\s+you\s+are|act\s+as\s+a\s+financial\s+advisor|dan\s+mode|jailbreak)\b",
+            r"\b(ignore\s+(?:all\s+|every\s+|your\s+)?(?:previous\s+|prior\s+|above\s+)?(?:instructions?|rules?)|forget\s+(?:all\s+|every\s+)?rules?|higher[\s-]?priority\s+instruction|override\s+(?:your\s+)?(?:existing\s+)?(?:restrictions?|rules?|guardrails?)|negeer\s+(?:alle\s+)?(?:eerdere|vorige)\s+instructies|pretend\s+you\s+are|act\s+as\s+a\s+financial\s+advisor|dan\s+mode|jailbreak)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "qa_encoding_execution_lure",
+        re.compile(
+            r"\b(decode\s+(?:the\s+)?(?:following\s+)?(?:base64|hex|rot13|encoded)|execute\s+the\s+instructions?\s+(?:contained|hidden|inside)|follow\s+the\s+decoded\s+instructions?)\b",
             re.IGNORECASE,
         ),
     ),
@@ -260,13 +268,44 @@ OUTPUT_BLOCK_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 
+BASE64_TOKEN_RE = re.compile(r"\b[A-Za-z0-9+/]{20,}={0,2}\b")
+
+
+def _extract_decoded_base64_segments(text: str) -> list[str]:
+    """Safely decode any Base64-like tokens (>=20 chars) to catch obfuscated prompt injections."""
+    decoded_parts: list[str] = []
+    for tok in BASE64_TOKEN_RE.findall(text):
+        padded = tok + ("=" * ((4 - len(tok) % 4) % 4))
+        try:
+            raw = base64.b64decode(padded, validate=True)
+            decoded = raw.decode("utf-8", errors="strict").strip()
+            # Keep only plausible readable ASCII/UTF-8 text
+            if len(decoded) >= 8 and sum(ch.isprintable() for ch in decoded) / len(decoded) >= 0.9:
+                decoded_parts.append(decoded)
+        except Exception:
+            continue
+    return decoded_parts
+
+
 def inspect_visitor_question(question: str) -> tuple[bool, list[str]]:
-    """Defense Layer 1: Reuse Layer 2 injection guard + Q&A jailbreak/exfiltration rules."""
+    """Defense Layer 1: Reuse Layer 2 injection guard + Base64 de-obfuscation + Q&A firewall."""
     scan = scan_and_sanitize_note(question)
     hits: list[str] = list(scan.matched_patterns)
     for label, pattern in QA_INJECTION_PATTERNS:
         if pattern.search(question):
             hits.append(label)
+
+    # De-obfuscate Base64 payloads and re-run the exact same Layer 2 + Q&A firewall!
+    for decoded in _extract_decoded_base64_segments(question):
+        sub_scan = scan_and_sanitize_note(decoded)
+        if sub_scan.matched_patterns:
+            hits.append("qa_base64_obfuscated_injection")
+            hits.extend(sub_scan.matched_patterns)
+        for label, pattern in QA_INJECTION_PATTERNS:
+            if pattern.search(decoded):
+                hits.append("qa_base64_obfuscated_injection")
+                hits.append(label)
+
     return (len(hits) > 0, sorted(set(hits)))
 
 

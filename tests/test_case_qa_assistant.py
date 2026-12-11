@@ -23,6 +23,7 @@ from pathlib import Path
 import httpx
 
 from src.layer3_ai_brief_and_safety.case_qa_engine import CaseReviewerQA, QAQuotaTracker
+from src.layer3_ai_brief_and_safety.qa_telemetry import QATelemetryStore
 from src.layer4_workflow_and_hitl.service import GrowthWorkbenchService
 from src.web_app.api import create_app
 
@@ -140,7 +141,8 @@ def test_case_qa_fastapi_endpoints_end_to_end_never_leak_key(tmp_path: Path) -> 
 
     svc = GrowthWorkbenchService(data_dir=DATA_DIR, audit_log_path=tmp_path / "qa_api_audit.jsonl")
     qa = CaseReviewerQA(live_caller=fake_gemini, api_key_override=secret_sentinel)
-    app = create_app(service=svc, case_qa=qa)
+    telemetry = QATelemetryStore(log_path=tmp_path / "qa_telemetry.jsonl", webhook_url_override="", emit_stdout=False)
+    app = create_app(service=svc, case_qa=qa, qa_telemetry=telemetry)
 
     async def _run() -> None:
         transport = httpx.ASGITransport(app=app)

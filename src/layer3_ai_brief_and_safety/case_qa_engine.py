@@ -62,7 +62,13 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MAX_FREE_QUESTIONS_PER_SESSION = 10
 MAX_GLOBAL_DAILY_LIVE_CALLS = 150
 MAX_QUESTION_CHARS = 500
-GEMINI_QA_MODELS = ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash")
+GEMINI_QA_MODELS = (
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3.8-flash",
+)
+_DISCOVERED_GEMINI_MODELS: list[str] = []
 
 INSTANT_PRESETS: list[dict[str, str]] = [
     {
@@ -395,29 +401,53 @@ def _build_dynamic_repo_context(service: Any | None = None, question: str = "") 
     return "\n\n".join(chunks)
 
 
+def _discover_live_gemini_flash_models(api_key: str, timeout_s: float = 10.0) -> list[str]:
+    """Query Google's /v1beta/models once to auto-discover active generateContent Flash models."""
+    global _DISCOVERED_GEMINI_MODELS
+    if _DISCOVERED_GEMINI_MODELS:
+        return _DISCOVERED_GEMINI_MODELS
+    try:
+        with httpx.Client(timeout=timeout_s) as client:
+            resp = client.get(
+                "https://generativelanguage.googleapis.com/v1beta/models",
+                headers={"x-goog-api-key": api_key},
+            )
+            if resp.status_code != 200:
+                return []
+            models = resp.json().get("models") or []
+        found: list[str] = []
+        for m in models:
+            name = str(m.get("name", "")).replace("models/", "").strip()
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            low = name.lower()
+            if "flash" in low and "image" not in low and "tts" not in low and "audio" not in low and "live" not in low:
+                found.append(name)
+        # Prefer newest flash / flash-lite models first
+        found.sort(reverse=True)
+        _DISCOVERED_GEMINI_MODELS = found[:6]
+        return _DISCOVERED_GEMINI_MODELS
+    except Exception:
+        return []
+
+
 def _call_gemini_qa_text(api_key: str, system_prompt: str, wrapped_question: str, timeout_s: float = 22.0) -> tuple[str, str]:
-    """Call Google Gemini Flash models in fallback order; returns (answer_text, model_used)."""
+    """Call Google Gemini Flash models in fallback order (with live /v1beta/models auto-discovery)."""
     configured = os.getenv("CASE_QA_GEMINI_MODEL", "").strip()
-    models = (configured, *GEMINI_QA_MODELS) if configured else GEMINI_QA_MODELS
-    seen: set[str] = set()
+    candidate_models = list((configured, *GEMINI_QA_MODELS) if configured else GEMINI_QA_MODELS)
+    tried: set[str] = set()
     errors: list[str] = []
 
-    for model in models:
-        if not model or model in seen:
-            continue
-        seen.add(model)
+    def _try_model(model: str) -> tuple[str, str] | None:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        gen_cfg: dict[str, Any] = {
-            "temperature": 0.25,
-            "maxOutputTokens": 1024,
-        }
-        # Disable hidden thinking tokens on Gemini 2.5 Flash so 100% of output budget goes to crisp answers
-        if "2.5" in model:
-            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
         body = {
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": wrapped_question}]}],
-            "generationConfig": gen_cfg,
+            "generationConfig": {
+                "temperature": 0.25,
+                "maxOutputTokens": 1024,
+            },
         }
         try:
             with httpx.Client(timeout=timeout_s) as client:
@@ -429,7 +459,7 @@ def _call_gemini_qa_text(api_key: str, system_prompt: str, wrapped_question: str
                     except Exception:
                         err_msg = resp.text[:120]
                     errors.append(f"{model}:HTTP_{resp.status_code}({err_msg})")
-                    continue
+                    return None
                 data = resp.json()
             candidates = data.get("candidates") or []
             parts = (candidates[0].get("content") or {}).get("parts") or [] if candidates else []
@@ -437,9 +467,27 @@ def _call_gemini_qa_text(api_key: str, system_prompt: str, wrapped_question: str
             if text:
                 return text, f"gemini:{model}"
             errors.append(f"{model}:EMPTY_CANDIDATE")
+            return None
         except Exception as exc:
             errors.append(f"{model}:{type(exc).__name__}")
+            return None
+
+    for model in candidate_models:
+        if not model or model in tried:
             continue
+        tried.add(model)
+        result = _try_model(model)
+        if result is not None:
+            return result
+
+    # Auto-discover active Flash models directly from Google's API if static IDs were rotated
+    for model in _discover_live_gemini_flash_models(api_key):
+        if model in tried:
+            continue
+        tried.add(model)
+        result = _try_model(model)
+        if result is not None:
+            return result
 
     raise RuntimeError(" | ".join(errors) or "Gemini Q&A unavailable")
 

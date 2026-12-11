@@ -41,7 +41,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DEFAULT_MODELS: dict[str, str] = {
     "anthropic": "claude-3-5-sonnet-latest",
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.6-flash",
     "openai": "gpt-4o-mini",
     "custom": "gpt-4o-mini",
 }
@@ -150,7 +150,7 @@ class AnthropicLLMClient:
 class GeminiLLMClient:
     """Calls Google Gemini REST API requesting strict JSON output."""
 
-    def __init__(self, api_key: str, model: str = "gemini-2.5-flash", timeout_s: float = 25.0) -> None:
+    def __init__(self, api_key: str, model: str = "gemini-3.6-flash", timeout_s: float = 25.0) -> None:
         self.api_key = api_key
         self.model = model
         self.timeout_s = timeout_s
@@ -167,7 +167,7 @@ class GeminiLLMClient:
             },
         }
         with httpx.Client(timeout=self.timeout_s) as client:
-            resp = client.post(url, params={"key": self.api_key}, json=body)
+            resp = client.post(url, headers={"x-goog-api-key": self.api_key, "Content-Type": "application/json"}, json=body)
             resp.raise_for_status()
             data = resp.json()
         return str(data["candidates"][0]["content"]["parts"][0]["text"])

@@ -143,7 +143,7 @@ def test_case_qa_fastapi_endpoints_end_to_end_never_leak_key(tmp_path: Path) -> 
             st_json = st.json()
             assert st_json["live_ai_enabled"] is True
             assert st_json["session_remaining"] == 10
-            assert len(st_json["presets"]) == 6
+            assert len(st_json["presets"]) == 7
 
             ask = await client.post(
                 "/api/case-qa/ask",

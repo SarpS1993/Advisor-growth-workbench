@@ -72,6 +72,18 @@ _DISCOVERED_GEMINI_MODELS: list[str] = []
 
 INSTANT_PRESETS: list[dict[str, str]] = [
     {
+        "id": "explain_what_you_can_do",
+        "label": "Explain what you can do",
+        "answer": (
+            "I am the governed Case Reviewer Assistant built directly into this ING Investments NL prototype. Here is what you can ask me right now:\n"
+            "• Audit & Commercial Findings: Ask about any metric across all 2,000 synthetic clients — Business Banking's 59.6% target gap, the EUR 44.4M idle cash pool, the 22.4% desktop Web drop-off cliff, or the 42 GDPR breaches.\n"
+            "• Live Customer Lookups (All 2,000 Clients): Type any customer ID (such as CUS-00553, CUS-00635, CUS-01351, or CUS-00035) and I pull their live Layer 1-4 profile, priority score, and compliance verdict — click any ID in my reply to jump straight to them in Tab 5.\n"
+            "• Architecture, Scoring & 90-Day Rollout: Ask how our 4 layers split deterministic rules from AI, how additive scoring works in policy.py, why the 2 added synthetic datasets were built, or how the 6-week controlled pilot measures ROI.\n"
+            "• Live Security Red-Teaming: Try sending a prompt injection or asking me to recommend Bitcoin — I run through the exact same 3-layer defense shield as Layer 2 & Layer 3B, so you can watch Defense Layer 1 block it live."
+        ),
+        "citations": "Live Repo Docs (README, Parts A/B/D) + 2,000-Client Verified Pack",
+    },
+    {
         "id": "why_reject_chatbot",
         "label": "Why reject the retail AI chatbot first?",
         "answer": (

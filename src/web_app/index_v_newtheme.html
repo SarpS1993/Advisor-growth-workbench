@@ -1267,269 +1267,390 @@
     }
     .cinema-meta { font-size: 12.5px; color: var(--sc-ink-muted); }
 
-    /* Floating Governed Case Reviewer Q&A Assistant (10 Free Questions) */
+    /* Apple-Minimalist Full-Height Slide-Over Case Assistant Sidebar */
     .qa-launcher {
       position: fixed;
-      right: 22px;
-      bottom: 22px;
+      right: 24px;
+      bottom: 24px;
       z-index: 165;
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 11px 16px;
+      padding: 11px 16px 11px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(96, 165, 250, 0.45);
-      background: linear-gradient(135deg, rgba(12, 19, 36, 0.96), rgba(20, 34, 66, 0.96));
-      color: #F8FAFC;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(14, 17, 24, 0.82);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      color: #F5F7FA;
       font-size: 13.5px;
-      font-weight: 700;
+      font-weight: 600;
+      letter-spacing: -0.01em;
       cursor: pointer;
-      box-shadow: 0 18px 42px -12px rgba(2, 6, 18, 0.85), 0 0 0 1px rgba(255, 98, 0, 0.25);
-      transition: transform 180ms var(--sc-ease-out), box-shadow 180ms var(--sc-ease-out), border-color 180ms var(--sc-ease-out);
+      box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease, opacity 200ms ease;
     }
     .qa-launcher:hover {
       transform: translateY(-2px);
-      border-color: #FF6200;
-      box-shadow: 0 22px 48px -10px rgba(2, 6, 18, 0.9), 0 0 0 2px rgba(255, 98, 0, 0.45);
+      background: rgba(20, 24, 34, 0.92);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .qa-launcher.hidden-while-open {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+    }
+    body.in-light-workspace .qa-launcher {
+      background: rgba(18, 22, 31, 0.88);
+      border-color: rgba(15, 23, 42, 0.18);
+      box-shadow: 0 14px 34px -10px rgba(15, 23, 42, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.12);
     }
     .qa-launcher-dot {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: #FF6200;
-      box-shadow: 0 0 10px #FF6200;
+      background: #30D158;
+      box-shadow: 0 0 8px rgba(48, 209, 88, 0.65);
       flex-shrink: 0;
     }
     .qa-launcher-badge {
-      padding: 3px 8px;
+      padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(59, 130, 246, 0.22);
-      border: 1px solid rgba(96, 165, 250, 0.38);
-      color: #93C5FD;
-      font-family: var(--sc-font-mono);
-      font-size: 11px;
-      font-weight: 700;
+      background: rgba(255, 255, 255, 0.10);
+      color: rgba(245, 247, 250, 0.82);
+      font-size: 11.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
     }
+    .qa-scrim {
+      position: fixed;
+      inset: 0;
+      z-index: 168;
+      background: rgba(4, 7, 13, 0.42);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .qa-scrim.open { opacity: 1; pointer-events: auto; }
     .qa-drawer {
       position: fixed;
-      right: 22px;
-      bottom: 78px;
+      top: 0;
+      right: 0;
+      bottom: 0;
       z-index: 170;
-      width: min(448px, calc(100vw - 28px));
-      height: min(620px, calc(100vh - 110px));
-      display: none;
+      width: min(560px, 95vw);
+      height: 100dvh;
+      display: flex;
       flex-direction: column;
-      background: rgba(9, 15, 29, 0.97);
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      border-top: 3px solid #FF6200;
-      border-radius: 18px;
-      box-shadow: 0 32px 84px -18px rgba(0, 0, 0, 0.88), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      overflow: hidden;
-      color: #F1F5F9;
+      background: rgba(11, 14, 20, 0.88);
+      border-left: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow: -28px 0 72px -12px rgba(0, 0, 0, 0.72), inset 1px 0 0 rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(42px) saturate(185%);
+      -webkit-backdrop-filter: blur(42px) saturate(185%);
+      color: #F5F7FA;
+      transform: translateX(100%);
+      pointer-events: none;
+      transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
     }
-    .qa-drawer.open { display: flex; animation: qaPopIn 220ms var(--sc-ease-out); }
-    @keyframes qaPopIn {
-      from { opacity: 0; transform: translateY(14px) scale(0.98); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+    .qa-drawer.open {
+      transform: translateX(0);
+      pointer-events: auto;
     }
     .qa-head {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 15px 18px 12px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
-      background: linear-gradient(180deg, rgba(255, 98, 0, 0.08), transparent);
+      gap: 14px;
+      padding: 20px 24px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-    .qa-kicker {
-      font-family: var(--sc-font-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #FB923C;
+    .qa-head-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .qa-status-ring {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #30D158;
+      box-shadow: 0 0 10px rgba(48, 209, 88, 0.55);
+      flex-shrink: 0;
     }
     .qa-title {
-      font-family: var(--sc-font-display);
-      font-size: 16.5px;
-      font-weight: 800;
-      color: #F8FAFC;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--sc-font-text);
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #F5F7FA;
+      line-height: 1.2;
+    }
+    .qa-sub-status {
+      font-size: 12px;
+      color: #8E98A8;
       margin-top: 2px;
     }
-    .qa-pills {
+    .qa-head-actions {
       display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-top: 7px;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
     }
-    .qa-pill {
-      font-family: var(--sc-font-mono);
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 2px 8px;
+    .qa-quota-pill {
+      padding: 4px 10px;
       border-radius: 999px;
-      border: 1px solid rgba(52, 211, 153, 0.35);
-      background: rgba(16, 185, 129, 0.14);
-      color: #6EE7B7;
-    }
-    .qa-pill.quota {
-      border-color: rgba(96, 165, 250, 0.40);
-      background: rgba(59, 130, 246, 0.16);
-      color: #93C5FD;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      color: #D1D8E3;
+      font-size: 12px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
     }
     .qa-close {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(148, 163, 184, 0.22);
+      display: inline-grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.10);
       color: #CBD5E1;
       width: 30px;
       height: 30px;
-      border-radius: 8px;
+      border-radius: 999px;
       cursor: pointer;
-      font-size: 14px;
-      flex-shrink: 0;
+      font-size: 16px;
+      line-height: 1;
+      transition: background-color 160ms ease, color 160ms ease;
     }
-    .qa-close:hover { background: rgba(255, 255, 255, 0.14); color: #FFFFFF; }
-    .qa-notice {
-      padding: 7px 16px;
-      font-size: 11.5px;
-      color: #94A3B8;
-      background: rgba(15, 23, 42, 0.7);
-      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-    }
+    .qa-close:hover { background: rgba(255, 255, 255, 0.15); color: #FFFFFF; }
     .qa-presets {
-      padding: 10px 14px 9px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
-      background: rgba(6, 10, 19, 0.55);
+      padding: 14px 24px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .qa-presets-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
     }
     .qa-presets-label {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #94A3B8;
-      margin-bottom: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #8E98A8;
     }
+    .qa-presets-toggle {
+      background: transparent;
+      border: 0;
+      color: #60A5FA;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .qa-presets-toggle:hover { color: #93C5FD; }
     .qa-preset-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 7px;
     }
+    .qa-presets.collapsed .qa-preset-list { display: none; }
+    .qa-presets.collapsed .qa-presets-bar { margin-bottom: 0; }
     .qa-chip {
-      padding: 5px 9px;
-      border-radius: 8px;
-      border: 1px solid rgba(148, 163, 184, 0.24);
-      background: rgba(30, 41, 59, 0.65);
-      color: #E2E8F0;
-      font-size: 11.5px;
+      padding: 7px 12px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.045);
+      color: #E5E9F0;
+      font-size: 12.5px;
       font-weight: 500;
+      line-height: 1.3;
       cursor: pointer;
       text-align: left;
-      transition: border-color 140ms, background-color 140ms;
+      transition: background-color 150ms ease, border-color 150ms ease, transform 140ms ease;
     }
-    .qa-chip:hover { border-color: #60A5FA; background: rgba(59, 130, 246, 0.20); color: #FFFFFF; }
+    .qa-chip:hover {
+      background: rgba(255, 255, 255, 0.10);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+    .qa-chip.primary-chip {
+      background: rgba(10, 132, 255, 0.14);
+      border-color: rgba(10, 132, 255, 0.34);
+      color: #BFDBFE;
+    }
+    .qa-chip.primary-chip:hover {
+      background: rgba(10, 132, 255, 0.24);
+      border-color: rgba(10, 132, 255, 0.55);
+      color: #FFFFFF;
+    }
     .qa-messages {
       flex: 1;
       overflow-y: auto;
-      padding: 14px 16px;
+      padding: 22px 24px 20px;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 20px;
+      scroll-behavior: smooth;
     }
     .qa-msg {
-      padding: 11px 13px;
-      border-radius: 12px;
-      font-size: 13px;
-      line-height: 1.54;
-      white-space: pre-wrap;
+      font-size: 14.5px;
+      line-height: 1.62;
       word-break: break-word;
     }
     .qa-msg.user {
       align-self: flex-end;
-      max-width: 86%;
-      background: #2563EB;
+      max-width: 82%;
+      padding: 11px 16px;
+      border-radius: 18px 18px 5px 18px;
+      background: #0A84FF;
       color: #FFFFFF;
-      border-bottom-right-radius: 4px;
+      font-weight: 450;
+      box-shadow: 0 6px 20px -8px rgba(10, 132, 255, 0.55);
     }
     .qa-msg.bot {
       align-self: flex-start;
-      max-width: 96%;
-      background: rgba(17, 28, 51, 0.92);
-      border: 1px solid rgba(148, 163, 184, 0.20);
-      color: #E2E8F0;
-      border-bottom-left-radius: 4px;
+      width: 100%;
+      padding: 2px 2px 4px;
+      color: #E5E9F0;
     }
     .qa-msg.bot.blocked {
-      border-color: rgba(248, 113, 113, 0.55);
-      background: rgba(127, 29, 29, 0.26);
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 69, 58, 0.38);
+      background: rgba(255, 69, 58, 0.10);
+    }
+    .qa-msg-body {
+      white-space: pre-wrap;
+    }
+    .qa-msg-body strong { color: #FFFFFF; font-weight: 600; }
+    .qa-msg-body code {
+      font-family: var(--sc-font-mono);
+      font-size: 0.88em;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #E2E8F0;
     }
     .qa-msg-meta {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
+      gap: 7px;
       margin-bottom: 6px;
-      font-family: var(--sc-font-mono);
-      font-size: 10.5px;
-      font-weight: 700;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.005em;
     }
-    .qa-shield-ok { color: #34D399; }
-    .qa-shield-instant { color: #60A5FA; }
-    .qa-shield-blocked { color: #F87171; }
-    .qa-shield-muted { color: #94A3B8; }
+    .qa-meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .qa-shield-ok { color: #86EFAC; }
+    .qa-shield-ok .qa-meta-dot { background: #30D158; }
+    .qa-shield-instant { color: #93C5FD; }
+    .qa-shield-instant .qa-meta-dot { background: #0A84FF; }
+    .qa-shield-blocked { color: #FCA5A5; }
+    .qa-shield-blocked .qa-meta-dot { background: #FF453A; }
+    .qa-shield-muted { color: #8E98A8; }
+    .qa-shield-muted .qa-meta-dot { background: #64748B; }
     .qa-cites {
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px dashed rgba(148, 163, 184, 0.20);
-      font-size: 11px;
-      color: #94A3B8;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: #7D8798;
     }
     .qa-cus-link {
-      display: inline-block;
-      padding: 0 5px;
-      margin: 0 1px;
-      border-radius: 5px;
-      border: 1px solid rgba(96, 165, 250, 0.45);
-      background: rgba(59, 130, 246, 0.18);
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 7px;
+      margin: 0 2px;
+      border-radius: 7px;
+      border: 1px solid rgba(10, 132, 255, 0.36);
+      background: rgba(10, 132, 255, 0.14);
       color: #93C5FD;
       font-family: var(--sc-font-mono);
-      font-size: 11.5px;
-      font-weight: 700;
+      font-size: 12px;
+      font-weight: 600;
       cursor: pointer;
+      vertical-align: baseline;
+      transition: background-color 140ms ease, color 140ms ease;
     }
-    .qa-cus-link:hover { background: rgba(59, 130, 246, 0.38); color: #FFFFFF; }
+    .qa-cus-link:hover { background: #0A84FF; border-color: #0A84FF; color: #FFFFFF; }
+    .qa-typing {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 2px;
+    }
+    .qa-typing span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.48);
+      animation: qaPulseDot 1.2s infinite ease-in-out;
+    }
+    .qa-typing span:nth-child(2) { animation-delay: 0.18s; }
+    .qa-typing span:nth-child(3) { animation-delay: 0.36s; }
+    @keyframes qaPulseDot {
+      0%, 80%, 100% { opacity: 0.28; transform: scale(0.85); }
+      40% { opacity: 1; transform: scale(1.1); }
+    }
+    .qa-composer-wrap {
+      padding: 14px 22px 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(11, 14, 20, 0.65);
+    }
     .qa-form {
       display: flex;
+      align-items: center;
       gap: 8px;
-      padding: 11px 14px;
-      border-top: 1px solid rgba(148, 163, 184, 0.16);
-      background: rgba(6, 10, 19, 0.85);
+      padding: 6px 7px 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.065);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+    }
+    .qa-form:focus-within {
+      background: rgba(255, 255, 255, 0.085);
+      border-color: rgba(10, 132, 255, 0.65);
+      box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.18);
     }
     .qa-input {
       flex: 1;
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      border-radius: 10px;
-      padding: 9px 12px;
-      color: #F8FAFC;
-      font-size: 13px;
-    }
-    .qa-input:focus { outline: none; border-color: #60A5FA; }
-    .qa-send {
-      padding: 9px 14px;
-      border-radius: 10px;
+      background: transparent;
       border: 0;
-      background: #FF6200;
+      padding: 7px 0;
+      color: #F5F7FA;
+      font-size: 14px;
+    }
+    .qa-input::placeholder { color: #7D8798; }
+    .qa-input:focus { outline: none; }
+    .qa-send {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 0;
+      background: #0A84FF;
       color: #FFFFFF;
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 700;
       cursor: pointer;
-      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 140ms ease, background-color 150ms ease, opacity 150ms ease;
     }
-    .qa-send:hover:not(:disabled) { background: #EA580C; }
-    .qa-send:disabled { opacity: 0.5; cursor: not-allowed; }
+    .qa-send:hover:not(:disabled) { background: #3B9BFF; transform: scale(1.04); }
+    .qa-send:disabled { opacity: 0.35; cursor: not-allowed; }
+    .qa-footnote {
+      margin-top: 9px;
+      text-align: center;
+      font-size: 11.5px;
+      color: #6B7280;
+    }
 
     /* Modal & Toast */
     .modal-backdrop {
@@ -2294,7 +2415,7 @@
   <!-- CLEAN EXECUTIVE FOOTER -->
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>ING Investments NL : Advisor Growth &amp; Retention Workbench (Local FastAPI Prototype, 2,000 Client Profiles, 29 Automated Tests)</span>
+      <span>ING Investments NL : Advisor Growth &amp; Retention Workbench (FastAPI Prototype, 2,000 Client Profiles, 35 Automated Tests)</span>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
         <a href="/classic" class="btn btn-ghost btn-sm">Open Classic Light View</a>
         <a href="#hero" class="btn btn-ghost btn-sm">Back to Top</a>
@@ -2326,40 +2447,52 @@
     </div>
   </div>
 
-  <!-- FLOATING GOVERNED CASE REVIEWER Q&A ASSISTANT (10 FREE QUESTIONS) -->
+  <!-- APPLE-MINIMALIST FULL-HEIGHT SLIDE-OVER CASE ASSISTANT SIDEBAR -->
   <button type="button" class="qa-launcher" id="caseQaLauncher" onclick="toggleCaseQaDrawer()" aria-expanded="false" aria-controls="caseQaDrawer">
     <span class="qa-launcher-dot" aria-hidden="true"></span>
-    <span>Ask About This Case</span>
-    <span class="qa-launcher-badge" id="qaLauncherBadge">10 Free Qs</span>
+    <span>Ask Case Assistant</span>
+    <span class="qa-launcher-badge" id="qaLauncherBadge">10 left</span>
   </button>
 
-  <aside class="qa-drawer" id="caseQaDrawer" role="dialog" aria-label="Governed Case Reviewer Assistant">
+  <div class="qa-scrim" id="caseQaScrim" onclick="toggleCaseQaDrawer(false)" aria-hidden="true"></div>
+
+  <aside class="qa-drawer" id="caseQaDrawer" role="dialog" aria-label="Case Assistant">
     <div class="qa-head">
-      <div>
-        <div class="qa-kicker">Governed Case Reviewer Assistant</div>
-        <div class="qa-title">Ask Anything About This Case</div>
-        <div class="qa-pills">
-          <span class="qa-pill">3-Layer Shield Active</span>
-          <span class="qa-pill quota" id="qaQuotaPill">10 / 10 Free Qs Left</span>
+      <div class="qa-head-left">
+        <span class="qa-status-ring" aria-hidden="true"></span>
+        <div>
+          <div class="qa-title">Case Assistant</div>
+          <div class="qa-sub-status">Live repo docs &middot; All 2,000 clients &middot; 3-layer guard</div>
         </div>
       </div>
-      <button type="button" class="qa-close" onclick="toggleCaseQaDrawer(false)" aria-label="Close Case Assistant">&times;</button>
-    </div>
-    <div class="qa-notice">Synthetic case data only &middot; Zero real PII &middot; Not financial advice. Try testing a prompt injection to see Defense Layer 1 block it live.</div>
-    <div class="qa-presets">
-      <div class="qa-presets-label">Instant Verified Questions (0 Free Qs Used)</div>
-      <div class="qa-preset-list" id="qaPresetList"></div>
-    </div>
-    <div class="qa-messages" id="caseQaMessages">
-      <div class="qa-msg bot">
-        <div class="qa-msg-meta"><span class="qa-shield-instant">READY &middot; 3-LAYER DEFENSE ACTIVE</span></div>
-        Ask me anything about the 2,000-customer audit, the 10 data hygiene fixes, our scoring math, why we rejected the retail chatbot first, or the 90-day rollout. You can click any <strong>CUS-XXXXX</strong> ID in my answers to inspect that client live in Tab 5.
+      <div class="qa-head-actions">
+        <span class="qa-quota-pill" id="qaQuotaPill">10 / 10 left</span>
+        <button type="button" class="qa-close" onclick="toggleCaseQaDrawer(false)" aria-label="Close Case Assistant">&times;</button>
       </div>
     </div>
-    <form class="qa-form" onsubmit="submitCaseQaForm(event)">
-      <input type="text" class="qa-input" id="caseQaInput" maxlength="500" placeholder="Ask a question (or try a prompt injection)..." autocomplete="off" />
-      <button type="submit" class="qa-send" id="caseQaSendBtn">Ask &rarr;</button>
-    </form>
+
+    <div class="qa-presets" id="qaPresetsPanel">
+      <div class="qa-presets-bar">
+        <span class="qa-presets-label">Instant verified questions (no questions used)</span>
+        <button type="button" class="qa-presets-toggle" id="qaPresetsToggle" onclick="toggleQaPresets()">Hide</button>
+      </div>
+      <div class="qa-preset-list" id="qaPresetList"></div>
+    </div>
+
+    <div class="qa-messages" id="caseQaMessages">
+      <div class="qa-msg bot">
+        <div class="qa-msg-meta qa-shield-instant"><span class="qa-meta-dot"></span><span>Ready &middot; 3-layer defense active</span></div>
+        <div class="qa-msg-body">Ask anything about the 2,000-customer audit, any client ID (such as <strong>CUS-00553</strong>, <strong>CUS-00635</strong>, or <strong>CUS-01351</strong>), the scoring model, or the 90-day rollout. Click any customer ID in a reply to inspect them live in Tab 5.</div>
+      </div>
+    </div>
+
+    <div class="qa-composer-wrap">
+      <form class="qa-form" onsubmit="submitCaseQaForm(event)">
+        <input type="text" class="qa-input" id="caseQaInput" maxlength="500" placeholder="Ask about the case, any CUS-XXXXX, or test an injection..." autocomplete="off" />
+        <button type="submit" class="qa-send" id="caseQaSendBtn" aria-label="Send question">&#8593;</button>
+      </form>
+      <div class="qa-footnote">Synthetic case data only &middot; Zero real PII &middot; Not financial advice</div>
+    </div>
   </aside>
 
   <!-- MULTI-VENDOR LIVE AI SETUP MODAL -->
@@ -3995,26 +4128,57 @@ ANTHROPIC_API_KEY=sk-ant-...
       const lim = Number.isFinite(limit) ? limit : 10;
       const pill = document.getElementById("qaQuotaPill");
       const badge = document.getElementById("qaLauncherBadge");
-      if (pill) pill.textContent = `${rem} / ${lim} Free Qs Left`;
-      if (badge) badge.textContent = `${rem} Free Qs`;
+      if (pill) pill.textContent = `${rem} / ${lim} left`;
+      if (badge) badge.textContent = `${rem} left`;
+    }
+
+    function toggleQaPresets(forceCollapse) {
+      const panel = document.getElementById("qaPresetsPanel");
+      const btn = document.getElementById("qaPresetsToggle");
+      if (!panel || !btn) return;
+      const collapsed = typeof forceCollapse === "boolean" ? forceCollapse : !panel.classList.contains("collapsed");
+      panel.classList.toggle("collapsed", collapsed);
+      btn.textContent = collapsed ? "Show" : "Hide";
     }
 
     function toggleCaseQaDrawer(forceState) {
       const drawer = document.getElementById("caseQaDrawer");
+      const scrim = document.getElementById("caseQaScrim");
       const btn = document.getElementById("caseQaLauncher");
       if (!drawer || !btn) return;
       const open = typeof forceState === "boolean" ? forceState : !drawer.classList.contains("open");
       drawer.classList.toggle("open", open);
+      if (scrim) scrim.classList.toggle("open", open);
+      btn.classList.toggle("hidden-while-open", open);
       btn.setAttribute("aria-expanded", String(open));
       if (open) {
         const inp = document.getElementById("caseQaInput");
-        if (inp) setTimeout(() => inp.focus(), 80);
+        if (inp) setTimeout(() => inp.focus(), 140);
       }
     }
 
     function formatQaAnswerWithCustomerLinks(rawText) {
-      const safe = escapeHtml(rawText || "");
+      let safe = escapeHtml(rawText || "");
+      safe = safe.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      safe = safe.replace(/`([^`]+)`/g, "<code>$1</code>");
       return safe.replace(/\b(CUS-\d{5})\b/g, (m) => `<button type="button" class="qa-cus-link" onclick="toggleCaseQaDrawer(false); jumpToCustomer('${m}')">${m}</button>`);
+    }
+
+    function appendCaseQaTyping() {
+      const wrap = document.getElementById("caseQaMessages");
+      if (!wrap) return null;
+      const div = document.createElement("div");
+      div.className = "qa-msg bot";
+      div.id = "caseQaTypingIndicator";
+      div.innerHTML = `<div class="qa-typing" aria-label="Thinking"><span></span><span></span><span></span></div>`;
+      wrap.appendChild(div);
+      wrap.scrollTop = wrap.scrollHeight;
+      return div;
+    }
+
+    function removeCaseQaTyping() {
+      const el = document.getElementById("caseQaTypingIndicator");
+      if (el) el.remove();
     }
 
     function appendCaseQaMessage(role, text, meta = null) {
@@ -4030,24 +4194,25 @@ ANTHROPIC_API_KEY=sk-ant-...
         let shieldHtml = "";
         if (meta) {
           let cls = "qa-shield-muted";
-          let label = meta.guardrail_status || "GROUNDED";
+          let label = "Grounded reference";
           if (meta.mode === "live_gemini") {
             cls = "qa-shield-ok";
-            label = `3-LAYER SHIELD PASSED · ${meta.provider || "GEMINI"}`;
+            const modelShort = (meta.provider || "Gemini").replace(/^gemini:/, "");
+            label = `3-layer shield passed · ${modelShort}`;
           } else if (meta.mode === "instant_verified") {
             cls = "qa-shield-instant";
-            label = "INSTANT VERIFIED · 0 QS USED";
+            label = "Instant verified · 0 questions used";
           } else if (blocked) {
             cls = "qa-shield-blocked";
-            label = "BLOCKED PRE-AI · DEFENSE LAYER 1";
+            label = "Blocked before AI · Defense Layer 1";
           } else if (meta.mode === "validator_fallback") {
             cls = "qa-shield-blocked";
-            label = "INTERCEPTED · DEFENSE LAYER 3";
+            label = "Intercepted · Defense Layer 3";
           }
-          shieldHtml = `<div class="qa-msg-meta"><span class="${cls}">${escapeHtml(label)}</span></div>`;
+          shieldHtml = `<div class="qa-msg-meta ${cls}"><span class="qa-meta-dot"></span><span>${escapeHtml(label)}</span></div>`;
         }
         const citesHtml = meta && meta.citations ? `<div class="qa-cites">Sources: ${escapeHtml(meta.citations)}</div>` : "";
-        div.innerHTML = `${shieldHtml}<div>${formatQaAnswerWithCustomerLinks(text)}</div>${citesHtml}`;
+        div.innerHTML = `${shieldHtml}<div class="qa-msg-body">${formatQaAnswerWithCustomerLinks(text)}</div>${citesHtml}`;
       }
       wrap.appendChild(div);
       wrap.scrollTop = wrap.scrollHeight;
@@ -4062,8 +4227,8 @@ ANTHROPIC_API_KEY=sk-ant-...
         updateCaseQaQuotaUi(data.session_remaining, data.session_limit);
         const list = document.getElementById("qaPresetList");
         if (list && Array.isArray(data.presets)) {
-          list.innerHTML = data.presets.map((p) =>
-            `<button type="button" class="qa-chip" onclick="sendCaseQaPreset('${escapeHtml(p.id)}', '${escapeHtml(p.label)}')">${escapeHtml(p.label)}</button>`
+          list.innerHTML = data.presets.map((p, idx) =>
+            `<button type="button" class="qa-chip${idx === 0 ? " primary-chip" : ""}" onclick="sendCaseQaPreset('${escapeHtml(p.id)}', '${escapeHtml(p.label)}')">${escapeHtml(p.label)}</button>`
           ).join("");
         }
       } catch (_) {}
@@ -4090,7 +4255,8 @@ ANTHROPIC_API_KEY=sk-ant-...
     async function executeCaseQaRequest(payload) {
       const btn = document.getElementById("caseQaSendBtn");
       caseQaBusy = true;
-      if (btn) { btn.disabled = true; btn.textContent = "Checking..."; }
+      if (btn) btn.disabled = true;
+      appendCaseQaTyping();
       try {
         const resp = await fetch("/api/case-qa/ask", {
           method: "POST",
@@ -4098,6 +4264,7 @@ ANTHROPIC_API_KEY=sk-ant-...
           body: JSON.stringify({ ...payload, session_id: getCaseQaSessionId() }),
         });
         const data = await resp.json();
+        removeCaseQaTyping();
         if (!resp.ok) {
           appendCaseQaMessage("bot", data.detail || "Unable to process question.", { guardrail_status: "ERROR" });
           return;
@@ -4105,10 +4272,11 @@ ANTHROPIC_API_KEY=sk-ant-...
         updateCaseQaQuotaUi(data.session_remaining, data.session_limit);
         appendCaseQaMessage("bot", data.answer, data);
       } catch (err) {
+        removeCaseQaTyping();
         appendCaseQaMessage("bot", "Connection error while contacting the Case Assistant. Please try again.", { guardrail_status: "OFFLINE" });
       } finally {
         caseQaBusy = false;
-        if (btn) { btn.disabled = false; btn.textContent = "Ask \u2192"; }
+        if (btn) btn.disabled = false;
       }
     }
 

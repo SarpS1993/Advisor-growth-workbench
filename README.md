@@ -16,11 +16,12 @@ Before writing a line of AI code, a forensic audit of the 2,000-customer synthet
 **The Bet:** Ship one narrow, end-to-end governed internal workflow — **Advisor Pre-Call Brief, Triage & Compliant Next-Best-Action Co-Pilot** — on top of a reusable 4-layer Growth Intelligence Core (`Layer 1 Data Hygiene` → `Layer 2 Compliance & Security Firewall` → `Layer 3 Governed AI Brief & Validator` → `Layer 4 Human Approval Gate & Audit`).
 
 ### Recommended Read Order (5 Minutes)
-1. **Executive Demo Video (YouTube):** [Watch Executive Walkthrough](https://youtu.be/tP8kow-uNfc) *(also embedded inside the live app's opening Cinema Curtain with a 1-click Skip to Live Workbench)*.
-2. **Part B — 1-Page Workflow Diagram *(Read First)*:** [`docs/Part_B_Workflow_Diagram.pdf`](docs/Part_B_Workflow_Diagram.pdf) *(1-page A4 landscape; source: [`docs/01_Part_B_Workflow_Diagram.html`](docs/01_Part_B_Workflow_Diagram.html))*.
-3. **Part A — Opportunity Map *(max 1 page)*:** [`docs/Part_A_Opportunity_Map.pdf`](docs/Part_A_Opportunity_Map.pdf) *(source: [`docs/02_Part_A_Opportunity_Map.md`](docs/02_Part_A_Opportunity_Map.md))*.
-4. **Part D — 90-Day Plan *(max 1 page)*:** [`docs/Part_D_90_Day_Plan.pdf`](docs/Part_D_90_Day_Plan.pdf) *(source: [`docs/03_Part_D_90_Day_Plan.md`](docs/03_Part_D_90_Day_Plan.md))*.
-5. **Committed Proof Pack:** [`evidence/pytest_output.txt`](evidence/pytest_output.txt) (**29/29 tests passing**), [`evidence/data_quality_report.json`](evidence/data_quality_report.json), [`evidence/sample_advisor_queue.json`](evidence/sample_advisor_queue.json), [`evidence/sample_audit_log.jsonl`](evidence/sample_audit_log.jsonl), [`evidence/sample_ai_safety_eval.json`](evidence/sample_ai_safety_eval.json).
+1. **Live Interactive Workbench *(Hosted Online — Zero Setup)*:** [https://advisor-growth-workbench.onrender.com](https://advisor-growth-workbench.onrender.com) *(opens with the embedded Executive Demo Video Curtain + 1-click **Skip to Live Workbench**; hosted on Render free tier, so if idle the first load wakes in ~30 seconds. Classic light view preserved at [`/classic`](https://advisor-growth-workbench.onrender.com/classic))*.
+2. **Executive Demo Video *(Direct YouTube)*:** [Watch Executive Walkthrough](https://youtu.be/tP8kow-uNfc).
+3. **Part B — 1-Page Workflow Diagram *(Read First)*:** [`docs/Part_B_Workflow_Diagram.pdf`](docs/Part_B_Workflow_Diagram.pdf) *(1-page A4 landscape; source: [`docs/01_Part_B_Workflow_Diagram.html`](docs/01_Part_B_Workflow_Diagram.html))*.
+4. **Part A — Opportunity Map *(max 1 page)*:** [`docs/Part_A_Opportunity_Map.pdf`](docs/Part_A_Opportunity_Map.pdf) *(source: [`docs/02_Part_A_Opportunity_Map.md`](docs/02_Part_A_Opportunity_Map.md))*.
+5. **Part D — 90-Day Plan *(max 1 page)*:** [`docs/Part_D_90_Day_Plan.pdf`](docs/Part_D_90_Day_Plan.pdf) *(source: [`docs/03_Part_D_90_Day_Plan.md`](docs/03_Part_D_90_Day_Plan.md))*.
+6. **Committed Proof Pack:** [`evidence/pytest_output.txt`](evidence/pytest_output.txt) (**30/30 tests passing**), [`evidence/data_quality_report.json`](evidence/data_quality_report.json), [`evidence/sample_advisor_queue.json`](evidence/sample_advisor_queue.json), [`evidence/sample_audit_log.jsonl`](evidence/sample_audit_log.jsonl), [`evidence/sample_ai_safety_eval.json`](evidence/sample_ai_safety_eval.json).
 
 ---
 
@@ -60,16 +61,16 @@ Generated deterministically (`seed=42`) via [`data/added_synthetic_sources/gener
 
 ## Verification & Evidence Map
 
-All 10 forensic complexities from the 9 original CSVs are handled deterministically in code and locked down by **29 automated tests** (including failure cases and a full 2,000-customer zero-crash sweep):
+All 10 forensic complexities from the 9 original CSVs are handled deterministically in code and locked down by **30 automated tests** (including failure cases and a full 2,000-customer zero-crash sweep):
 
 | Capability & Verified Finding | Code | Automated Test | Committed Evidence |
 |---|---|---|---|
-| **Single-file policy rules** (`AS_OF_DATE=2026-11-30`, ≤3y risk profile, consent, weights) | [`policy.py`](src/layer2_compliance_and_security/policy.py) | All 29 tests | `evidence/data_quality_report.json` |
+| **Single-file policy rules** (`AS_OF_DATE=2026-11-30`, ≤3y risk profile, consent, weights) | [`policy.py`](src/layer2_compliance_and_security/policy.py) | All 30 tests | `evidence/data_quality_report.json` |
 | **10 euro-cents outliers quarantined** (€218.1M raw vs. €135.7M adj, +60.8%) + **live RM/Ops verified override** cascading across Layers 1–4 | [`harmonizer.py`](src/layer1_data_hygiene/harmonizer.py), [`service.py`](src/layer4_workflow_and_hitl/service.py) | `test_euro_cents_outliers_quarantined_not_silently_overwritten`, `test_quarantined_balance_reconciliation_cascades_across_all_layers_and_resets` | `evidence/data_quality_report.json`, `evidence/sample_audit_log.jsonl` |
 | **FK joins (`cus_1`→`CUS-00001` 1,553/1,553), PB aliases (156 total), Nov Pension outage (175→0), app dedup (-121 exact, 36 multi-deposit, UTC, 111 orphans), aligned Jan–Nov targets & non-correlation (`4/37` overlap)** | [`harmonizer.py`](src/layer1_data_hygiene/harmonizer.py), [`diagnostics.py`](src/layer1_data_hygiene/diagnostics.py) | `tests/test_layer1_data_hygiene.py` (5 tests, incl. 72 No-shows & 60 inheritances) | `evidence/data_quality_report.json` |
 | **MiFID II freshness (1,101 valid / 811 stale / 46 expired / 42 missing), BV entity gate, GDPR service call & Crypto/Box 3/PI triage** | [`compliance.py`](src/layer2_compliance_and_security/compliance.py) | `tests/test_layer2_compliance_and_security.py` (6 tests) | `evidence/pytest_output.txt` |
 | **3-layer prompt-injection defense (`APT-00483` / `CUS-00635` stays score 44, never #1), risk-matched mandates, fail-closed Post-AI validator, timeout fallback & 2,000-client sweep** | [`injection_guard.py`](src/layer2_compliance_and_security/injection_guard.py), [`prompts.py`](src/layer3_ai_brief_and_safety/prompts.py), [`brief_engine.py`](src/layer3_ai_brief_and_safety/brief_engine.py), [`output_validator.py`](src/layer3_ai_brief_and_safety/output_validator.py) | `tests/test_layer3_ai_and_prompt_injection.py` (8 tests) | `evidence/sample_advisor_queue.json`, `evidence/sample_ai_safety_eval.json` |
-| **Hard `HTTP 403` HITL & strict channel-allowlist locks (`CUS-01351` blocks Email/Push/WhatsApp even after approval; spoken phone script when `Consent=N`), `HTTP 400` unsafe human edit, `TL-`/`COMP-` hold approval lock, Profile Refresh & All-10 Quarantined filters, `/api/policy/evaluate/{id}` reuse & `Reset Demo`** | [`approval_store.py`](src/layer4_workflow_and_hitl/approval_store.py), [`service.py`](src/layer4_workflow_and_hitl/service.py), [`api.py`](src/web_app/api.py) | `tests/test_layer4_hitl_and_web_api.py` (10 tests) | `evidence/sample_audit_log.jsonl`, `evidence/pytest_output.txt` |
+| **Hard `HTTP 403` HITL & strict channel-allowlist locks (`CUS-01351` blocks Email/Push/WhatsApp even after approval; spoken phone script when `Consent=N`), `HTTP 400` unsafe human edit, `TL-`/`COMP-` hold approval lock, Profile Refresh, Web Drop-Off & All-10 Quarantined filters, `/api/policy/evaluate/{id}` reuse & `Reset Demo`** | [`approval_store.py`](src/layer4_workflow_and_hitl/approval_store.py), [`service.py`](src/layer4_workflow_and_hitl/service.py), [`api.py`](src/web_app/api.py) | `tests/test_layer4_hitl_and_web_api.py` (11 tests) | `evidence/sample_audit_log.jsonl`, `evidence/pytest_output.txt` |
 
 ---
 
@@ -88,19 +89,19 @@ I approached this the way I would lead two Forward Deployed Engineers and three 
 ## Repository Structure & Optional Local Run
 
 ```text
-├── docs/                          # Part B 1-page diagram (HTML), Part A & Part D (max 1 page MD)
+├── docs/                          # 3 strictly 1-page PDFs (Part A, Part B, Part D) + editable HTML/MD sources
 ├── data/
 │   ├── original_ing_pack/         # 9 original ING CSVs (untouched)
 │   └── added_synthetic_sources/   # 2 added CSVs + reproducible generator (seed=42)
 ├── src/                           # 4-layer core + shared Pydantic models + FastAPI app (all .py files sectioned in plain English)
-├── tests/                         # 29 automated tests mirrored 1-to-1 with Layers 1–4
+├── tests/                         # 30 automated tests mirrored 1-to-1 with Layers 1–4
 └── evidence/                      # Committed static proof (pytest, diagnostics, queue, audit log, AI safety eval)
 ```
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
-.\.venv\Scripts\pytest.exe -v                                     # Runs all 29 tests (~8s)
+.\.venv\Scripts\pytest.exe -v                                     # Runs all 30 tests (~13s)
 .\.venv\Scripts\uvicorn.exe src.web_app.api:app --reload --port 8000
 # Open http://localhost:8000 (click "Connect Live AI" for Claude/Gemini/OpenAI/Private Cloud via RAM or .env)
 ```

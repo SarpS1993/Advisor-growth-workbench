@@ -209,7 +209,7 @@ Snapshot Date: AS_OF_DATE = 2026-11-30 (strictly aligned Jan–Nov 2026 across a
 - Weeks 5-10 (Days 29-70): 6-week stratified 12 pilot vs 12 control advisors in embedded CRM side-panel; powered interaction KPIs (48h follow-up +20pp, RP refresh +15pp, >=8 min prep saved, +30% Digital deflection, >75% accept/light-edit, 0 breaches).
 - Weeks 11-13 (Days 71-90): 100% advisor rollout, WF-02 Marketing connected to /api/policy/evaluate/{id} (~80% reuse, 2.1x lift), Web UX fix validated, Growth Intelligence Reuse Playbook published.
 - Sample-to-ING NL Scale: 2k sample = EUR 135.7M adjusted AUM; scaled 100x-250x to ING NL's full book = EUR 1.5M-3.8M+ annual recurring fee impact. Marginal LLM cost ~EUR 0.005-0.02/brief.
-- Verification: Automated pytest suite (all layers + failure modes + 2,000-customer sweep) passing 100%; video walkthrough at https://youtu.be/tP8kow-uNfc; GitHub repo at https://github.com/SarpS1993/Advisor-growth-workbench.
+- Verification: Automated pytest suite (all layers + failure modes + 2,000-customer sweep) passing 100%; video walkthrough at https://youtu.be/wKReyc0u0kY; GitHub repo at https://github.com/SarpS1993/Advisor-growth-workbench.
 """.strip()
 
 

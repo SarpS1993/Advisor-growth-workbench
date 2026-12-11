@@ -16,8 +16,8 @@ Before writing a line of AI code, a forensic audit of the 2,000-customer synthet
 **The Bet:** Ship one narrow, end-to-end governed internal workflow — **Advisor Pre-Call Brief, Triage & Compliant Next-Best-Action Co-Pilot** — on top of a reusable 4-layer Growth Intelligence Core (`Layer 1 Data Hygiene` → `Layer 2 Compliance & Security Firewall` → `Layer 3 Governed AI Brief & Validator` → `Layer 4 Human Approval Gate & Audit`).
 
 ### Recommended Read Order (5 Minutes)
-1. **Live Interactive Workbench *(Hosted Online — Zero Setup)*:** [https://advisor-growth-workbench.onrender.com](https://advisor-growth-workbench.onrender.com) *(opens with the embedded Executive Demo Video Curtain + 1-click **Skip to Live Workbench**; hosted on Render free tier, so if idle the first load wakes in ~30 seconds. Classic light view preserved at [`/classic`](https://advisor-growth-workbench.onrender.com/classic))*.
-2. **Executive Demo Video *(Direct YouTube)*:** [Watch Executive Walkthrough](https://youtu.be/tP8kow-uNfc).
+1. **Live Interactive Workbench *(Hosted Online — Zero Setup)*:** [https://advisor-growth-workbench.onrender.com](https://advisor-growth-workbench.onrender.com) *(opens with the embedded Executive Demo Video Curtain + 1-click **Skip to Live Workbench**, plus the built-in **Ask Case Assistant** sidebar; hosted on Render free tier, so if idle the first load wakes in ~30 seconds)*.
+2. **Executive Demo Video *(Direct YouTube)*:** [Watch Executive Walkthrough](https://youtu.be/wKReyc0u0kY).
 3. **Part B — 1-Page Workflow Diagram *(Read First)*:** [`docs/Part_B_Workflow_Diagram.pdf`](docs/Part_B_Workflow_Diagram.pdf) *(1-page A4 landscape; source: [`docs/01_Part_B_Workflow_Diagram.html`](docs/01_Part_B_Workflow_Diagram.html))*.
 4. **Part A — Opportunity Map *(max 1 page)*:** [`docs/Part_A_Opportunity_Map.pdf`](docs/Part_A_Opportunity_Map.pdf) *(source: [`docs/02_Part_A_Opportunity_Map.md`](docs/02_Part_A_Opportunity_Map.md))*.
 5. **Part D — 90-Day Plan *(max 1 page)*:** [`docs/Part_D_90_Day_Plan.pdf`](docs/Part_D_90_Day_Plan.pdf) *(source: [`docs/03_Part_D_90_Day_Plan.md`](docs/03_Part_D_90_Day_Plan.md))*.

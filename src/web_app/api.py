@@ -120,7 +120,10 @@ def create_app(
 
     @app.get("/", response_class=HTMLResponse)
     def serve_workbench() -> HTMLResponse:
-        hdrs = {"Referrer-Policy": "strict-origin-when-cross-origin"}
+        hdrs = {
+            "Referrer-Policy": "strict-origin-when-cross-origin",
+            "Cache-Control": "no-store",
+        }
         if WEB_NEWTHEME_PATH.exists():
             return HTMLResponse(content=WEB_NEWTHEME_PATH.read_text(encoding="utf-8"), headers=hdrs)
         return HTMLResponse(content=WEB_INDEX_PATH.read_text(encoding="utf-8"), headers=hdrs)

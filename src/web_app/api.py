@@ -107,7 +107,7 @@ def create_app(
         description="Governed AI-native advisor co-pilot built on a reusable 4-layer Growth Intelligence core.",
     )
     svc = service or GrowthWorkbenchService()
-    qa_engine = case_qa or CaseReviewerQA()
+    qa_engine = case_qa or CaseReviewerQA(service=svc)
     app.state.service = svc
     app.state.case_qa = qa_engine
     if WEB_ASSETS_DIR.exists():

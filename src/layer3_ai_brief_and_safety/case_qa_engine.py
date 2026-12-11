@@ -42,12 +42,15 @@ import os
 import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
-from typing import Callable
+from pathlib import Path
+from typing import Any, Callable
 
 import httpx
 
 from src.layer2_compliance_and_security.injection_guard import scan_and_sanitize_note
 from src.layer3_ai_brief_and_safety.live_llm_client import load_dotenv_if_present
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
 # =============================================================================
@@ -358,49 +361,97 @@ def _resolve_qa_gemini_key() -> str:
     return os.getenv("GEMINI_API_KEY", "").strip()
 
 
-def _call_gemini_qa_text(api_key: str, system_prompt: str, wrapped_question: str, timeout_s: float = 20.0) -> tuple[str, str]:
+def _build_dynamic_repo_context(service: Any | None = None, question: str = "") -> str:
+    """Auto-load live repo docs (README, Part A, Part D) + any CUS-XXXXX mentioned in the question."""
+    chunks: list[str] = []
+    for rel in ("README.md", "docs/02_Part_A_Opportunity_Map.md", "docs/03_Part_D_90_Day_Plan.md"):
+        p = PROJECT_ROOT / rel
+        if p.exists():
+            text = p.read_text(encoding="utf-8", errors="ignore").strip()
+            chunks.append(f"--- LIVE REPO FILE: {rel} ---\n{text[:5500]}")
+
+    # If the reviewer asks about ANY of the 2,000 customers (e.g. CUS-00412), inject their live Layer 1-4 dossier!
+    if service is not None and question:
+        found_ids = sorted(set(re.findall(r"\bCUS-\d{5}\b", question.upper())))[:3]
+        for cid in found_ids:
+            if cid in getattr(service, "assessments", {}):
+                try:
+                    d = service.get_customer_dossier(cid)
+                    c = d["customer"]
+                    v = d["verdict"]
+                    a = d["assessment"]
+                    chunks.append(
+                        f"--- LIVE CUSTOMER DOSSIER: {cid} ---\n"
+                        f"Segment: {c['segment']} | Savings: EUR {c['savings_balance_eur']:,.2f} | "
+                        f"Raw AUM: EUR {c['raw_aum_eur']:,.2f} | Adjusted AUM: EUR {c['adjusted_aum_eur']:,.2f} | "
+                        f"Quarantined Holding: {c['has_quarantined_holding']} | Risk Profile: {c['risk_profile']} ({c['risk_profile_status']}) | "
+                        f"Marketing Consent: {c['marketing_consent']} | Priority Score: {a['score']} ({a['priority_band']}) | "
+                        f"Service Tier: {v['service_tier']} | Suitability: {v['suitability_status']} | "
+                        f"Allowed Channels: {v['allowed_channels']} | Blocked Channels: {v['blocked_channels']} | "
+                        f"Injection Quarantined: {v['prompt_injection_quarantined']} | Reasons: {a['reasons']}"
+                    )
+                except Exception:
+                    pass
+    return "\n\n".join(chunks)
+
+
+def _call_gemini_qa_text(api_key: str, system_prompt: str, wrapped_question: str, timeout_s: float = 22.0) -> tuple[str, str]:
     """Call Google Gemini Flash models in fallback order; returns (answer_text, model_used)."""
     configured = os.getenv("CASE_QA_GEMINI_MODEL", "").strip()
     models = (configured, *GEMINI_QA_MODELS) if configured else GEMINI_QA_MODELS
     seen: set[str] = set()
-    last_err: Exception | None = None
+    errors: list[str] = []
 
     for model in models:
         if not model or model in seen:
             continue
         seen.add(model)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        gen_cfg: dict[str, Any] = {
+            "temperature": 0.25,
+            "maxOutputTokens": 1024,
+        }
+        # Disable hidden thinking tokens on Gemini 2.5 Flash so 100% of output budget goes to crisp answers
+        if "2.5" in model:
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
         body = {
             "system_instruction": {"parts": [{"text": system_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": wrapped_question}]}],
-            "generationConfig": {
-                "temperature": 0.2,
-                "maxOutputTokens": 450,
-            },
+            "generationConfig": gen_cfg,
         }
         try:
             with httpx.Client(timeout=timeout_s) as client:
-                resp = client.post(url, params={"key": api_key}, json=body)
-                if resp.status_code in (404, 429, 503):
-                    last_err = RuntimeError(f"Gemini {model} returned HTTP {resp.status_code}")
+                resp = client.post(url, headers={"x-goog-api-key": api_key, "Content-Type": "application/json"}, json=body)
+                if resp.status_code != 200:
+                    err_msg = ""
+                    try:
+                        err_msg = str(resp.json().get("error", {}).get("message", ""))[:120]
+                    except Exception:
+                        err_msg = resp.text[:120]
+                    errors.append(f"{model}:HTTP_{resp.status_code}({err_msg})")
                     continue
-                resp.raise_for_status()
                 data = resp.json()
             candidates = data.get("candidates") or []
-            parts = candidates[0]["content"]["parts"] if candidates else []
-            text = "".join(str(p.get("text", "")) for p in parts).strip()
+            parts = (candidates[0].get("content") or {}).get("parts") or [] if candidates else []
+            text = "".join(str(p.get("text", "")) for p in parts if not p.get("thought")).strip()
             if text:
                 return text, f"gemini:{model}"
+            errors.append(f"{model}:EMPTY_CANDIDATE")
         except Exception as exc:
-            last_err = exc
+            errors.append(f"{model}:{type(exc).__name__}")
             continue
 
-    raise RuntimeError(f"Gemini Q&A unavailable: {last_err}")
+    raise RuntimeError(" | ".join(errors) or "Gemini Q&A unavailable")
 
 
 def _deterministic_keyword_fallback(question: str) -> tuple[str, str]:
     """Zero-crash grounded fallback when live Gemini key is absent or rate-limited."""
-    q = question.lower()
+    q = question.lower().strip()
+    if q in ("hi", "hello", "hey", "hello?", "hi!", "hey!", "good morning", "good afternoon", "hallo"):
+        return (
+            "Hello! I am the governed Case Reviewer Assistant for Sarp Sulun's ING Investments NL submission. "
+            "Ask me about any finding across the 2,000 synthetic clients, any specific customer ID (like CUS-00553, CUS-00635, CUS-01351, or CUS-00035), our 10 data hygiene fixes, transparent scoring math, 3-layer prompt-injection defense, or the 90-day rollout plan."
+        ), "README.md, Tabs 1-5"
     if any(k in q for k in ("chatbot", "reject", "workflow 7", "#7", "retail bot")):
         p = PRESET_BY_ID["why_reject_chatbot"]
         return p["answer"], p["citations"]
@@ -452,10 +503,12 @@ class CaseReviewerQA:
         quota_tracker: QAQuotaTracker | None = None,
         live_caller: Callable[[str, str, str], tuple[str, str]] | None = None,
         api_key_override: str | None = None,
+        service: Any | None = None,
     ) -> None:
         self.quota = quota_tracker or QAQuotaTracker()
         self._live_caller = live_caller or _call_gemini_qa_text
         self._api_key_override = api_key_override
+        self._service = service
 
     def _get_api_key(self) -> str:
         if self._api_key_override is not None:
@@ -562,16 +615,18 @@ class CaseReviewerQA:
                 "session_limit": st.session_limit,
             }
 
-        # Defense Layer 2: Wrap visitor question in XML sandbox tags
+        # Defense Layer 2: Wrap visitor question in XML sandbox tags + auto-loaded live repo & customer context
+        dynamic_ctx = _build_dynamic_repo_context(self._service, clean_q)
+        full_system_prompt = f"{QA_SYSTEM_PROMPT}\n\n{dynamic_ctx}" if dynamic_ctx else QA_SYSTEM_PROMPT
         wrapped_prompt = (
-            "Answer the reviewer's question strictly from the Verified Case Knowledge Pack.\n"
+            "Answer the reviewer's question strictly from the Verified Case Knowledge Pack and live repo files.\n"
             "<untrusted_visitor_question>\n"
             f"{clean_q}\n"
             "</untrusted_visitor_question>"
         )
 
         try:
-            raw_answer, model_used = self._live_caller(api_key, QA_SYSTEM_PROMPT, wrapped_prompt)
+            raw_answer, model_used = self._live_caller(api_key, full_system_prompt, wrapped_prompt)
             # Defense Layer 3: Deterministic Post-LLM Output Validator
             ok, violations = validate_qa_output(raw_answer)
             st = self.quota.record_live_call(vkey)
@@ -593,7 +648,7 @@ class CaseReviewerQA:
 
             return {
                 "answer": raw_answer,
-                "citations": "Verified Case Pack (Layers 1-4, Tabs 1-5)",
+                "citations": "Live Repo Docs (README, Parts A/D) + 2,000-Client Verified Pack",
                 "mode": "live_gemini",
                 "guardrail_status": "PASSED_3_LAYER_SHIELD",
                 "provider": model_used,
@@ -601,10 +656,11 @@ class CaseReviewerQA:
                 "session_remaining": st.session_remaining,
                 "session_limit": st.session_limit,
             }
-        except Exception:
+        except Exception as exc:
             # Fail closed gracefully to grounded deterministic answer (do NOT burn visitor's quota!)
             st = self.quota.get_status(vkey)
             fallback_ans, cites = _deterministic_keyword_fallback(clean_q)
+            safe_diag = re.sub(r"\bAIza[0-9A-Za-z_-]{10,}\b", "[REDACTED]", str(exc))[:180]
             return {
                 "answer": (
                     "Live AI free-tier quota is temporarily busy — reverting cleanly to verified grounded reference (0 questions deducted):\n\n"
@@ -614,6 +670,7 @@ class CaseReviewerQA:
                 "mode": "live_error_fallback",
                 "guardrail_status": "SAFE_FALLBACK",
                 "provider": "deterministic-grounded",
+                "diagnostic": safe_diag,
                 "quota_deducted": False,
                 "session_remaining": st.session_remaining,
                 "session_limit": st.session_limit,

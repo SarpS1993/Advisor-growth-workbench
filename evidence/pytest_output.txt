@@ -43,4 +43,4 @@ tests/test_layer4_hitl_and_web_api.py::test_queue_filters_profile_refresh_and_al
 tests/test_layer4_hitl_and_web_api.py::test_strict_channel_allowlist_blocks_unlisted_channels_like_whatsapp_and_inapp_on_consent_n PASSED [ 97%]
 tests/test_layer4_hitl_and_web_api.py::test_onboarding_dropoff_flags_reboarding_talking_points_and_queue_filter PASSED [100%]
 
-============================= 35 passed in 10.12s =============================
+============================= 35 passed in 11.51s =============================

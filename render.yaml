@@ -8,3 +8,5 @@ services:
     envVars:
       - key: ING_LLM_MODE
         value: offline
+      - key: CASE_QA_GEMINI_API_KEY
+        sync: false

@@ -24,11 +24,13 @@ ENDPOINTS EXPOSED:
   GET  /api/audit-log                     -> Immutable JSONL compliance audit trail (SHA-256)
   GET  /api/diagnostics                   -> Overview, Data Health scorecard, Opportunity Matrix & reuse
   GET  /api/catalogue                     -> Added Source #1 MiFID II Product Matrix
+  GET  /api/case-qa/status                -> Case Reviewer Q&A quota (10 free Qs) & instant preset chips
+  POST /api/case-qa/ask                   -> Governed Case Reviewer Q&A (3-layer shield + Gemini Free Tier)
 
 SECTIONS IN THIS FILE:
-  - SECTION 1: Incoming Request Templates (Live AI Session Config & Balance Override)
+  - SECTION 1: Incoming Request Templates (Live AI Config, Balance Override & Case Q&A)
   - SECTION 2: Core Workbench & Reusable Policy Endpoints (Tabs 1-5)
-  - SECTION 3: Live AI, Human Approval, GDPR Send Lock & Balance Override Endpoints
+  - SECTION 3: Live AI, Human Approval, GDPR Send Lock, Balance Overrides & Case Q&A
 ===============================================================================
 """
 
@@ -36,12 +38,13 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from src.layer2_compliance_and_security import policy
+from src.layer3_ai_brief_and_safety.case_qa_engine import CaseReviewerQA
 from src.layer3_ai_brief_and_safety.live_llm_client import (
     clear_session_llm_config,
     get_live_llm_status,
@@ -79,14 +82,34 @@ class ReconcileHoldingRequest(BaseModel):
     note: str = "Confirmed in Investment Administration ledger"
 
 
-def create_app(service: GrowthWorkbenchService | None = None) -> FastAPI:
+class CaseQARequest(BaseModel):
+    """Incoming reviewer question for the governed 10-free-question Case Assistant."""
+
+    question: str = ""
+    preset_id: str | None = None
+    session_id: str = ""
+
+
+def _extract_client_ip(request: Request) -> str:
+    xff = request.headers.get("x-forwarded-for", "").strip()
+    if xff:
+        return xff.split(",")[0].strip()
+    return request.client.host if request.client else "local"
+
+
+def create_app(
+    service: GrowthWorkbenchService | None = None,
+    case_qa: CaseReviewerQA | None = None,
+) -> FastAPI:
     app = FastAPI(
         title="ING Investments NL — Advisor Growth & Retention Workbench",
         version="1.1.0",
         description="Governed AI-native advisor co-pilot built on a reusable 4-layer Growth Intelligence core.",
     )
     svc = service or GrowthWorkbenchService()
+    qa_engine = case_qa or CaseReviewerQA()
     app.state.service = svc
+    app.state.case_qa = qa_engine
     if WEB_ASSETS_DIR.exists():
         app.mount("/assets", StaticFiles(directory=str(WEB_ASSETS_DIR)), name="assets")
 
@@ -243,6 +266,24 @@ def create_app(service: GrowthWorkbenchService | None = None) -> FastAPI:
             "count": len(svc.dataset.product_catalogue),
             "products": [p.model_dump(mode="json") for p in svc.dataset.product_catalogue],
         }
+
+    @app.get("/api/case-qa/status")
+    def get_case_qa_status(request: Request, session_id: str = Query(default="")) -> dict[str, object]:
+        """Return visitor's remaining free Case Q&A allowance (10 max) & instant presets."""
+        return qa_engine.get_public_status(session_id=session_id, client_ip=_extract_client_ip(request))
+
+    @app.post("/api/case-qa/ask")
+    def ask_case_qa(req: CaseQARequest, request: Request) -> dict[str, object]:
+        """Answer a reviewer question through our 3-layer defense + Gemini Free Tier."""
+        try:
+            return qa_engine.answer_question(
+                question=req.question,
+                preset_id=req.preset_id,
+                session_id=req.session_id,
+                client_ip=_extract_client_ip(request),
+            )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
     return app
 

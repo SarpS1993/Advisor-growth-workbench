@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>ING Investments NL : Advisor Growth &amp; Retention Workbench</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1192,62 +1193,59 @@
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 28px 20px;
+      padding: 18px 20px;
       background:
-        radial-gradient(ellipse 900px 520px at 50% 18%, rgba(37, 99, 235, 0.22), transparent 70%),
-        radial-gradient(ellipse 680px 420px at 82% 84%, rgba(255, 98, 0, 0.14), transparent 70%),
-        rgba(6, 10, 19, 0.96);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+        radial-gradient(ellipse 900px 520px at 50% 18%, rgba(10, 132, 255, 0.20), transparent 70%),
+        rgba(6, 10, 19, 0.92);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
       opacity: 1;
-      transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 400ms cubic-bezier(0.22, 1, 0.36, 1), transform 440ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .cinema-curtain.open { display: flex; }
-    .cinema-curtain.closing { opacity: 0; transform: scale(1.03); pointer-events: none; }
+    .cinema-curtain.closing { opacity: 0; transform: scale(1.02); pointer-events: none; }
     .cinema-card {
-      width: min(860px, 94vw);
-      max-height: 92vh;
+      width: min(900px, 94vw);
+      max-height: 94dvh;
       overflow-y: auto;
-      background: rgba(12, 19, 36, 0.94);
-      border: 1px solid rgba(148, 163, 184, 0.24);
-      border-top: 3px solid #FF6200;
-      border-radius: 18px;
-      padding: 20px 24px 18px;
-      box-shadow: 0 36px 90px -24px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      background: rgba(11, 14, 20, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 18px 22px 16px;
+      box-shadow: 0 36px 90px -24px rgba(0, 0, 0, 0.88), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
     .cinema-head {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
     .cinema-kicker {
-      font-family: var(--sc-font-mono);
       font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #FB923C;
-      margin-bottom: 4px;
+      font-weight: 600;
+      color: #60A5FA;
+      margin-bottom: 2px;
     }
     .cinema-title {
-      font-family: var(--sc-font-display);
-      font-size: clamp(20px, 2.3vw, 26px);
-      font-weight: 800;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--sc-font-display);
+      font-size: clamp(18px, 1.9vw, 22px);
+      font-weight: 700;
       color: #F8FAFC;
       letter-spacing: -0.02em;
+      line-height: 1.2;
     }
-    .cinema-sub { font-size: 13.5px; color: var(--sc-ink-soft); margin-top: 3px; }
+    .cinema-sub { font-size: 13px; color: var(--sc-ink-soft); margin-top: 2px; }
     .cinema-frame-wrap {
       position: relative;
-      width: 100%;
+      width: min(100%, calc(60dvh * 16 / 9));
+      margin: 0 auto;
       aspect-ratio: 16 / 9;
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
       background: #040812;
-      border: 1px solid rgba(59, 130, 246, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
     }
     .cinema-frame-wrap iframe {
@@ -1261,9 +1259,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-top: 16px;
+      margin-top: 12px;
     }
     .cinema-meta { font-size: 12.5px; color: var(--sc-ink-muted); }
 
@@ -1756,7 +1754,6 @@
           <span id="navAiLabel">Connect Live AI</span>
         </button>
         <button type="button" class="btn btn-ghost btn-sm" id="btnResetDemo" onclick="handleResetClick()">Reset Demo</button>
-        <a href="/classic" class="btn btn-ghost btn-sm" title="Open preserved original light ING version">Classic View</a>
       </div>
     </div>
 
@@ -2417,30 +2414,27 @@
     <div class="footer-inner">
       <span>ING Investments NL : Advisor Growth &amp; Retention Workbench (FastAPI Prototype, 2,000 Client Profiles, 35 Automated Tests)</span>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <a href="/classic" class="btn btn-ghost btn-sm">Open Classic Light View</a>
         <a href="#hero" class="btn btn-ghost btn-sm">Back to Top</a>
       </div>
     </div>
   </footer>
 
   <!-- CINEMA OPENING CURTAIN (EMBEDDED EXECUTIVE DEMO + SKIP TO LIVE WORKBENCH) -->
-  <div class="cinema-curtain" id="cinemaCurtain" role="dialog" aria-modal="true" aria-labelledby="cinemaTitle">
+  <div class="cinema-curtain" id="cinemaCurtain" role="dialog" aria-modal="true" aria-labelledby="cinemaTitle" onclick="if(event.target===this) dismissCinemaCurtain()">
     <div class="cinema-card">
       <div class="cinema-head">
         <div>
-          <div class="cinema-kicker">ING Investments NL &middot; Executive Prototype Walkthrough</div>
-          <div class="cinema-title" id="cinemaTitle">Watch the Executive Demo, or Skip Straight to the Live Workbench.</div>
-          <div class="cinema-sub">Covers all 2,000 reconciled clients, 10 data hygiene fixes, GDPR 403 lock, live RM override, and 90-day rollout.</div>
+          <div class="cinema-kicker">ING Investments NL &middot; Executive Walkthrough</div>
+          <div class="cinema-title" id="cinemaTitle">Watch the Executive Demo, or Skip Straight to the Live Workbench</div>
+          <div class="cinema-sub">2,000 reconciled clients, 10 data hygiene fixes, GDPR 403 lock, live RM override &amp; Case Assistant.</div>
         </div>
         <button type="button" class="btn btn-primary btn-sm" onclick="dismissCinemaCurtain()">Skip to Live Workbench &rarr;</button>
       </div>
-      <div class="cinema-frame-wrap">
-        <iframe id="cinemaIframe" title="ING Investments NL Advisor Growth & Retention Workbench Demo" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
+      <div class="cinema-frame-wrap" id="cinemaFrameWrap"></div>
       <div class="cinema-foot">
-        <span class="cinema-meta">Press <span class="mono">Esc</span> anytime to enter the interactive workbench &middot; Re-open via <strong>&#9654; Watch Demo</strong> in the top bar.</span>
+        <span class="cinema-meta">Press <span class="mono">Esc</span> or click outside to enter &middot; Re-open anytime via <strong>&#9654; Watch Demo</strong>.</span>
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-          <a href="https://youtu.be/tP8kow-uNfc" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Open on YouTube &nearr;</a>
+          <a id="cinemaYtLink" href="https://youtu.be/tP8kow-uNfc" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Open on YouTube &nearr;</a>
           <button type="button" class="btn btn-primary btn-sm" onclick="dismissCinemaCurtain()">Enter Live Workbench &rarr;</button>
         </div>
       </div>
@@ -4065,13 +4059,30 @@ ANTHROPIC_API_KEY=sk-ant-...
       }
     }
 
-    const CINEMA_EMBED_URL = "https://www.youtube.com/embed/tP8kow-uNfc?rel=0";
+    const CINEMA_VIDEO_ID = "tP8kow-uNfc";
+
+    function buildCinemaEmbedUrl(autoplay) {
+      const origin = window.location && window.location.origin && window.location.origin.startsWith("http")
+        ? `&origin=${encodeURIComponent(window.location.origin)}`
+        : "";
+      return `https://www.youtube.com/embed/${CINEMA_VIDEO_ID}?rel=0&playsinline=1${autoplay ? "&autoplay=1" : ""}${origin}`;
+    }
 
     function openCinemaCurtain(manual = false) {
       const curtain = document.getElementById("cinemaCurtain");
-      const frame = document.getElementById("cinemaIframe");
-      if (!curtain || !frame) return;
-      frame.src = manual ? `${CINEMA_EMBED_URL}&autoplay=1` : CINEMA_EMBED_URL;
+      const wrap = document.getElementById("cinemaFrameWrap");
+      if (!curtain || !wrap) return;
+      // Mount a fresh iframe with referrerpolicy set BEFORE src so YouTube never hits Error 153
+      wrap.innerHTML = "";
+      const iframe = document.createElement("iframe");
+      iframe.id = "cinemaIframe";
+      iframe.title = "ING Investments NL Advisor Growth & Retention Workbench Demo";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      iframe.src = buildCinemaEmbedUrl(manual);
+      wrap.appendChild(iframe);
       curtain.classList.remove("closing");
       curtain.classList.add("open");
       document.body.style.overflow = "hidden";
@@ -4079,15 +4090,14 @@ ANTHROPIC_API_KEY=sk-ant-...
 
     function dismissCinemaCurtain() {
       const curtain = document.getElementById("cinemaCurtain");
-      const frame = document.getElementById("cinemaIframe");
+      const wrap = document.getElementById("cinemaFrameWrap");
       if (!curtain || !curtain.classList.contains("open")) return;
-      try { sessionStorage.setItem("ing_curtain_dismissed", "1"); } catch (_) {}
       curtain.classList.add("closing");
       document.body.style.overflow = "";
       setTimeout(() => {
         curtain.classList.remove("open", "closing");
-        if (frame) frame.src = "";
-      }, 460);
+        if (wrap) wrap.innerHTML = "";
+      }, 420);
     }
 
     document.addEventListener("keydown", (e) => {
@@ -4100,9 +4110,8 @@ ANTHROPIC_API_KEY=sk-ant-...
     function initCinemaCurtain() {
       const params = new URLSearchParams(window.location.search);
       if (params.get("skip") === "1") return;
-      let dismissed = false;
-      try { dismissed = sessionStorage.getItem("ing_curtain_dismissed") === "1"; } catch (_) {}
-      if (!dismissed) openCinemaCurtain(false);
+      if (window.location.hash && window.location.hash.startsWith("#act-")) return;
+      openCinemaCurtain(false);
     }
 
     // -------------------------------------------------------------------------
